@@ -55,11 +55,14 @@ const imageDescriptions = new Map<string, string>();
 const altFor = (imgPath: string, fallback: string) => imageDescriptions.get(imgPath) ?? fallback;
 
 const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
-const langAlternates = {
-  es: `${siteOrigin}/es/tours/${slug}/`,
-  en: `${siteOrigin}/en/tours/${slug}/`,
-  pt: `${siteOrigin}/pt/tours/${slug}/`,
-};
+// Solo se enlazan (hreflang) los idiomas en los que este tour existe de verdad:
+// un hreflang hacia una página inexistente genera errores 404 en Google.
+const availableTourIds = new Set((await getCollection('tours')).map((e) => e.id));
+const langAlternates = Object.fromEntries(
+  (['es', 'en', 'pt'] as const)
+    .filter((code) => availableTourIds.has(`${code}/${slug}`))
+    .map((code) => [code, `${siteOrigin}/${code}/tours/${slug}/`]),
+) as { es?: string; en?: string; pt?: string };
 ---
 
 <Layout
@@ -1266,7 +1269,7 @@ const langAlternates = {
         formData.forEach((val, key) => { data[key] = val; });
 
         try {
-          const res = await fetch('/api/reserva', {
+          const res = await fetch('/api/reserva/', {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json',

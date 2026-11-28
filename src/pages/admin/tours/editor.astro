@@ -766,7 +766,7 @@ const initialData = tour
       formData.append('slug', currentSlug);
 
       try {
-        const res = await fetch('/api/admin/upload', {
+        const res = await fetch('/api/admin/upload/', {
           method: 'POST',
           body: formData,
           credentials: 'same-origin',
@@ -809,7 +809,7 @@ const initialData = tour
         formData.append('slug', currentSlug);
 
         try {
-          const res = await fetch('/api/admin/upload', {
+          const res = await fetch('/api/admin/upload/', {
             method: 'POST',
             body: formData,
             credentials: 'same-origin',
@@ -1059,7 +1059,7 @@ const initialData = tour
 
       try {
         const method = isNew ? 'POST' : 'PUT';
-        const res = await fetch('/api/admin/tours', {
+        const res = await fetch('/api/admin/tours/', {
           method,
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),

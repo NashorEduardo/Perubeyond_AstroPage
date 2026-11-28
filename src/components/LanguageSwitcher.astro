@@ -14,10 +14,21 @@ const current = langs.find((l) => l.code === lang) ?? langs[0];
 // href real por idioma (reemplaza el primer segmento /es|en|pt/... de la ruta actual)
 // para que el selector sea un enlace rastreable por buscadores, no solo un botón con JS.
 const pathParts = Astro.url.pathname.split('/');
+// Tours que existen por idioma (algunos, como Huaypo, solo están en español).
+const tourIds = new Set(
+  Object.keys(import.meta.glob('/src/content/tours/**/*.md')).map((f) =>
+    f.replace('/src/content/tours/', '').replace(/\.md$/, ''),
+  ),
+);
 const getLangHref = (code: string) => {
   const parts = [...pathParts];
   parts[1] = code;
-  return parts.join('/') || `/${code}`;
+  // Si es la ficha de un tour que no existe en ese idioma, enviamos al listado de tours.
+  if (parts[2] === 'tours' && parts.length > 4) {
+    const slug = parts.slice(3).filter(Boolean).join('/');
+    if (slug && !tourIds.has(`${code}/${slug}`)) return `/${code}/tours/`;
+  }
+  return parts.join('/') || `/${code}/`;
 };
 ---
 

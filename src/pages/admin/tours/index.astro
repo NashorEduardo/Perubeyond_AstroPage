@@ -297,7 +297,7 @@ const categories = Array.from(new Set(tours.map((t) => t.category))).filter(Bool
         }
 
         try {
-          const res = await fetch(`/api/admin/tours?id=${encodeURIComponent(id)}`, {
+          const res = await fetch(`/api/admin/tours/?id=${encodeURIComponent(id)}`, {
             method: 'DELETE',
           });
           const data = await res.json();

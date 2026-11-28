@@ -313,7 +313,7 @@ const blogs = await listAllBlogs();
         }
 
         try {
-          const res = await fetch(`/api/admin/blogs?id=${encodeURIComponent(id)}`, {
+          const res = await fetch(`/api/admin/blogs/?id=${encodeURIComponent(id)}`, {
             method: 'DELETE',
           });
           const data = await res.json();

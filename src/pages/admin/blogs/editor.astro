@@ -867,7 +867,7 @@ const quickStatsObject = typeof initialData.quickStats === 'object' && !Array.is
       formData.append('slug', currentSlug);
 
       try {
-        const res = await fetch('/api/admin/upload', {
+        const res = await fetch('/api/admin/upload/', {
           method: 'POST',
           body: formData,
           credentials: 'same-origin',
@@ -942,7 +942,7 @@ const quickStatsObject = typeof initialData.quickStats === 'object' && !Array.is
       formData.append('slug', currentSlug);
 
       try {
-        const res = await fetch('/api/admin/upload', {
+        const res = await fetch('/api/admin/upload/', {
           method: 'POST',
           body: formData,
           credentials: 'same-origin',
@@ -1098,7 +1098,7 @@ const quickStatsObject = typeof initialData.quickStats === 'object' && !Array.is
 
       try {
         const method = isNew ? 'POST' : 'PUT';
-        const res = await fetch('/api/admin/blogs', {
+        const res = await fetch('/api/admin/blogs/', {
           method,
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),

@@ -11,7 +11,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   if (cleanPath.startsWith('/admin') && cleanPath !== '/admin/login') {
     const auth = await isAuthenticated(context.request);
     if (!auth) {
-      return context.redirect('/admin/login');
+      return context.redirect('/admin/login/');
     }
   }
 
@@ -19,7 +19,7 @@ export const onRequest = defineMiddleware(async (context, next) => {
   if (cleanPath === '/admin/login') {
     const auth = await isAuthenticated(context.request);
     if (auth) {
-      return context.redirect('/admin');
+      return context.redirect('/admin/');
     }
   }
 
@@ -40,5 +40,34 @@ export const onRequest = defineMiddleware(async (context, next) => {
     }
   }
 
-  return next();
+  const response = await next();
+  return withTrailingSlashLinks(response);
 });
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Enlaces internos siempre con barra final.
+// La versión oficial (canónica) de cada página termina en "/". Si en el HTML
+// hay enlaces a "/es/tours/x" (sin barra), Google descubre dos URLs para la
+// misma página y deja una fuera del índice. Aquí normalizamos todos los
+// enlaces internos de idioma (/es, /en, /pt), relativos o absolutos, antes de
+// entregar el HTML (también en las páginas pre-renderizadas del build).
+// ─────────────────────────────────────────────────────────────────────────────
+const INTERNAL_LINK =
+  /(["'])((?:https:\/\/www\.perubeyond\.com)?\/(?:es|en|pt)(?:\/[^"'#?\s<>]*)?)(?=[#?"'])/g;
+
+function addSlash(_m: string, quote: string, url: string): string {
+  if (url.endsWith('/')) return quote + url;
+  const last = url.slice(url.lastIndexOf('/') + 1);
+  if (last.includes('.')) return quote + url; // archivos (.webp, .pdf, ...)
+  return `${quote}${url}/`;
+}
+
+async function withTrailingSlashLinks(response: Response): Promise<Response> {
+  const type = response.headers.get('content-type') || '';
+  if (!type.includes('text/html')) return response;
+  const html = await response.text();
+  const fixed = html.replace(INTERNAL_LINK, addSlash);
+  const headers = new Headers(response.headers);
+  headers.delete('content-length');
+  return new Response(fixed, { status: response.status, statusText: response.statusText, headers });
+}

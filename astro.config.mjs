@@ -73,7 +73,12 @@ export default defineConfig({
       // pensada para tráfico de búsqueda orgánica. La raíz "/" solo hace un
       // redirect 301 (ver vercel.json) a "/es/", así que no aporta nada al
       // sitemap incluirla aparte.
-      filter: (page) => !page.includes('/landing') && !page.includes('/404') && page !== `${SITE_URL}/`,
+      filter: (page) =>
+        !page.includes('/landing') &&
+        !page.includes('/404') &&
+        !page.includes('/admin') &&
+        !page.includes('/api/') &&
+        page !== `${SITE_URL}/`,
       serialize(item) {
         const images = tourImages.get(item.url);
         if (images) {
@@ -84,6 +89,9 @@ export default defineConfig({
     }),
   ],
   site: SITE_URL,
+  // Todas las URLs terminan en "/": una sola versión de cada página para Google.
+  // El adaptador de Vercel convierte esto en redirecciones 308 de /ruta a /ruta/.
+  trailingSlash: 'always',
   i18n: {
     defaultLocale: 'es',
     locales: ['es', 'en', 'pt'],
