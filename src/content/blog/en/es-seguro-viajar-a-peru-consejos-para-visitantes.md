@@ -47,6 +47,8 @@ imgAlbum:
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/05-asistencia-turistica-peru-viajeros.webp"
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp"
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp"
+  - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/08-cusco-calles-centro-historico.webp"
+  - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/09-ollantaytambo-calles-coloridas.webp"
 ---
 
 Planning a dream vacation to the land of the Incas is one of the most rewarding adventures in the world. Yet, before purchasing transatlantic flights or reserving hotels, a natural question often arises: **is it safe to travel to Peru right now?**
@@ -54,6 +56,14 @@ Planning a dream vacation to the land of the Incas is one of the most rewarding 
 The direct answer is **yes, traveling to Peru is safe**. Every year, over 3.5 million travelers from the United States, Europe, Canada, Australia, Brazil, and across the globe explore Peru's ancient wonders peacefully and memorably. As with any world-class travel destination, understanding local geography, urban dynamics, and simple common-sense precautions is key to an extraordinary journey.
 
 In this comprehensive 2026-2027 safety guide created by the local specialists and certified guides at **Peru Beyond**, we share an objective breakdown of destination safety ratings, transit protocols, health and altitude advice, and official resources to make your Peruvian holiday 100% secure, smooth, and unforgettable.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>9.9 / 10</strong><span>Safety rating for Machu Picchu in this guide</span></div>
+  <div class="bp-stat"><strong>POLTUR</strong><span>Tourist Police along the southern corridor</span></div>
+  <div class="bp-stat"><strong>24/7</strong><span>Free iPerú assistance on WhatsApp</span></div>
+  <div class="bp-stat"><strong>105</strong><span>National Police emergencies</span></div>
+</div>
 
 ---
 
@@ -70,6 +80,18 @@ To give you an immediate, factual overview, the table below summarizes tourist s
 | **Paracas, Ica & Huacachina** | **Very High (9.0/10)** | Paracas Bay resorts and Ica vineyard hotels | Book licensed dune buggy operators | Desert lovers, Families & Adventurers |
 
 > **📌 Key Fact:** Peru's southern tourist corridor (Lima – Paracas – Huacachina – Cusco – Sacred Valley – Machu Picchu) benefits from the permanent oversight of the specialized **Tourist Police (POLTUR)** and round-the-clock traveler support by **IPERÚ (PromPerú)**, the most responsive state tourism protection agency in South America.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Tourist safety rating by destination</p>
+  <p class="bp-chart-sub">0 to 10 scale from the comparison table</p>
+  <div class="bp-bar"><span>Machu Picchu / Aguas Calientes</span><span class="bp-bar-track"><i style="--v:99%"></i></span><b>9.9</b></div>
+  <div class="bp-bar"><span>Sacred Valley</span><span class="bp-bar-track"><i style="--v:98%"></i></span><b>9.8</b></div>
+  <div class="bp-bar"><span>Cusco (Historic Center)</span><span class="bp-bar-track"><i style="--v:95%"></i></span><b>9.5</b></div>
+  <div class="bp-bar"><span>Paracas, Ica and Huacachina</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>9.0</b></div>
+  <div class="bp-bar"><span>Lima (tourist districts)</span><span class="bp-bar-track"><i style="--v:85%"></i></span><b>8.5</b></div>
+  <p class="bp-chart-note">Peru Beyond editorial rating for tourist areas; not an official index.</p>
+</div>
 
 ---
 
@@ -117,6 +139,17 @@ The Cusco region is celebrated as one of the safest, most hospitable regions in 
 </div>
 
 
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/08-cusco-calles-centro-historico.webp" alt="Street in Cusco’s historic center with balconies" loading="lazy" />
+    <figcaption>Cusco’s historic center: busy streets patrolled by the Tourist Police.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/11-cusco-plaza-armas-portales.webp" alt="Arcades and cathedral on Cusco’s main square" loading="lazy" />
+    <figcaption>The arcades of the main square, one of the busiest and safest spots in the city.</figcaption>
+  </figure>
+</div>
+
 ## 4. Transportation Safety: Getting Around Without Hassle
 
 Transit is the area where unprepared travelers encounter the most frustration. Following these three rules ensures a hassle-free trip:
@@ -140,11 +173,19 @@ Rail services to Machu Picchu are operated by two internationally accredited com
     <figcaption>Historic Cusco: continuous tourist police protection around the clock.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp" alt="Official airport taxi transfer in Lima" loading="lazy" />
-    <figcaption>Authorized airport transfers and private tourist vehicles for seamless arrivals.</figcaption>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp" alt="Beach circuit and coastal road along Lima’s Costa Verde" loading="lazy" />
+    <figcaption>Modern Lima: use ride-hailing apps or pre-arranged private transfers to move around Miraflores and the Costa Verde.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>When you land in Lima</strong><span>Hire the official taxi inside the arrivals hall or a pre-booked private transfer.</span></div>
+  <div class="bp-step"><strong>In the city</strong><span>Use ride-hailing apps with route tracking instead of street taxis.</span></div>
+  <div class="bp-step"><strong>In Cusco</strong><span>Formal taxis with roof sign and company phone: 7 to 10 PEN within the city center.</span></div>
+  <div class="bp-step"><strong>Between coastal cities</strong><span>First-class buses with private terminals and passenger checks.</span></div>
+  <div class="bp-step"><strong>To Machu Picchu</strong><span>PeruRail or Inca Rail trains and Consettur buses, all regulated services.</span></div>
+</div>
 
 ## 5. Health, Food Safety, and Altitude Sickness Prevention
 
@@ -169,8 +210,8 @@ Carrying comprehensive international travel medical insurance is essential. Peru
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp" alt="San Pedro Central Market in Cusco" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">San Pedro Central Market: a vibrant Andean market experience to explore peacefully with a local certified guide.</figcaption>
+  <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp" alt="Craft market on the square in Chinchero" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Craft markets like Chinchero’s are easy to explore: buy directly from the weavers and wear your backpack in front.</figcaption>
 </figure>
 
 
@@ -206,6 +247,22 @@ Peru is one of the most rewarding and welcoming destinations for solo travelers:
 </figure>
 
 
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Good practices</h4><ul><li>Share your itinerary with someone you trust</li><li>Keep digital copies of your passport</li><li>Use ATMs inside banks or malls</li><li>Ask your hotel for recommendations</li><li>Carry only the cash you need for the day</li></ul></div>
+  <div class="bp-compare-col"><h4>Better avoid</h4><ul><li>Informal street money changers</li><li>Unmarked taxis</li><li>Flashing your phone or camera in crowds</li><li>Walking alone in outlying areas at night</li><li>Tours with unlicensed operators</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/09-ollantaytambo-calles-coloridas.webp" alt="Ollantaytambo street with colorful bunting" loading="lazy" />
+    <figcaption>Ollantaytambo and the Sacred Valley towns are relaxed places to explore on foot.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/10-guia-local-machu-picchu.webp" alt="Local guide with backpack pointing out the route at Machu Picchu" loading="lazy" />
+    <figcaption>Traveling with a licensed local guide adds insight and backup in case anything comes up.</figcaption>
+  </figure>
+</div>
+
 ## 8. Official Emergency Contacts in Peru
 
 Save these contacts in your phone before traveling:
@@ -214,6 +271,16 @@ Save these contacts in your phone before traveling:
 - **National Police Emergency Dispatch:** `105` (Toll-free from any phone).
 - **National Fire Department & Rescue:** `116`.
 - **Medical Emergency Ambulance (SAMU):** `106`.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>105</strong><span>National Police (free)</span></div>
+  <div class="bp-stat"><strong>116</strong><span>Fire department</span></div>
+  <div class="bp-stat"><strong>106</strong><span>SAMU ambulances</span></div>
+  <div class="bp-stat"><strong>iPerú</strong><span>24/7 tourist assistance on WhatsApp</span></div>
+</div>
+
+> **💡 Peru Beyond Tip:** Save these numbers on your phone and share your real-time location with a relative during full-day excursions.
 
 ---
 

@@ -171,7 +171,7 @@ const categories = getUsedBlogCategories(lang);
               <!-- Texto editorial -->
               <div class="featured-text-panel">
                 <span class="featured-category-tag">{featuredPost.category}</span>
-                <time class="featured-date">{featuredPost.date}</time>
+                <time class="featured-date">{featuredPost.date}{featuredPost.readingTime && <span class="post-reading"> · {featuredPost.readingTime}</span>}</time>
                 <h2 class="featured-headline">{featuredPost.title}</h2>
                 <p class="featured-excerpt">{featuredPost.excerpt}</p>
                 <span class="featured-cta">
@@ -205,7 +205,7 @@ const categories = getUsedBlogCategories(lang);
               />
               <div class="grid-overlay">
                 <span class="grid-category">{post.category}</span>
-                <time class="post-date">{post.date}</time>
+                <time class="post-date">{post.date}{post.readingTime && <span class="post-reading"> · {post.readingTime}</span>}</time>
                 <h3 class="grid-title">{post.title}</h3>
                 <span class="read-more-btn read-more-sm">
                   {copy.readMore}
@@ -618,6 +618,12 @@ const categories = getUsedBlogCategories(lang);
   }
 
   /* ── Elementos comunes ── */
+  .post-reading {
+    color: rgba(255, 255, 255, 0.75);
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: 0.02em;
+  }
   .post-date {
     font-size: 0.65rem;
     font-weight: 600;

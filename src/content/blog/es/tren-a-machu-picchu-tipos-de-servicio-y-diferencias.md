@@ -46,7 +46,8 @@ imgAlbum:
   - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/04-inca-rail-360-vagones-modernos.webp"
   - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/05-estacion-ollantaytambo-embarque.webp"
   - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/06-paisaje-canon-urubamba-rio-vilcanota.webp"
-  - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/07-belmond-hiram-bingham-vagones-lujo.webp"
+  - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/08-ollantaytambo-pueblo-estacion.webp"
+  - "/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/09-machu-picchu-llegada.webp"
 ---
 
 El viaje en **tren a Machu Picchu** es considerado universalmente como una de las travesías ferroviarias más hermosas, espectaculares y cinematográficas del planeta. A lo largo de la ruta, los rieles serpentean paralelos al torrente sagrado del río Vilcanota (Urubamba), descendiendo gradualmente desde los campos andinos del Valle Sagrado hasta la exuberante selva nubosa subtropical que custodia la ciudadela inca.
@@ -54,6 +55,14 @@ El viaje en **tren a Machu Picchu** es considerado universalmente como una de la
 Dado que no existen carreteras pavimentadas que conduzcan directamente a Machu Picchu, el tren representa la arteria principal y más confortable de acceso para el 90% de los viajeros de todo el mundo. Sin embargo, al momento de reservar, surgen interrogantes complejas: ¿qué diferencia hay entre **PeruRail** e **Inca Rail**?, ¿conviene pagar la diferencia por el servicio **Vistadome** o **The 360°**?, ¿qué tren incluye observatorio al aire libre?, ¿cómo funcionan las estaciones de salida y las normas de equipaje?
 
 En esta guía definitiva y actualizada para 2026 y 2027, el equipo de operaciones y guías de **Peru Beyond** desglosa cada servicio, sus comodidades reales, ventajas, desventajas y consejos estratégicos para que elijas el tren ideal para tu presupuesto y estilo de viaje.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>2</strong><span>Empresas operadoras: PeruRail e Inca Rail</span></div>
+  <div class="bp-stat"><strong>7</strong><span>Categorías de servicio</span></div>
+  <div class="bp-stat"><strong>5–8 kg</strong><span>Equipaje de mano por pasajero</span></div>
+  <div class="bp-stat"><strong>1h 30m</strong><span>Margen mínimo entre tren e ingreso</span></div>
+</div>
 
 ---
 
@@ -72,6 +81,20 @@ A continuación, compara de un vistazo las 7 categorías de trenes disponibles e
 | **Hiram Bingham, A Belmond Train** | PeruRail | Estilo Pullman años 20 + Coche observatorio y bar | Almuerzo/cena gourmet de 4 tiempos, barra libre premium, show en vivo, bus y entrada a Machu Picchu | $500 – $650+ USD | Máximo lujo internacional y ocasiones inolvidables |
 
 > **📌 Dato Clave:** Ambos operadores comparten exactamente la misma línea de ferrocarril de trocha angosta (914 mm). La diferencia de precio entre servicios no radica en la velocidad o el tiempo de traslado (que es idéntico), sino en el **diseño de los vagones, el tamaño de las ventanas panorámicas, los coches observatorio con balcón y la gastronomía a bordo**.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Precio referencial por tramo según categoría</p>
+  <p class="bp-chart-sub">USD, rango superior de cada servicio del cuadro comparativo</p>
+  <div class="bp-bar"><span>Inca Rail The Voyager</span><span class="bp-bar-track"><i style="--v:14%"></i></span><b>hasta $90</b></div>
+  <div class="bp-bar"><span>PeruRail Expedition</span><span class="bp-bar-track"><i style="--v:15%"></i></span><b>hasta $95</b></div>
+  <div class="bp-bar"><span>PeruRail Vistadome</span><span class="bp-bar-track"><i style="--v:22%"></i></span><b>hasta $145</b></div>
+  <div class="bp-bar"><span>Inca Rail The 360°</span><span class="bp-bar-track"><i style="--v:25%"></i></span><b>hasta $160</b></div>
+  <div class="bp-bar"><span>Vistadome Observatory</span><span class="bp-bar-track"><i style="--v:28%"></i></span><b>hasta $180</b></div>
+  <div class="bp-bar"><span>Inca Rail The First Class</span><span class="bp-bar-track"><i style="--v:52%"></i></span><b>hasta $340</b></div>
+  <div class="bp-bar"><span>Hiram Bingham (Belmond)</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>$650+</b></div>
+  <p class="bp-chart-note">Precios referenciales por tramo; varían según temporada, horario y disponibilidad. El tiempo de viaje es el mismo en todas las categorías.</p>
+</div>
 
 ---
 
@@ -141,8 +164,8 @@ Diseñadas para celebrar aniversarios, lunas de miel o disfrutar de un servicio 
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/01-perurail-expedition-vagones.webp" alt="PeruRail Expedition interior del vagón" loading="lazy" />
-    <figcaption>PeruRail Expedition: asientos cómodos y excelente relación calidad-precio.</figcaption>
+    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/01-perurail-expedition-vagones.webp" alt="Cañón del río Urubamba visto desde la ruta del tren a Machu Picchu" loading="lazy" />
+    <figcaption>El cañón del Urubamba: todas las categorías recorren la misma vía, cambia el vagón y el servicio, no el paisaje.</figcaption>
   </figure>
   <figure>
     <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/02-perurail-vistadome-ventanas-panoramicas.webp" alt="PeruRail Vistadome ventanas curvas panorámicas" loading="lazy" />
@@ -150,6 +173,11 @@ Diseñadas para celebrar aniversarios, lunas de miel o disfrutar de un servicio 
   </figure>
 </div>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Categoría estándar (Expedition · Voyager)</h4><ul><li>La tarifa más económica</li><li>Ventanas laterales y tragaluces</li><li>Bebidas y snacks a la venta</li><li>Más frecuencias desde temprano</li><li>Ideal para presupuesto ajustado y familias</li></ul></div>
+  <div class="bp-compare-col"><h4>Categoría panorámica (Vistadome · 360°)</h4><ul><li>Ventanas más grandes, hasta el techo</li><li>Snack incluido y show cultural o audioguía</li><li>Coche observatorio en algunos servicios</li><li>Mejor para fotografía y parejas</li><li>Diferencia de precio moderada</li></ul></div>
+</div>
 
 ## 4. Estaciones de Salida: ¿Desde Dónde Abordar el Tren?
 
@@ -172,8 +200,8 @@ Es el formato más práctico operado tanto por PeruRail (desde la estación de W
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/04-inca-rail-360-vagones-modernos.webp" alt="Inca Rail The 360 vagones modernos" loading="lazy" />
-    <figcaption>Inca Rail The 360°: diseño vanguardista, app interactiva y snack andino orgánico.</figcaption>
+    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/04-inca-rail-360-vagones-modernos.webp" alt="Tren turístico detenido en el andén de una estación del valle" loading="lazy" />
+    <figcaption>Antes de embarcar, verifica en tu boleto la empresa, la categoría, el vagón y el asiento.</figcaption>
   </figure>
   <figure>
     <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/05-estacion-ollantaytambo-embarque.webp" alt="Estación de tren de Ollantaytambo" loading="lazy" />
@@ -181,6 +209,13 @@ Es el formato más práctico operado tanto por PeruRail (desde la estación de W
   </figure>
 </div>
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/08-ollantaytambo-pueblo-estacion.webp" alt="Pueblo de Ollantaytambo en el Valle Sagrado" loading="lazy" />
+    <figcaption>Ollantaytambo: la estación con más salidas hacia Machu Picchu durante todo el año.</figcaption>
+  </figure>
+</div>
 
 ## 5. Reglamento Oficial de Equipaje en los Trenes
 
@@ -213,10 +248,31 @@ El error más grave de un viajero independiente es comprar el boleto de tren sin
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/03-perurail-observatory-balcon-aire-libre.webp" alt="Vistadome Observatory coche balcón exterior" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Vistadome Observatory: balcón panorámico al aire libre con música andina en vivo.</figcaption>
+  <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/03-perurail-observatory-balcon-aire-libre.webp" alt="Tren panorámico azul bordeando el río Urubamba" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Vagones panorámicos recorriendo el cañón del Urubamba rumbo a Aguas Calientes.</figcaption>
 </figure>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>06:40 · Abordas el tren</strong><span>Salida desde la estación de Ollantaytambo.</span></div>
+  <div class="bp-step"><strong>08:20 · Llegas a Aguas Calientes</strong><span>Caminas unos 5 minutos hasta los buses Consettur.</span></div>
+  <div class="bp-step"><strong>08:45 · Bus a la ciudadela</strong><span>Unos 30 minutos por la carretera Hiram Bingham.</span></div>
+  <div class="bp-step"><strong>09:15 · Puerta de control</strong><span>Pasaporte y boleto en mano.</span></div>
+  <div class="bp-step"><strong>09:30 · Ingreso a tu circuito</strong><span>Dentro de la tolerancia oficial de 30 minutos.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/10-bus-consettur-aguas-calientes.webp" alt="Buses Consettur en Aguas Calientes" loading="lazy" />
+    <figcaption>Los buses Consettur conectan Aguas Calientes con la entrada de la ciudadela.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/09-machu-picchu-llegada.webp" alt="Vista de Machu Picchu y el Huayna Picchu" loading="lazy" />
+    <figcaption>Con tren, bus y entrada sincronizados, la llegada a Machu Picchu es puntual y sin estrés.</figcaption>
+  </figure>
+</div>
+
+> **💡 Tip Peru Beyond:** Para la ida elige un tren de la mañana y para el retorno uno de la tarde: así tienes tiempo de sobra para el bus, la visita guiada y un almuerzo tranquilo en Aguas Calientes.
 
 ## 7. Ventajas de Reservar tus Boletos y Trenes con Peru Beyond
 
@@ -233,11 +289,6 @@ Descubre nuestras opciones más populares con tren incluido:
 - [Cusco, Valle Sagrado y Machu Picchu 4 Días / 3 Noches](/es/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n)
 
 ---
-
-<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/tren-a-machu-picchu-tipos-de-servicio-y-diferencias/07-belmond-hiram-bingham-vagones-lujo.webp" alt="Tren de ultralujo Belmond Hiram Bingham" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Belmond Hiram Bingham: la cumbre del lujo ferroviario mundial con coche restaurante estilo años 20, cena gourmet y barra libre de autor.</figcaption>
-</figure>
 
 
 ## 8. Preguntas Frecuentes sobre el Tren a Machu Picchu (FAQs)

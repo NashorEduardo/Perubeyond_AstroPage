@@ -48,6 +48,9 @@ imgAlbum:
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/05-moray-anfiteatro-agricola.webp"
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp"
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/07-valle-sagrado-urubamba-rio-paisaje.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/08-ollantaytambo-templo-del-sol-monolitos.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/12-moray-circulos-concentricos.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/10-chinchero-iglesia-colonial.webp"
 ---
 
 O **Vale Sagrado dos Incas** (*Valle Sagrado de los Incas*) é uma das regiões mais espetaculares, férteis e historicamente significativas de todo o continente sul-americano. Estendendo-se ao longo do vale serpenteante formado pelo rio Vilcanota (também reverenciado como rio Urubamba ou *Willkamayu* em quéchua), esta depressão geográfica privilegiada dos Andes peruanos funcionou como o verdadeiro coração agrícola, espiritual, científico e logístico do Império Inca (Tahuantinsuyo).
@@ -57,6 +60,14 @@ Localizado entre 2.790 e 2.970 metros acima do nível do mar, o vale repousa cer
 Hoje, percorrer o Vale Sagrado é uma etapa absolutamente indispensável para qualquer viajante que sonha em conhecer Machu Picchu e desbravar as maravilhas do Peru. Seja para admirar as milhares de piscinas de sal cintilantes em Maras, decifrar os laboratórios agrícolas concêntricos de Moray, subir os colossais terraços megalíticos de Ollantaytambo ou explorar as feiras artesanais tradicionais de Pisac e Chinchero, o Vale Sagrado entrega uma vivência andina que combina natureza monumental, arqueologia viva e acolhimento incomparável.
 
 Neste guia definitivo e aprofundado preparado pela equipe de especialistas da **Peru Beyond**, você encontrará todas as informações práticas, históricas e logísticas para planejar seu roteiro perfeito pelo Vale Sagrado: altitudes exatas, tipos de ingressos, opções de transporte, tempos de deslocamento e segredos locais que transformarão sua viagem em uma experiência inesquecível.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>2.800 m</strong><span>Altitude média, 600 m abaixo de Cusco</span></div>
+  <div class="bp-stat"><strong>6</strong><span>Lugares essenciais neste guia</span></div>
+  <div class="bp-stat"><strong>3.000+</strong><span>Poços de sal nas Salinas de Maras</span></div>
+  <div class="bp-stat"><strong>70 PEN</strong><span>Boleto Turístico parcial (Circuito III)</span></div>
+</div>
 
 ---
 
@@ -79,6 +90,19 @@ Para ajudá-lo a visualizar rapidamente as principais atrações do Vale Sagrado
 
 
 ![Terraços de Ollantaytambo](/images/ValleSagrado/ollantaytambo-3.webp)
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude dos sítios do Vale Sagrado</p>
+  <p class="bp-chart-sub">Metros acima do nível do mar</p>
+  <div class="bp-bar"><span>Chinchero</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>3.762 m</b></div>
+  <div class="bp-bar"><span>Moray</span><span class="bp-bar-track"><i style="--v:93%"></i></span><b>3.500 m</b></div>
+  <div class="bp-bar"><span>Salinas de Maras</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>3.380 m</b></div>
+  <div class="bp-bar"><span>Pisac</span><span class="bp-bar-track"><i style="--v:79%"></i></span><b>2.972 m</b></div>
+  <div class="bp-bar"><span>Urubamba</span><span class="bp-bar-track"><i style="--v:76%"></i></span><b>2.870 m</b></div>
+  <div class="bp-bar"><span>Ollantaytambo</span><span class="bp-bar-track"><i style="--v:74%"></i></span><b>2.792 m</b></div>
+  <p class="bp-chart-note">Altitudes do quadro comparativo. Chinchero é o ponto mais alto: visite quando já estiver aclimatado.</p>
+</div>
 
 ## 2. Por que o Vale Sagrado era Tão Crucial para o Império Inca?
 
@@ -118,6 +142,18 @@ Situada a cerca de 33 km a nordeste de Cusco (45 minutos de van), Pisac é a por
 - **O Mercado Artesanal de Pisac:** Na praça principal da vila colonial, debaixo de acácias centenárias, acontece diariamente uma das feiras mais vibrantes do Peru. Artesãos de dezenas de comunidades andinas descem das montanhas usando trajes tradicionais para vender peças de cerâmica cusquenha, tapetes de lã de alpaca, joias em prata 950 com incrustações de concha spondylus e tecidos feitos em teares manuais.
 - **Dica de Fotografia:** O setor dos terraços inferiores de Pisac rende as melhores fotos panorâmicas no início da manhã (entre 08:30 e 10:30), quando o sol ilumina lateralmente as curvas dos terraços e a neblina matinal se dissipa pelo vale do Vilcanota.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/01-pisac-terrazas-incas-valle.webp" alt="Terraços incas de Pisac no Vale Sagrado" loading="lazy" />
+    <figcaption>Pisac: terraços cerimoniais pendurados na montanha sobre o vale.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/02-mercado-artesanal-pisac-textiles.webp" alt="Artesanato andino no mercado de Pisac" loading="lazy" />
+    <figcaption>O mercado artesanal de Pisac, ideal para comprar lembranças feitas à mão.</figcaption>
+  </figure>
+</div>
+
 ### 3.2. Ollantaytambo: A Cidade Inca Viva e Fortaleza Megalítica
 Ollantaytambo é um dos lugares mais extraordinários do mundo porque sua estrutura urbana é a única cidade inca continuamente habitada desde o século XV até os dias atuais. Suas ruas empedradas estreitas (*canchas*), muros de cantaria original e canais de água cristalina que correm pelas calçadas transportam o visitante de volta no tempo.
 
@@ -126,12 +162,36 @@ Ollantaytambo é um dos lugares mais extraordinários do mundo porque sua estrut
 - **Armazenamento de Grãos (*Qolqas*):** No morro oposto de Pinkuylluna, você avistará grandes depósitos incas construídos no alto do precipício, estrategicamente posicionados para aproveitar as correntes de vento frio e manter o milho preservado por anos.
 - **Hub Ferroviário:** Ollantaytambo abriga a principal estação ferroviária de onde partem os trens da PeruRail e Inca Rail em direção a Machu Picchu (Aguas Calientes), tornando-a a parada logística ideal para concluir o dia.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/08-ollantaytambo-templo-del-sol-monolitos.webp" alt="Monólitos do Templo do Sol em Ollantaytambo" loading="lazy" />
+    <figcaption>Os monólitos de pórfiro rosado do Templo do Sol, no alto da fortaleza de Ollantaytambo.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/15-pinkuylluna-colcas-ollantaytambo.webp" alt="Armazéns incas de Pinkuylluna diante de Ollantaytambo" loading="lazy" />
+    <figcaption>As qollqas de Pinkuylluna: armazéns construídos no alto para conservar alimentos com o ar frio.</figcaption>
+  </figure>
+</div>
+
 ### 3.3. Chinchero: Tradição Têxtil Viva e Arquitetura Sincrética
 Localizado a 3.762 metros de altitude na planície que liga Cusco ao vale, Chinchero é famoso como a terra dos mestres tecelões andinos e o palácio de repouso do imperador Túpac Inca Yupanqui.
 
 - **Centros Têxteis Comunitários:** Visitar Chinchero é uma experiência cultural profundamente autêntica. Associações de tecelãs quéchuas realizam demonstrações ao vivo revelando como tosam e lavam a lã de ovelha e alpaca com a raiz silvestre *saqta*, como fiam no fuso manual (*k'anti*) e como tingem os fios utilizando apenas ingredientes 100% naturais: a cochonilha (parasita do cacto que rende desde vermelhos intensos até tons de roxo), folhas de *chilca* para verdes esmeralda, e sulfato de ferro para fixação.
 - **A Igreja Colonial de Nossa Senhora de Montserrat:** Construída no início do século XVII sobre as bases megalíticas do palácio de Túpac Inca Yupanqui, esta igreja possui um interior barroco fascinante coberto de murais bíblicos andinos pintados pelo artista indígena Mateo Pérez de Alesio e altares de cedro talhado em folha de ouro.
 - **Feira de Domingo:** Aos domingos, Chinchero abriga um mercado tradicional de escambo (*troque*), onde camponeses das comunidades altas trocam batatas nativas e favas secas por frutas e produtos das zonas tropicais.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/10-chinchero-iglesia-colonial.webp" alt="Igreja colonial de Chinchero sobre muros incas" loading="lazy" />
+    <figcaption>A igreja de Chinchero foi erguida sobre o palácio do Inca Túpac Yupanqui.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/11-chinchero-llamas-andenes.webp" alt="Lhamas pastando junto aos muros incas de Chinchero" loading="lazy" />
+    <figcaption>Lhamas pastando junto aos muros incas de Chinchero, a 3.762 m.</figcaption>
+  </figure>
+</div>
 
 ### 3.4. Moray: O Centro de Experimentação e Aclimatação Agrícola
 Escondido entre colinas ondulantes a 3.500 metros de altitude, Moray parece uma colossal cratera desenhada por divindades. Trata-se de quatro depressões naturais elípticas onde os Incas construíram terraços circulares concêntricos dotados de canais de irrigação e escadarias embutidas de pedra chamadas *sarunas*.
@@ -147,6 +207,18 @@ Encravadas na garganta íngreme da montanha Qaqawiñay, a 3.200 metros de altitu
 - **Propriedades Gastronômicas do Sal Rosa de Maras:** O sal colhido em Maras é naturalmente rico em ferro, magnésio, zinco, cálcio e potássio, com teor de sódio significativamente inferior ao sal marinho refinado comum. Reconhecido internacionalmente por chefs renomados da gastronomia peruana e mundial, é um presente perfeito para levar de recordação.
 - **Preservação e Normas de Visita:** Para preservar a pureza sanitária do sal consumido no Peru e exportado internacionalmente, desde 2019 não é mais permitido caminhar por cima das bordas de barro entre as piscinas. Os visitantes contemplam e fotografam esse espetáculo visual a partir de mirantes suspensos especialmente construídos para oferecer vistas panorâmicas espetaculares.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/12-moray-circulos-concentricos.webp" alt="Terraços circulares concêntricos de Moray" loading="lazy" />
+    <figcaption>Moray: terraços circulares com diferenças de temperatura de até 15 °C entre o fundo e o topo.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/13-maras-pozas-de-sal.webp" alt="Poços de sal das Salinas de Maras" loading="lazy" />
+    <figcaption>Os poços de Maras pertencem a mais de 350 famílias da comunidade.</figcaption>
+  </figure>
+</div>
+
 ### 3.6. Urubamba: Oásis Climático e Capital Gastronômica do Vale
 Urubamba repousa no coração geográfico mais plano e acolhedor do vale, a 2.871 metros de altitude. Protegida pelos picos nevados Chicón e Pumahuanca, a cidade possui um ambiente pacífico, ar puro e os mais luxuriantes jardins da região.
 
@@ -158,6 +230,18 @@ Urubamba repousa no coração geográfico mais plano e acolhedor do vale, a 2.87
 
 
 ![Salinas de Maras, no Vale Sagrado](/images/Maras/F1.webp)
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/09-ollantaytambo-calles-incas.webp" alt="Rua de Ollantaytambo com bandeirinhas coloridas" loading="lazy" />
+    <figcaption>Ollantaytambo conserva o traçado urbano inca: suas ruas continuam habitadas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/14-ollantaytambo-fortaleza-vista.webp" alt="Vista do vilarejo e da fortaleza de Ollantaytambo" loading="lazy" />
+    <figcaption>Vista do vilarejo e dos terraços da fortaleza de Ollantaytambo.</figcaption>
+  </figure>
+</div>
 
 ## 4. Como Estruturar seu Roteiro: 3 Opções Práticas
 
@@ -180,8 +264,8 @@ Dependendo do tempo disponível no seu planejamento de viagem pelo Peru, selecio
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp" alt="Mulheres tecelãs tradicionais de Chinchero" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Chinchero: mestras tecelãs demonstrando técnicas seculares de fiação e tintura natural.</figcaption>
+  <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp" alt="Praça da igreja colonial e feira de tecidos de Chinchero" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Chinchero: na praça da igreja colonial vendem-se tecidos feitos com técnicas de tingimento natural transmitidas por séculos.</figcaption>
 </figure>
 
 
@@ -203,6 +287,14 @@ A imensa maioria dos sítios do Vale Sagrado não vende ingressos avulsos na por
 - **Tour Organizado (Compartilhado ou Privado):** A alternativa mais segura, prática e cômoda. Na Peru Beyond, os passeios incluem transporte executivo moderno, motorista profissional capacitado para estradas sinuosas andinas, guia oficial credenciado bilíngue e recolhimento no hotel.
 - **Transporte Público (*Colectivos*):** Vans compartilhadas partem da rua Pavitos (em Cusco) até Ollantaytambo por cerca de 12 a 15 soles. Embora baratas, não param nos sítios turísticos intermediários e exigem pegar múltiplos táxis locais para chegar a Maras ou Moray, encarecendo o dia e desperdiçando horas preciosas de sol.
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Boleto parcial · Circuito III</h4><ul><li>70 PEN estrangeiros / 40 PEN peruanos</li><li>Validade: 2 dias consecutivos</li><li>Inclui Pisac, Ollantaytambo, Chinchero e Moray</li><li>Ideal se você só fará o Vale Sagrado</li></ul></div>
+  <div class="bp-compare-col"><h4>Boleto geral · 10 dias</h4><ul><li>130 PEN estrangeiros / 70 PEN peruanos</li><li>Inclui os 4 sítios do Vale Sagrado</li><li>Soma 4 sítios arqueológicos de Cusco e mais</li><li>Ideal se ficar vários dias em Cusco</li></ul></div>
+</div>
+
+> **📌 Dado-Chave:** As Salinas de Maras não fazem parte do Boleto Turístico: pagam-se à parte (20 PEN) na guarita comunitária.
+
 ---
 
 ## 6. Dicas de Ouro dos Nossos Guias Especialistas
@@ -214,6 +306,17 @@ Para que sua experiência pelo Vale Sagrado supere todas as expectativas, siga e
 3. **Calçados Adequados com Tração:** Todos os sítios arqueológicos (especialmente Pisac e Ollantaytambo) contam com centenas de degraus de pedra inca original, que podem ser escorregadios ou irregulares. Esqueça sandálias ou sapatos de solado liso; use tênis de caminhada com boa aderência ou botas de trekking amaciadas.
 4. **Dinheiro em Espécie (Soles):** Em muitas aldeias do vale e principalmente no mercado de Pisac e nas Salinas de Maras, os pagamentos com cartão de crédito são inviáveis ou cobram taxas adicionais de 5% a 8%. Leve sempre notas pequenas (10, 20 e 50 soles) e moedas para compras de artesanato, banheiros comunitários e gorjetas.
 5. **Combinação Inteligente com Machu Picchu:** Se o seu objetivo é visitar Machu Picchu no dia seguinte, coordene seu passeio pelo Vale Sagrado para pernoitar em Ollantaytambo ou pegar o trem da noite para Aguas Calientes. Você evitará o desgaste desnecessário de subir e descer a serra entre Cusco e o vale várias vezes.
+
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Manhã · Saída de Cusco</strong><span>Com bagagem de mão leve e o seu passeio pelo Vale Sagrado.</span></div>
+  <div class="bp-step"><strong>Meio-dia · Almoço em Urubamba</strong><span>Bufê campestre com produtos do vale.</span></div>
+  <div class="bp-step"><strong>15h30 a 16h00 · Ollantaytambo</strong><span>Termine o passeio na estação em vez de voltar 2 horas a Cusco.</span></div>
+  <div class="bp-step"><strong>Tarde · Trem para Aguas Calientes</strong><span>Cerca de 1h40 de viagem panorâmica.</span></div>
+  <div class="bp-step"><strong>Dia seguinte · Machu Picchu</strong><span>Entre nos primeiros horários sem acordar às 3h00.</span></div>
+</div>
+
+> **💡 Dica Peru Beyond:** Se o tempo for curto, o passeio Super Vale Sagrado reúne Chinchero, Moray, Maras e Ollantaytambo em um dia. Se preferir ir sem pressa, divida o vale em dois dias.
 
 ---
 

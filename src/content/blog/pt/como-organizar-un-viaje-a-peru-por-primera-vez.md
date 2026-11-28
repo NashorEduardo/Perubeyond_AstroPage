@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/05-cusco-calle-piedra-12-angulos.webp"
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/06-valle-sagrado-terrazas-pisac.webp"
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/07-lago-titicaca-islas-flotantes-uros.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/08-cusco-plaza-de-armas-atardecer.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/10-laguna-humantay-turquesa.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/13-machu-picchu-circuito-panoramico.webp"
 ---
 
 Poucos lugares no mundo despertam tanta emoção quanto o Peru. Em um único país, você encontra uma das Sete Maravilhas do Mundo Moderno, a capital gastronômica mais premiada da América Latina, dunas gigantes no deserto costeiro e cordilheiras andinas coroadas de neve eterna. Não é à toa que **viajar para o Peru pela primeira vez** é o sonho de milhares de viajantes.
@@ -54,6 +57,14 @@ Poucos lugares no mundo despertam tanta emoção quanto o Peru. Em um único pa�
 No entanto, a fantástica diversidade geográfica do país exige planejamento atento: qual é a ordem certa para não passar mal com a altitude (*soroche*)? Com quanta antecedência reservar os trens e ingressos de Machu Picchu? O que levar na mala? Quanto custa em média a viagem?
 
 Neste guia definitivo e detalhado, elaborado pela equipe de especialistas da **Peru Beyond**, compartilhamos o passo a passo completo para planejar sua primeira viagem dos sonhos ao Peru em 2026 e 2027: cronogramas, roteiros inteligentes, documentos oficiais, orçamento real e os erros mais comuns que você deve evitar.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>7–10 dias</strong><span>A duração que a maioria escolhe na primeira viagem</span></div>
+  <div class="bp-stat"><strong>4–6 meses</strong><span>Antecedência ideal para Machu Picchu na alta temporada</span></div>
+  <div class="bp-stat"><strong>600 m</strong><span>O Vale Sagrado fica mais baixo que Cusco</span></div>
+  <div class="bp-stat"><strong>3 regiões</strong><span>Costa, Andes e Amazônia em uma só viagem</span></div>
+</div>
 
 ---
 
@@ -108,6 +119,17 @@ Em razão das regras rígidas de preservação ambiental e arqueológica, os ing
 </div>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">Com quanta antecedência reservar cada item?</p>
+  <p class="bp-chart-sub">Meses antes da viagem (alta temporada)</p>
+  <div class="bp-bar"><span>Trilha Inca Clássica</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>6–8 meses</b></div>
+  <div class="bp-bar"><span>Ingressos de Machu Picchu</span><span class="bp-bar-track"><i style="--v:75%"></i></span><b>4–6 meses</b></div>
+  <div class="bp-bar"><span>Trens panorâmicos</span><span class="bp-bar-track"><i style="--v:75%"></i></span><b>4–6 meses</b></div>
+  <div class="bp-bar"><span>Voos e hotéis</span><span class="bp-bar-track"><i style="--v:38%"></i></span><b>2–3 meses</b></div>
+  <div class="bp-bar"><span>Seguro, roupas e farmácia</span><span class="bp-bar-track"><i style="--v:12%"></i></span><b>2–4 semanas</b></div>
+  <p class="bp-chart-note">Escala editorial da Peru Beyond baseada no cronograma deste guia. Na baixa temporada há mais margem.</p>
+</div>
+
 ## 3. Documentação e Requisitos Oficiais de Entrada no Peru
 
 - **RG Original para Brasileiros:** Cidadãos brasileiros podem viajar apenas com o documento de identidade civil (RG) original em bom estado, com menos de 10 anos de emissão. CNH, certidão de nascimento ou carteiras de classe (OAB, CRM) **não são aceitas** pela imigração.
@@ -119,6 +141,18 @@ Em razão das regras rígidas de preservação ambiental e arqueológica, os ing
 
 
 ![Praça de Armas de Cusco, primeiro destino da viagem](/images/Cuzco/cusco.webp)
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/11-paracas-islas-ballestas-arco.webp" alt="Formações rochosas das Ilhas Ballestas em Paracas" loading="lazy" />
+    <figcaption>Ilhas Ballestas: o passeio de lancha mais famoso da costa sul, a cerca de 3h30 de Lima.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/12-lima-palacio-arzobispal-balcones.webp" alt="Palácio Arcebispal de Lima com sacadas coloniais" loading="lazy" />
+    <figcaption>Lima colonial: sacadas de madeira entalhada no centro histórico, Patrimônio da Humanidade.</figcaption>
+  </figure>
+</div>
 
 ## 4. Como Vencer o Soroche: A Rota Inteligente de Aclimatação
 
@@ -155,6 +189,29 @@ A **Estratégia Escalonada da Peru Beyond** elimina esse risco:
 </div>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude de cada etapa do roteiro</p>
+  <p class="bp-chart-sub">Metros acima do nível do mar: suba aos poucos</p>
+  <div class="bp-bar"><span>Lima / Paracas</span><span class="bp-bar-track"><i style="--v:2%"></i></span><b>0 m</b></div>
+  <div class="bp-bar"><span>Machu Picchu</span><span class="bp-bar-track"><i style="--v:47%"></i></span><b>2.430 m</b></div>
+  <div class="bp-bar"><span>Vale Sagrado</span><span class="bp-bar-track"><i style="--v:54%"></i></span><b>2.800 m</b></div>
+  <div class="bp-bar"><span>Cusco</span><span class="bp-bar-track"><i style="--v:65%"></i></span><b>3.399 m</b></div>
+  <div class="bp-bar"><span>Laguna Humantay</span><span class="bp-bar-track"><i style="--v:81%"></i></span><b>4.200 m</b></div>
+  <div class="bp-bar"><span>Montanha Colorida</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5.200 m</b></div>
+  <p class="bp-chart-note">Altitudes aproximadas. Regra de ouro: deixe os passeios acima de 4.000 m para o final da viagem.</p>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/08-cusco-plaza-de-armas-atardecer.webp" alt="Praça de Armas de Cusco ao entardecer" loading="lazy" />
+    <figcaption>Cusco (3.399 m): aproveite depois do Vale Sagrado, quando o corpo já estiver aclimatado.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/09-montana-7-colores-vinicunca.webp" alt="Montanha das 7 Cores Vinicunca com céu limpo" loading="lazy" />
+    <figcaption>A Montanha das 7 Cores (5.200 m) fica no fim do roteiro, nunca no dia seguinte à chegada.</figcaption>
+  </figure>
+</div>
+
 ## 5. Orçamento Real, Moeda e Gastos Diários
 
 O Peru oferece uma excelente relação custo-benefício para os brasileiros:
@@ -171,6 +228,16 @@ O Peru oferece uma excelente relação custo-benefício para os brasileiros:
 </figure>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">Orçamento referencial por pessoa conforme a duração</p>
+  <p class="bp-chart-sub">USD, faixa superior de cada roteiro do quadro comparativo</p>
+  <div class="bp-bar"><span>5 dias / 4 noites</span><span class="bp-bar-track"><i style="--v:30%"></i></span><b>$550 – $950</b></div>
+  <div class="bp-bar"><span>7 dias / 6 noites</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>$950 – $1.600</b></div>
+  <div class="bp-bar"><span>10 dias / 9 noites</span><span class="bp-bar-track"><i style="--v:72%"></i></span><b>$1.400 – $2.300</b></div>
+  <div class="bp-bar"><span>12 a 15 dias</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>$1.900 – $3.200</b></div>
+  <p class="bp-chart-note">Faixas referenciais sem o voo internacional. Variam conforme temporada, hotéis e serviços.</p>
+</div>
+
 ## 6. O que Levar na Mala: Roupas em Camadas
 
 No clima andino, o dia começa frio, esquenta bastante sob o sol do meio-dia e volta a esfriar intensamente à noite:
@@ -185,6 +252,13 @@ No clima andino, o dia começa frio, esquenta bastante sob o sol do meio-dia e v
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Vale Sagrado dos Incas: terraços agrícolas ceremoniais esculpidos nas encostas.</figcaption>
 </figure>
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/10-laguna-humantay-turquesa.webp" alt="Laguna Humantay de águas turquesa aos pés da geleira" loading="lazy" />
+    <figcaption>Laguna Humantay (4.200 m): passeio de um dia ideal para a reta final da viagem.</figcaption>
+  </figure>
+</div>
 
 ## 7. Os 10 Erros Mais Frequentes de Quem Viaja pela Primeira Vez
 
@@ -206,6 +280,14 @@ No clima andino, o dia começa frio, esquenta bastante sob o sol do meio-dia e v
 9. **Viajar sem seguro viagem:** Atendimentos particulares no exterior podem custar caro.
 10. **Tentar fazer muitas cidades em poucos dias:** O cansaço atrapalha o encanto da viagem.
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Erros típicos de primeira viagem</h4><ul><li>Achar que o ingresso se compra na porta</li><li>Subir a 5.000 m no primeiro dia</li><li>Trem que chega depois do horário de entrada</li><li>Levar malas grandes no trem</li><li>Querer ver 6 regiões em 6 dias</li></ul></div>
+  <div class="bp-compare-col"><h4>O que faz um viajante preparado</h4><ul><li>Compra Machu Picchu com meses de antecedência</li><li>Dorme primeiro no Vale Sagrado</li><li>Deixa 1h30 entre o trem e a entrada</li><li>Viaja com mochila de 5 a 8 kg</li><li>Escolhe menos destinos e aproveita com calma</li></ul></div>
+</div>
+
+> **💡 Dica Peru Beyond:** Na primeira viagem, comece pela costa (Lima, Paracas ou Huacachina), suba ao Vale Sagrado, visite Machu Picchu e deixe Cusco e as montanhas altas para o final. É a sequência mais tranquila para o corpo.
+
 ---
 
 ## 8. Por que Reservar sua Primeira Viagem com a Peru Beyond?
@@ -220,6 +302,12 @@ Conheça nossos pacotes mais procurados:
 - [Cusco, Vale Sagrado e Machu Picchu 4 Dias / 3 Noites](/pt/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n)
 - [Lima, Paracas, Huacachina e Machu Picchu 7 Dias / 6 Noites](/pt/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias)
 - [Completo Peru: Lima, Huacachina, Machu Picchu e Montanha Colorida 10 Dias](/pt/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias)
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/13-machu-picchu-circuito-panoramico.webp" alt="Machu Picchu visto do circuito panorâmico" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Uma primeira viagem ao Peru bem planejada termina com esta vista: Machu Picchu desde os terraços altos.</figcaption>
+</figure>
 
 ---
 

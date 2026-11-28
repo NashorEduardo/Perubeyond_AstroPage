@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/05-cusco-calle-piedra-12-angulos.webp"
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/06-valle-sagrado-terrazas-pisac.webp"
   - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/07-lago-titicaca-islas-flotantes-uros.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/08-cusco-plaza-de-armas-atardecer.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/10-laguna-humantay-turquesa.webp"
+  - "/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/13-machu-picchu-circuito-panoramico.webp"
 ---
 
 Very few nations on Earth combine a New 7 Wonder of the World, the recognized gastronomic capital of the Americas, towering Pacific coastal dunes, and snowcapped Andean peaks exceeding 6,000 meters in a single journey. Because of this extraordinary variety, **first time travel to Peru** is high on the bucket list of discerning travelers worldwide.
@@ -54,6 +57,14 @@ Very few nations on Earth combine a New 7 Wonder of the World, the recognized ga
 Yet, planning an initial trip across such contrasting landscapes can feel daunting: In what order should you visit cities to prevent altitude sickness? How far in advance do train and Machu Picchu tickets need to be secured? What documents are required? How much cash should you budget?
 
 In this definitive 2026-2027 planning guide created by the veteran guides and logistical architects at **Peru Beyond**, we guide you step-by-step through designing your dream journey: realistic timelines, tested itineraries, border regulations, cost estimates, and the ten most common first-timer mistakes you must avoid.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>7–10 days</strong><span>The trip length most first-timers choose</span></div>
+  <div class="bp-stat"><strong>4–6 months</strong><span>Ideal lead time for Machu Picchu in high season</span></div>
+  <div class="bp-stat"><strong>600 m</strong><span>The Sacred Valley sits lower than Cusco</span></div>
+  <div class="bp-stat"><strong>3 regions</strong><span>Coast, Andes and Amazon in a single trip</span></div>
+</div>
 
 ---
 
@@ -108,6 +119,17 @@ Because Peru enforces strict heritage conservation laws, waiting until the last 
 </div>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">How far ahead should you book each item?</p>
+  <p class="bp-chart-sub">Months before the trip (high season)</p>
+  <div class="bp-bar"><span>Classic Inca Trail</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>6–8 months</b></div>
+  <div class="bp-bar"><span>Machu Picchu tickets</span><span class="bp-bar-track"><i style="--v:75%"></i></span><b>4–6 months</b></div>
+  <div class="bp-bar"><span>Panoramic trains</span><span class="bp-bar-track"><i style="--v:75%"></i></span><b>4–6 months</b></div>
+  <div class="bp-bar"><span>Flights and hotels</span><span class="bp-bar-track"><i style="--v:38%"></i></span><b>2–3 months</b></div>
+  <div class="bp-bar"><span>Insurance, gear, first aid</span><span class="bp-bar-track"><i style="--v:12%"></i></span><b>2–4 weeks</b></div>
+  <p class="bp-chart-note">Peru Beyond editorial scale based on the timeline in this guide. Low season allows more flexibility.</p>
+</div>
+
 ## 3. Official Entry Requirements and Documents for Peru
 
 Entering Peru as an international tourist is remarkably straightforward:
@@ -121,6 +143,18 @@ Entering Peru as an international tourist is remarkably straightforward:
 
 
 ![Plaza de Armas in Cusco, the first stop of the trip](/images/Cuzco/cusco.webp)
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/11-paracas-islas-ballestas-arco.webp" alt="Rock arch formations of the Ballestas Islands in Paracas" loading="lazy" />
+    <figcaption>Ballestas Islands: the most popular boat trip on the south coast, about 3.5 hours from Lima.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/12-lima-palacio-arzobispal-balcones.webp" alt="Archbishop’s Palace of Lima with colonial balconies" loading="lazy" />
+    <figcaption>Colonial Lima: carved wooden balconies in the UNESCO-listed historic center.</figcaption>
+  </figure>
+</div>
 
 ## 4. The Smart Altitude Strategy: Avoiding Soroche Step by Step
 
@@ -157,6 +191,29 @@ Step 5: High-Altitude Treks     ──► Humantay Lake (4,200 m) or Rainbow Mou
 </div>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude of each stage of the route</p>
+  <p class="bp-chart-sub">Meters above sea level: climb gradually</p>
+  <div class="bp-bar"><span>Lima / Paracas</span><span class="bp-bar-track"><i style="--v:2%"></i></span><b>0 m</b></div>
+  <div class="bp-bar"><span>Machu Picchu</span><span class="bp-bar-track"><i style="--v:47%"></i></span><b>2,430 m</b></div>
+  <div class="bp-bar"><span>Sacred Valley</span><span class="bp-bar-track"><i style="--v:54%"></i></span><b>2,800 m</b></div>
+  <div class="bp-bar"><span>Cusco</span><span class="bp-bar-track"><i style="--v:65%"></i></span><b>3,399 m</b></div>
+  <div class="bp-bar"><span>Humantay Lake</span><span class="bp-bar-track"><i style="--v:81%"></i></span><b>4,200 m</b></div>
+  <div class="bp-bar"><span>Rainbow Mountain</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5,200 m</b></div>
+  <p class="bp-chart-note">Approximate altitudes. Golden rule: save excursions above 4,000 m for the end of your trip.</p>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/08-cusco-plaza-de-armas-atardecer.webp" alt="Cusco main square at sunset" loading="lazy" />
+    <figcaption>Cusco (3,399 m): enjoy it after the Sacred Valley, once your body has acclimatized.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/09-montana-7-colores-vinicunca.webp" alt="Rainbow Mountain Vinicunca under clear skies" loading="lazy" />
+    <figcaption>Rainbow Mountain (5,200 m) belongs at the end of the itinerary, never the day after landing.</figcaption>
+  </figure>
+</div>
+
 ## 5. Realistic Travel Budget, Currency & Payments
 
 Peru offers outstanding value across all travel styles. Here is a realistic cost breakdown for 2026:
@@ -186,6 +243,16 @@ Peru offers outstanding value across all travel styles. Here is a realistic cost
 </figure>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">Reference budget per person by trip length</p>
+  <p class="bp-chart-sub">USD, upper range of each itinerary in the comparison table</p>
+  <div class="bp-bar"><span>5 days / 4 nights</span><span class="bp-bar-track"><i style="--v:30%"></i></span><b>$550 – $950</b></div>
+  <div class="bp-bar"><span>7 days / 6 nights</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>$950 – $1,600</b></div>
+  <div class="bp-bar"><span>10 days / 9 nights</span><span class="bp-bar-track"><i style="--v:72%"></i></span><b>$1,400 – $2,300</b></div>
+  <div class="bp-bar"><span>12 to 15 days</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>$1,900 – $3,200</b></div>
+  <p class="bp-chart-note">Reference ranges excluding international flights. They vary by season, hotels and services.</p>
+</div>
+
 ## 6. Practical Tips: Electricity, Weather & Packing
 
 ### 6.1. Electricity and Plugs
@@ -205,6 +272,13 @@ Andean weather features dramatic intraday temperature shifts:
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Sacred Valley of the Incas: breathtaking mountain terraces overlooking the Urubamba.</figcaption>
 </figure>
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/10-laguna-humantay-turquesa.webp" alt="Turquoise Humantay Lake beneath the glacier" loading="lazy" />
+    <figcaption>Humantay Lake (4,200 m): an ideal day trip for the final stretch of your journey.</figcaption>
+  </figure>
+</div>
 
 ## 7. The 10 Most Common First-Timer Mistakes in Peru
 
@@ -228,6 +302,14 @@ Avoid these frequent pitfalls to guarantee a smooth experience:
 9. **Traveling without medical travel insurance:** Emergency high-altitude evacuation or private clinic care can be costly without coverage.
 10. **Trying to see the entire country in 5 days:** Rushing through six cities leaves you exhausted. Prioritize quality and depth.
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Typical first-timer mistakes</h4><ul><li>Thinking you can buy tickets at the gate</li><li>Climbing to 5,000 m on day one</li><li>A train arriving after your entry slot</li><li>Bringing big suitcases on the train</li><li>Trying to see 6 regions in 6 days</li></ul></div>
+  <div class="bp-compare-col"><h4>What a well-prepared traveler does</h4><ul><li>Books Machu Picchu months in advance</li><li>Sleeps in the Sacred Valley first</li><li>Leaves 1h 30m between train and entry</li><li>Travels with a 5 to 8 kg daypack</li><li>Chooses fewer places and enjoys them slowly</li></ul></div>
+</div>
+
+> **💡 Peru Beyond Tip:** On your first visit, start on the coast (Lima, Paracas or Huacachina), move up to the Sacred Valley, visit Machu Picchu and leave Cusco and the high mountains for last. It is the sequence that is easiest on your body.
+
 ---
 
 ## 8. Why Plan Your First Peru Trip with Peru Beyond?
@@ -244,6 +326,12 @@ Explore our top-rated classic packages for first-time visitors:
 - [Cusco, Sacred Valley & Machu Picchu Tour 4 Days / 3 Nights](/en/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n)
 - [Lima, Paracas, Huacachina & Machu Picchu 7 Days / 6 Nights](/en/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias)
 - [Complete Peru: Lima, Huacachina, Machu Picchu & Rainbow Mountain 10 Days](/en/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias)
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/como-organizar-un-viaje-a-peru-por-primera-vez/13-machu-picchu-circuito-panoramico.webp" alt="Machu Picchu seen from the panoramic circuit" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">A well-planned first trip to Peru ends with this view: Machu Picchu from the upper terraces.</figcaption>
+</figure>
 
 ---
 

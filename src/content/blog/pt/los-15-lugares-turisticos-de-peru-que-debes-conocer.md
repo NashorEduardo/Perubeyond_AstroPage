@@ -47,6 +47,10 @@ imgAlbum:
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/05-canon-colca-vuelo-condor.webp"
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/06-lago-titicaca-taquile-uros.webp"
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/07-selva-amazonica-puerto-maldonado.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/08-machu-picchu-ciudadela.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/09-cusco-plaza-de-armas.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/12-islas-ballestas-paracas.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/14-palcoyo-cordillera-colores.webp"
 ---
 
 O Peru é um dos países mais impressionantes e diversos de todo o planeta. Pouquíssimos lugares no mundo reúnem em um só território tantas paisagens antagônicas: do litoral desértico banhado pelo Oceano Pacífico às geleiras andinas que ultrapassam os 6.000 metros de altitude, culminando na densa floresta amazônica.
@@ -54,6 +58,14 @@ O Peru é um dos países mais impressionantes e diversos de todo o planeta. Pouq
 Se você está planejando sua viagem e quer saber quais são os **lugares turísticos do Peru** que realmente valem cada minuto do seu roteiro, este guia é seu mapa completo. Seja para sentir a energia ancestral dos santuários incas, se emocionar com o voo dos condores ou descer dunas douradas de prancha no deserto, o Peru reserva experiências transformadoras.
 
 Nesta mega-guia preparada pelos guías e especialistas da **Peru Beyond**, apresentamos os **15 melhores lugares turísticos do Peru**, com altitudes, tempo sugerido, dicas práticas e fotos para planejar sua viagem em 2026 e 2027.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>15</strong><span>Destinos imperdíveis neste guia</span></div>
+  <div class="bp-stat"><strong>28 de 32</strong><span>Climas do planeta presentes no Peru</span></div>
+  <div class="bp-stat"><strong>0–5.200 m</strong><span>Do nível do mar à Montanha Colorida</span></div>
+  <div class="bp-stat"><strong>4 circuitos</strong><span>Para agrupar os destinos por proximidade</span></div>
+</div>
 
 ---
 
@@ -79,6 +91,23 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 | **14. Linhas de Nazca** | Ica (Deserto de Nazca) | 520 m / 1.706 ft | 1 Dia | Fácil (Voo panorâmico) · Mistério |
 | **15. Lago Titicaca & Cânion do Colca** | Puno / Arequipa | 3.812 m – 3.635 m | 2 a 3 Dias | Moderada · Ilhas flutuantes e condores |
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude dos principais destinos</p>
+  <p class="bp-chart-sub">Metros acima do nível do mar: planeje a aclimatação</p>
+  <div class="bp-bar"><span>Montanha Colorida</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5.200 m</b></div>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:94%"></i></span><b>4.900 m</b></div>
+  <div class="bp-bar"><span>Ausangate</span><span class="bp-bar-track"><i style="--v:88%"></i></span><b>4.600 m</b></div>
+  <div class="bp-bar"><span>Laguna Humantay</span><span class="bp-bar-track"><i style="--v:81%"></i></span><b>4.200 m</b></div>
+  <div class="bp-bar"><span>Lago Titicaca</span><span class="bp-bar-track"><i style="--v:73%"></i></span><b>3.812 m</b></div>
+  <div class="bp-bar"><span>Chinchero</span><span class="bp-bar-track"><i style="--v:72%"></i></span><b>3.762 m</b></div>
+  <div class="bp-bar"><span>Cusco</span><span class="bp-bar-track"><i style="--v:65%"></i></span><b>3.399 m</b></div>
+  <div class="bp-bar"><span>Machu Picchu</span><span class="bp-bar-track"><i style="--v:47%"></i></span><b>2.430 m</b></div>
+  <div class="bp-bar"><span>Huacachina</span><span class="bp-bar-track"><i style="--v:8%"></i></span><b>400 m</b></div>
+  <div class="bp-bar"><span>Paracas</span><span class="bp-bar-track"><i style="--v:1%"></i></span><b>0 m</b></div>
+  <p class="bp-chart-note">Altitudes do quadro comparativo deste guia.</p>
+</div>
+
 ---
 
 ## 2. Análise Detalhada dos 15 Melhores Pontos Turísticos do Peru
@@ -87,6 +116,12 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 - **Altitude:** 2.430 metros.
 - **Por que é imperdível:** Uma das Novas 7 Maravilhas do Mundo e Patrimônio da Humanidade pela UNESCO. Construída pelo imperador Pachacútec no século XV, a cidadela ergue-se misteriosa entre o Huayna Picchu e a selva alta subtropical.
 - **Dica Peru Beyond:** Reserve o **Circuito 2 (Rota Clássica)** com 4 a 6 meses de antecedência para garantir a clássica foto de cartão-postal a partir do terraço superior.
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/08-machu-picchu-ciudadela.webp" alt="Cidadela de Machu Picchu com o Huayna Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Machu Picchu: a cidadela inca entre montanhas de floresta alta, a 2.430 m.</figcaption>
+</figure>
 
 ### 2. Centro Histórico de Cusco e Templo do Sol Qoricancha
 - **Altitude:** 3.399 metros.
@@ -98,6 +133,18 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 - **Altitude:** 2.792 m a 2.972 m.
 - **Por que é imperdível:** Banhado pelo rio sagrado Urubamba, abriga a fortaleza de Pisac com seus terraços agrícolas nas montanhas e Ollantaytambo, a última "Cidade Inca Viva", com ruelas e canais de pedra preservados há seis séculos.
 - **Passeio sugerido:** [Tour Vale Sagrado Full Day com Almoço Buffet](/pt/tours/cusco/valle-sagrado-full-day-almuerzo-buffet).
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/09-cusco-plaza-de-armas.webp" alt="Praça de Armas de Cusco com a Catedral e a Companhia" loading="lazy" />
+    <figcaption>Cusco: a antiga capital inca, com a Catedral e a igreja da Companhia na Praça de Armas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/10-ollantaytambo-valle-sagrado.webp" alt="Vilarejo de Ollantaytambo cercado de montanhas no Vale Sagrado" loading="lazy" />
+    <figcaption>Ollantaytambo: vilarejo inca habitado e ponto de partida dos trens para Machu Picchu.</figcaption>
+  </figure>
+</div>
 
 ### 4. Montanha de 7 Cores (Vinicunca)
 
@@ -139,6 +186,18 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 - **Altitude:** 3.762 metros.
 - **Por que é imperdível:** Vilarejo famoso pelos palácios de Túpac Yupanqui e cooperativas de tecelãs que preservam técnicas milenares de tingimento com cochonilha e plantas nativas.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/18-salineras-de-maras.webp" alt="Salinas de Maras com centenas de poços de sal" loading="lazy" />
+    <figcaption>Salinas de Maras: poços de sal trabalhados por famílias locais há séculos.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/11-chinchero-iglesia-colonial.webp" alt="Igreja colonial de Chinchero" loading="lazy" />
+    <figcaption>Chinchero: igreja colonial erguida sobre muros incas, ao lado da feira de tecidos.</figcaption>
+  </figure>
+</div>
+
 ### 8. Oásis de Huacachina em Ica
 - **Altitude:** 400 metros.
 - **Por que é imperdível:** Uma lagoa natural cercada de palmeiras no meio das maiores dunas da América do Sul. Os passeios de buggy em alta velocidade e o pôr do sol no deserto são inesquecíveis.
@@ -158,6 +217,18 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 - **Altitude:** 0 a 150 metros.
 - **Por que é imperdível:** Única capital sul-americana com vista panorâmica para o oceano e casa dos melhores restaurantes do planeta (Central e Maido). O calçadão de Miraflores e o bairro boêmio de Barranco completam a visita.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/12-islas-ballestas-paracas.webp" alt="Arco rochoso das Ilhas Ballestas em Paracas" loading="lazy" />
+    <figcaption>Ilhas Ballestas: leões-marinhos, pinguins-de-humboldt e aves marinhas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/13-lima-plaza-mayor.webp" alt="Praça Maior de Lima com prédios coloniais amarelos" loading="lazy" />
+    <figcaption>Lima: a Plaza Mayor, coração do centro histórico declarado Patrimônio da Humanidade.</figcaption>
+  </figure>
+</div>
+
 ### 11. Cordilheira Colorida de Palcoyo
 - **Altitude:** 4.900 metros.
 - **Por que é imperdível:** A alternativa suave a Vinicunca: caminhada plana de apenas 30 a 40 minutos com vista para três montanhas coloridas e uma floresta de pedras.
@@ -168,10 +239,28 @@ Confira a visão geral dos 15 principais atrativos do país por região, altitud
 - **Por que é imperdível:** Circuito de alta montanha que contorna lagoas verde-esmeralda e azul-turquesa ao pé do Apu Ausangate, finalizando com um banho nas piscinas termais de Pacchanta.
 - **Passeio sugerido:** [Trekking 7 Lagoas de Ausangate](/pt/tours/cusco/trekking-7-lagunas-ausangate).
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/14-palcoyo-cordillera-colores.webp" alt="Cordilheira colorida de Palcoyo com alpacas" loading="lazy" />
+    <figcaption>Palcoyo: montanhas coloridas com trilha quase plana, ideal para quem quer menos esforço.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/15-ausangate-lagunas.webp" alt="Lagoas turquesa aos pés do Ausangate" loading="lazy" />
+    <figcaption>Ausangate: lagoas coloridas aos pés do Apu mais sagrado do sul andino.</figcaption>
+  </figure>
+</div>
+
 ### 13. Vale Sul de Cusco: Tipón, Pikillacta e Andahuaylillas
 - **Altitude:** 3.150 m a 3.560 m.
 - **Por que é imperdível:** Reúne a genial engenharia de fontes incas em Tipón, as ruínas pré-incas da civilização Wari em Pikillacta e a "Capela Sistina da América" em Andahuaylillas.
 - **Passeio sugerido:** [Tour Vale Sul Cusco](/pt/tours/cusco/valle-sur-cusco-tour).
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/16-tipon-valle-sur.webp" alt="Terraços e canais de água de Tipón no Vale Sul" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Tipón: terraços e canais incas por onde a água corre até hoje.</figcaption>
+</figure>
 
 ### 14. Linhas de Nazca
 - **Altitude:** 520 metros.
@@ -213,6 +302,29 @@ Viajar pelo Peru é também uma jornada pelos sabores mais premiados da culinár
 1. **Entrada com RG:** Brasileiros não precisam de passaporte nem de visto; basta apresentar a Carteira de Identidade (RG) original emitida há menos de 10 anos.
 2. **Câmbio Inteligente:** Leve Dólares em notas novinhas para trocar por Soles nas casas de câmbio de Lima (Miraflores) ou Cusco (Av. El Sol). Cartões como Nomad e Wise funcionam perfeitamente na maioria das atrações.
 3. **Apoio da Peru Beyond:** Nossa equipe conta com guias bilíngues com atendimento carinhoso e fluente para brasileiros, facilitando toda a comunicação e garantindo uma experiência acolhedora e memorável.
+
+
+> **📌 Dado-Chave:** Agrupe os destinos por proximidade geográfica: assim você não perde dias inteiros em traslados e respeita a aclimatação à altitude.
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Circuito Costa e Deserto · 3 a 4 dias</strong><span>Lima → Paracas (Ilhas Ballestas) → Ica e Huacachina → Nazca.</span></div>
+  <div class="bp-step"><strong>Circuito Arqueológico Imperial · 3 a 5 dias</strong><span>Cusco → Vale Sagrado (Pisac, Ollantaytambo, Chinchero, Maras e Moray) → Machu Picchu.</span></div>
+  <div class="bp-step"><strong>Circuito de Aventura e Montanha · 2 a 3 dias</strong><span>Laguna Humantay → Montanha Colorida ou Palcoyo → 7 Lagoas de Ausangate.</span></div>
+  <div class="bp-step"><strong>Extensão Altiplânica · 3 a 4 dias</strong><span>Rota do Sol → Lago Titicaca (Puno) → Arequipa e Cânion do Colca.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/17-islas-uros-titicaca.webp" alt="Ilhas flutuantes dos Uros no Lago Titicaca" loading="lazy" />
+    <figcaption>Ilhas dos Uros: comunidades que vivem sobre ilhas de totora no Titicaca.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/19-palcoyo-bosque-de-piedras.webp" alt="Floresta de pedras de Palcoyo" loading="lazy" />
+    <figcaption>A Floresta de Pedras de Palcoyo, parada do circuito de aventura e montanha.</figcaption>
+  </figure>
+</div>
+
+> **💡 Dica Peru Beyond:** Se você tem só uma semana, combine o circuito imperial (Cusco, Vale Sagrado e Machu Picchu) com um passeio de montanha. A costa pode ficar para uma segunda viagem.
 
 ## 3. Perguntas Frequentes (FAQs)
 

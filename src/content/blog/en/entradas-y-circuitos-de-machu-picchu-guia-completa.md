@@ -43,11 +43,22 @@ imgAlbum:
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/circuito-clasico-foto.webp"
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/terraza-superior-panoramica.webp"
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/huayna-picchu-vista.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/06-vista-clasica-ciudadela.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/07-templo-tres-ventanas.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/09-machu-picchu-panoramica-terrazas.webp"
 ---
 
 Planning a bucket-list journey to the seventh wonder of the modern world is an exhilarating milestone for any passionate traveler. However, visiting Machu Picchu in 2026 requires an understanding of recent official regulations. To protect this fragile UNESCO World Heritage sanctuary from the strain of overtourism and ensure sustainable visitor flow, Peru’s **Ministry of Culture** restructured the ancient citadel into **3 Primary Circuits encompassing 10 specialized sub-routes**.
 
 If you are researching **Machu Picchu tickets and circuits**, this comprehensive pillar guide explains which route aligns with your fitness level and photography ambitions, official entry costs, timetable windows, and why early planning is essential for a seamless adventure.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 · 10</strong><span>Official circuits and routes</span></div>
+  <div class="bp-stat"><strong>5,600</strong><span>Maximum daily visitors in high season</span></div>
+  <div class="bp-stat"><strong>3,082 m</strong><span>Summit of Machu Picchu Mountain (route 1-A)</span></div>
+  <div class="bp-stat"><strong>17:30</strong><span>Sanctuary closing time</span></div>
+</div>
 
 ---
 
@@ -82,6 +93,20 @@ To guarantee conservation for generations to come, the Peruvian government intro
 - **High Season (June 1 to October 15 and selected holiday weeks):** Expanded capacity of up to 5,600 visitors daily through dedicated overflow routes.
 
 > **›› Quechua History & Meaning:** In the ancestral Quechua language, *Machu* translates to "old" or "ancient," while *Pikchu* signifies "peak" or "pyramid." Built around 1450 CE under the reign of the visionary Inca Emperor **Pachacuti**, the citadel sits at an altitude of 2,430 m (7,972 ft) above sea level, perched dramatically between Andean peaks and the Amazon cloud forest.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Maximum visiting time per route</p>
+  <p class="bp-chart-sub">Hours inside the sanctuary depending on the route</p>
+  <div class="bp-bar"><span>1-A Machu Picchu Mountain</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>4.0–4.5 h</b></div>
+  <div class="bp-bar"><span>3-A Huayna Picchu</span><span class="bp-bar-track"><i style="--v:89%"></i></span><b>3.5–4.0 h</b></div>
+  <div class="bp-bar"><span>3-C Great Cavern</span><span class="bp-bar-track"><i style="--v:89%"></i></span><b>4.0 h</b></div>
+  <div class="bp-bar"><span>2-A Classic Route</span><span class="bp-bar-track"><i style="--v:67%"></i></span><b>2.5–3.0 h</b></div>
+  <div class="bp-bar"><span>2-B Lower Terrace</span><span class="bp-bar-track"><i style="--v:56%"></i></span><b>2.5 h</b></div>
+  <div class="bp-bar"><span>1-B Upper Terrace</span><span class="bp-bar-track"><i style="--v:44%"></i></span><b>2.0 h</b></div>
+  <div class="bp-bar"><span>3-B Designed Royalty</span><span class="bp-bar-track"><i style="--v:44%"></i></span><b>2.0 h</b></div>
+  <p class="bp-chart-note">Reference maximum times based on the comparison table in this guide.</p>
+</div>
 
 ---
 
@@ -133,6 +158,34 @@ If you are traveling to Peru for the first time, **Circuit 2 is the premier tick
 ![The towering peak of Huayna Picchu](/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/huayna-picchu-vista.webp)
 *The dramatic summit of Huayna Picchu overlooking the ancient ruins.*
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/05-senal-circuito-1-rutas.webp" alt="Circuit 1 sign listing routes 1A, 1B, 1C and 1D" loading="lazy" />
+    <figcaption>Official signage: each circuit has its own sign with the permitted routes.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/06-vista-clasica-ciudadela.webp" alt="Classic view of the Machu Picchu citadel" loading="lazy" />
+    <figcaption>The postcard shot is only possible on routes 1-B, 2-A and 2-B.</figcaption>
+  </figure>
+</div>
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Choose Circuit 1 or 2 if…</h4><ul><li>You want the postcard photo with Huayna Picchu behind</li><li>It is your first visit (2-A is the most complete)</li><li>You want to walk the urban sector and temples (Circuit 2)</li><li>You prefer a calm panoramic view (1-B)</li><li>You can book 3 to 5 months ahead</li></ul></div>
+  <div class="bp-compare-col"><h4>Choose Circuit 3 if…</h4><ul><li>You dream of climbing Huayna Picchu (3-A)</li><li>You travel with seniors: 3-B is the flattest</li><li>Circuit 2 tickets are sold out</li><li>You are interested in the royal sector and Water Mirrors</li><li>You do not mind missing the high postcard shot</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/07-templo-tres-ventanas.webp" alt="Temple of the Three Windows in the sacred sector" loading="lazy" />
+    <figcaption>Temple of the Three Windows, part of the walk through the urban and sacred sector.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/08-huayna-picchu-neblina.webp" alt="Huayna Picchu wrapped in mist" loading="lazy" />
+    <figcaption>Huayna Picchu (2,693 m): very limited permits, book 4 to 5 months ahead.</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 4. Official Rates and Ticket Prices 2026
@@ -146,6 +199,19 @@ Machu Picchu admission fees are set by Peru's Ministry of Culture:
 - **Youth & Children (Ages 3 to 17):** 70 PEN (~$19 USD).
 
 *Note: Budget an additional $120 - $210 USD for roundtrip scenic train tickets (PeruRail or Inca Rail), $24 USD for roundtrip Consettur shuttle buses between Aguas Calientes and the citadel gates, plus your certified local guide fee.*
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Official rates by category</p>
+  <p class="bp-chart-sub">Peruvian soles (PEN) per person</p>
+  <div class="bp-bar"><span>Foreigner + mountain</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>200 PEN</b></div>
+  <div class="bp-bar"><span>Foreigner standard</span><span class="bp-bar-track"><i style="--v:76%"></i></span><b>152 PEN</b></div>
+  <div class="bp-bar"><span>Andean Community + mountain</span><span class="bp-bar-track"><i style="--v:56%"></i></span><b>112 PEN</b></div>
+  <div class="bp-bar"><span>Foreign student</span><span class="bp-bar-track"><i style="--v:39%"></i></span><b>77 PEN</b></div>
+  <div class="bp-bar"><span>Child aged 3 to 17</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>70 PEN</b></div>
+  <div class="bp-bar"><span>Andean Community standard</span><span class="bp-bar-track"><i style="--v:32%"></i></span><b>64 PEN</b></div>
+  <p class="bp-chart-note">2026 reference rates as stated in this guide. Check the official platform before buying.</p>
+</div>
 
 ---
 
@@ -169,6 +235,16 @@ When booking through **Peru Beyond**, our local Cusco operations team secures yo
 - [Cusco & Machu Picchu 3D/2N](/en/tours/machupicchu/cusco-machu-picchu-3d-2n): The classic cultural escape.
 - [Cusco, Sacred Valley & Machu Picchu 4D/3N](/en/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n): The ideal acclimatization package.
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>1 · Pick date and circuit</strong><span>Decide whether you want the postcard shot (1-B, 2-A, 2-B) or a mountain climb (1-A, 3-A).</span></div>
+  <div class="bp-step"><strong>2 · Buy the ticket</strong><span>On the official platform, with each traveler’s exact passport details.</span></div>
+  <div class="bp-step"><strong>3 · Book the train</strong><span>Arriving in Aguas Calientes at least 1h 30m before your slot.</span></div>
+  <div class="bp-step"><strong>4 · Consettur bus</strong><span>Round trip from Aguas Calientes; about 30 minutes each way.</span></div>
+  <div class="bp-step"><strong>5 · Official guide</strong><span>Walking with a licensed guide helps you understand every building you see.</span></div>
+  <div class="bp-step"><strong>6 · On the day</strong><span>Original passport, QR ticket and a small daypack.</span></div>
+</div>
+
 ---
 
 ## 7. What to Pack for Machu Picchu (Daypack Checklist)
@@ -182,3 +258,11 @@ When booking through **Peru Beyond**, our local Cusco operations team secures yo
 - [ ] **Lightweight waterproof jacket or rain poncho**.
 - [ ] **Sturdy hiking shoes with gripping tread**.
 - [ ] **Cash in Peruvian Soles (PEN)** for restrooms (2 Soles) and lockers.
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/09-machu-picchu-panoramica-terrazas.webp" alt="Panoramic view of Machu Picchu and its farming terraces" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Machu Picchu from above: choosing the right circuit defines what you see and from where.</figcaption>
+</figure>
+
+> **💡 Peru Beyond Tip:** If your preferred circuit is sold out, do not give up on the visit: routes 3-B and 1-B usually have more availability and are still memorable experiences.

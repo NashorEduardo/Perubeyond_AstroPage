@@ -48,6 +48,9 @@ imgAlbum:
   - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/05-chinchero-demostracion-textil-asientos.webp"
   - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/06-bus-consettur-aguas-calientes.webp"
   - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/07-gastronomia-peruana-restaurante-cusco.webp"
+  - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/08-palcoyo-baja-exigencia.webp"
+  - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/09-tipon-valle-sur.webp"
+  - "/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/11-machu-picchu-vista-panoramica.webp"
 ---
 
 Viajar a Perú en la etapa dorada de la vida es una de las experiencias más enriquecedoras, transformadoras y memorables que cualquier persona puede disfrutar. Admirar la mística ciudadela de Machu Picchu envuelta entre las nubes andinas, maravillarse con los campos multicolores del Valle Sagrado de los Incas, navegar por las aguas calmas de la bahía de Paracas o deleitarse con la gastronomía de clase mundial en Lima no son privilegios reservados únicamente para mochileros jóvenes o senderistas extremos.
@@ -55,6 +58,14 @@ Viajar a Perú en la etapa dorada de la vida es una de las experiencias más enr
 Cada año, decenas de miles de adultos mayores de 60, 70 e incluso más de 80 años recorren los tesoros arqueológicos y culturales de Perú con total plenitud, confort y seguridad. La clave del éxito no radica en la resistencia física, sino en la **arquitectura inteligente del itinerario**: elegir un ritmo pausado con días de descanso interposed, evitar traslados apresurados, coordinar servicios privados puerta a puerta, seleccionar los circuitos arqueológicos con menor desnivel y, por encima de todo, implementar un riguroso protocolo preventivo de aclimatación a la altitud.
 
 En **Peru Beyond**, nos especializamos en diseñar viajes a medida para adultos mayores y familias multigeneracionales. En esta guía completa y detallada, hemos recopilado toda la información médica, logística, operativa y legal que necesitas conocer para organizar una travesía inolvidable por los Andes con absoluta tranquilidad.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>600 m</strong><span>El Valle Sagrado está más bajo que Cusco</span></div>
+  <div class="bp-stat"><strong>48 h</strong><span>De descanso en el valle antes de subir a Cusco</span></div>
+  <div class="bp-stat"><strong>60+</strong><span>Edad con derecho a fila preferencial</span></div>
+  <div class="bp-stat"><strong>30–40 min</strong><span>Caminata casi plana en Palcoyo</span></div>
+</div>
 
 ---
 
@@ -72,6 +83,18 @@ Para que puedas evaluar de un solo vistazo el grado de confort, altitud y demand
 | **Cordillera de Palcoyo (Montaña de Colores)** | 4,900 m / 16,070 ft | Moderado (Caminata plana) | Sendero de tierra amplio de 30-45 min; opción de caballos | Medio día (Solo si ya está aclimatado) |
 
 > **💡 Consejo Médico Peru Beyond:** La presión de oxígeno disminuye conforme ascendemos. A 3,400 metros (Cusco), cada bocanada de aire contiene aproximadamente un 30% menos de moléculas de oxígeno utilizables. Diseñar un itinerario que descienda primero al Valle Sagrado (2,800 m) antes de pernoctar en Cusco es la decisión médica más acertada para viajeros mayores de 60 años.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitud de los destinos de la tabla</p>
+  <p class="bp-chart-sub">Metros sobre el nivel del mar</p>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>4,900 m</b></div>
+  <div class="bp-bar"><span>Cusco ciudad</span><span class="bp-bar-track"><i style="--v:69%"></i></span><b>3,399 m</b></div>
+  <div class="bp-bar"><span>Valle Sagrado</span><span class="bp-bar-track"><i style="--v:57%"></i></span><b>2,790 m</b></div>
+  <div class="bp-bar"><span>Machu Picchu</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>2,430 m</b></div>
+  <div class="bp-bar"><span>Lima y Paracas</span><span class="bp-bar-track"><i style="--v:1%"></i></span><b>0 m</b></div>
+  <p class="bp-chart-note">El orden ideal va de menor a mayor altitud: costa, Valle Sagrado, Machu Picchu y Cusco al final.</p>
+</div>
 
 ---
 
@@ -100,10 +123,18 @@ Nuestra recomendación invariable para adultos mayores es el **protocolo "Descen
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/01-adultos-mayores-valle-sagrado-descanso.webp" alt="Jardines de descanso en Urubamba Valle Sagrado" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Valle Sagrado (2,870 m): clima templado y oxígeno ideal para aclimatarse con calma.</figcaption>
+  <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/01-adultos-mayores-valle-sagrado-descanso.webp" alt="Alpacas en el parque arqueológico de Ollantaytambo, Valle Sagrado" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Valle Sagrado (2,870 m): clima templado y más oxígeno para aclimatarse con calma.</figcaption>
 </figure>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Día 1 · Aterrizaje y descenso al valle</strong><span>Traslado privado de 1h 15m desde el aeropuerto de Cusco al Valle Sagrado, sin dormir en Cusco.</span></div>
+  <div class="bp-step"><strong>Días 1 y 2 · Descanso activo</strong><span>Jardines, infusiones tibias y paseos cortos y llanos.</span></div>
+  <div class="bp-step"><strong>Día 3 · Machu Picchu</strong><span>Tren panorámico desde Ollantaytambo y Circuito 3 de la Realeza.</span></div>
+  <div class="bp-step"><strong>Días 4 y 5 · Cusco</strong><span>City tour privado en vehículo, con el cuerpo ya aclimatado.</span></div>
+  <div class="bp-step"><strong>Opcional · Palcoyo o Valle Sur</strong><span>Paisajes de altura sin grandes caminatas.</span></div>
+</div>
 
 ## 3. Machu Picchu para Adultos Mayores: Qué Circuito Elegir
 
@@ -140,6 +171,18 @@ El Circuito 2 es el más extenso de todos (casi 3 horas de recorrido continuo). 
   </figure>
 </div>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Circuito 3 · Realeza (recomendado)</h4><ul><li>Ingreso por la parte baja, sin la gran escalinata</li><li>Tramos planos y pendientes suaves</li><li>Templo del Sol, Palacio Real y fuentes</li><li>Muchos puntos para descansar</li><li>Ideal con problemas de rodilla o cadera</li></ul></div>
+  <div class="bp-compare-col"><h4>Circuito 2 · Clásico (solo muy activos)</h4><ul><li>Casi 3 horas de recorrido continuo</li><li>Cientos de escalones de subida y bajada</li><li>Foto postal + sector urbano completo</li><li>Sentido único: no se puede retroceder</li><li>Mejor evitarlo si hay limitaciones físicas</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/11-machu-picchu-vista-panoramica.webp" alt="Vista panorámica de Machu Picchu" loading="lazy" />
+    <figcaption>Machu Picchu se visita a menor altitud que Cusco: ideal dentro de un itinerario de aclimatación gradual.</figcaption>
+  </figure>
+</div>
 
 ## 4. Normativa Oficial de Bastones de Senderismo en Sítios Arqueológicos
 
@@ -210,6 +253,24 @@ En lugar de recorrer a pie las empinadas cuestas del barrio de San Blas o subir 
 </figure>
 
 
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/08-palcoyo-baja-exigencia.webp" alt="Montañas de colores de Palcoyo con alpacas" loading="lazy" />
+    <figcaption>Palcoyo: tres cordilleras de colores con un sendero casi plano de 30 a 40 minutos.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/09-tipon-valle-sur.webp" alt="Andenes y fuentes de agua de Tipón" loading="lazy" />
+    <figcaption>Tipón, en el Valle Sur: andenes y fuentes incas con acceso en vehículo.</figcaption>
+  </figure>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/10-qoricancha-cusco.webp" alt="Muros incas del Qoricancha en Cusco" loading="lazy" />
+    <figcaption>El Qoricancha, una parada cómoda del city tour privado por Cusco.</figcaption>
+  </figure>
+</div>
+
 ## 7. Equipamiento, Calzado y Qué Llevar en la Mochila
 
 La comodidad de un adulto mayor en los Andes depende en un 80% de lo que viste y calza:
@@ -225,10 +286,12 @@ La comodidad de un adulto mayor en los Andes depende en un 80% de lo que viste y
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/07-gastronomia-peruana-restaurante-cusco.webp" alt="Gastronomía peruana saludable en patio colonial de Cusco" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Alimentación saludable y reconfortante: sopas andinas nutritivas y platos ligeros en restaurantes históricos con patios coloniales.</figcaption>
+  <img src="/images/Blog/viajar-a-peru-con-adultos-mayores-rutas-y-consejos/07-gastronomia-peruana-restaurante-cusco.webp" alt="Plato de gastronomía peruana servido en Cusco" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Alimentación reconfortante: platos peruanos ligeros y bien preparados en restaurantes de Cusco y el Valle Sagrado.</figcaption>
 </figure>
 
+
+> **💡 Tip Peru Beyond:** Al reservar, avisa a tu agencia sobre medicamentos, movilidad y dieta. Con esa información se eligen hoteles sin escaleras, asientos de tren cómodos y ritmos de visita adecuados.
 
 ## 8. Preguntas Frequentes sobre Viajar a Perú con Adultos Mayores (FAQs)
 

@@ -47,11 +47,20 @@ imgAlbum:
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp"
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp"
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp"
+  - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/08-machu-picchu-clima-cambiante.webp"
 ---
 
 Packing for a bucket-list expedition to the **Inca Sanctuary of Machu Picchu** requires careful planning. Located within an Andean cloud forest microclimate at 2,430 meters (7,972 ft), weather can shift dramatically from cool morning mountain mist to baking equatorial sunshine in less than an hour. Furthermore, strict national park regulations, sensitive archaeological preservation rules, and railway luggage weight caps mean you must pack intelligently: bringing every true necessity while avoiding prohibited or overweight items.
 
 To ensure your journey is seamless, comfortable, and free of hassle at checkpoint gates, the destination experts at **Peru Beyond** have compiled this ultimate master guide and **Machu Picchu packing checklist for 2026 and 2027**.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 layers</strong><span>The clothing system for cloud-forest weather</span></div>
+  <div class="bp-stat"><strong>20–25 L</strong><span>Maximum backpack size inside the citadel</span></div>
+  <div class="bp-stat"><strong>5–8 kg</strong><span>Hand luggage allowed on the train</span></div>
+  <div class="bp-stat"><strong>600–1,500+</strong><span>Granite steps on a regular visit</span></div>
+</div>
 
 ---
 
@@ -94,8 +103,8 @@ At the primary security checkpoint gate of Machu Picchu, identity verification i
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp" alt="Original passport and official Machu Picchu entrance ticket" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Essential Documents: valid physical original passport and printed official entrance voucher required at the sanctuary turnstiles.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp" alt="Official Circuit 1 sign inside Machu Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Your ticket defines your circuit and route: bring the original passport used to buy it and the ticket printed or on your phone.</figcaption>
 </figure>
 
 
@@ -127,15 +136,32 @@ Technical wicking t-shirt        Lightweight fleece or sweater        Windproof 
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/03-ropa-impermeable-chamarra-lluvia.webp" alt="Waterproof rain jacket windbreaker" loading="lazy" />
-    <figcaption>Waterproof jacket & windbreaker: essential for shifting cloud forest weather.</figcaption>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/03-ropa-impermeable-chamarra-lluvia.webp" alt="Travelers in rain ponchos with a Mexican flag at Rainbow Mountain" loading="lazy" />
+    <figcaption>Rain poncho or waterproof jacket: Andean weather changes in minutes (Peru Beyond travelers at Vinicunca).</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/04-proteccion-solar-sombrero-lentes.webp" alt="Sun hat and UV protection sunglasses" loading="lazy" />
-    <figcaption>Sun protection: wide-brim hat and polarized UV sunglasses for high altitude rays.</figcaption>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/04-proteccion-solar-sombrero-lentes.webp" alt="Traveler with hat and sunglasses at the Vinicunca summit" loading="lazy" />
+    <figcaption>Full sun protection: hat and UV sunglasses; Andean radiation is very intense.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Layer 1 · Breathable base</strong><span>Technical polyester or merino tee that wicks sweat. No heavy cotton.</span></div>
+  <div class="bp-step"><strong>Layer 2 · Insulation</strong><span>Thin fleece or light zip sweater: easy to pack away at midday.</span></div>
+  <div class="bp-step"><strong>Layer 3 · Outer shell</strong><span>Waterproof windbreaker and, in the rainy season, a sturdy poncho.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/09-capas-abrigo-altura.webp" alt="Travelers wearing several layers in the Andean snow" loading="lazy" />
+    <figcaption>The same principle works for high-altitude trips: layers you can take off and put on.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/08-machu-picchu-clima-cambiante.webp" alt="Huayna Picchu covered in clouds at Machu Picchu" loading="lazy" />
+    <figcaption>At Machu Picchu the weather swings from cold mist to strong sun within hours.</figcaption>
+  </figure>
+</div>
 
 ## 4. Ideal Footwear and Pants
 
@@ -155,10 +181,15 @@ During an average visit inside Machu Picchu, you will navigate between 600 and o
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/02-calzado-trekking-botas-senderismo.webp" alt="Sturdy waterproof hiking boots" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Sturdy trail footwear with ankle support and grip for ancient stone staircases.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/02-calzado-trekking-botas-senderismo.webp" alt="Hikers on a dirt and stone Andean trail" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Trekking shoes with good grip make all the difference on dirt trails and stone stairways.</figcaption>
 </figure>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Do bring</h4><ul><li>Trekking shoes with deep-lug soles</li><li>Cushioned hiking socks</li><li>Light pants, ideally zip-off</li><li>Shoes already broken in</li><li>Mid-cut boots if you climb Huayna Picchu</li></ul></div>
+  <div class="bp-compare-col"><h4>Better avoid</h4><ul><li>Smooth-soled shoes, heels or sandals</li><li>Heavy jeans that take ages to dry</li><li>Thick cotton T-shirts</li><li>Brand-new shoes on tour day</li><li>Bulky clothing you cannot pack away</li></ul></div>
+</div>
 
 ## 5. Daypack Regulations & Railway Baggage Limits
 
@@ -180,8 +211,8 @@ Both the archaeological sanctuary and the passenger trains enforce strict luggag
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/01-mochila-trekking-equipaje-mano.webp" alt="20-30L daypack allowed in Machu Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Daypack (max 20-30L): regulation size permitted on the train and inside the sanctuary.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/01-mochila-trekking-equipaje-mano.webp" alt="Hikers with daypacks on an Andean trail" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Daypack (20 to 25 L): the size allowed in the citadel and comfortable on the train.</figcaption>
 </figure>
 
 
@@ -202,8 +233,8 @@ At 2,430 meters altitude, UV radiation is severe, and the cloud forest environme
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp" alt="Reusable water bottle and insect repellent" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Hydration & defense: reusable metal canteen and eco insect repellent.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp" alt="Traveler with backpack and hat by Machu Picchu signage" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Hydration and care: reusable bottle, sunscreen and repellent against the "plumilla" fly.</figcaption>
 </figure>
 
 
@@ -222,10 +253,15 @@ To safeguard ancient stone monuments and preserve visitor safety, security guard
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp" alt="Trekking poles with rubber tips" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Rubber-tipped trekking poles: mandatory to prevent damage to historic stone paths.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp" alt="Traveler with a trekking pole on the Vinicunca trail" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Trekking poles: at Machu Picchu they are only allowed with rubber tips and for those who truly need them.</figcaption>
 </figure>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Allowed in the citadel</h4><ul><li>Backpack up to 40 x 40 x 20 cm</li><li>Water in a reusable bottle or flask</li><li>Small snacks in sealed containers</li><li>Rain poncho</li><li>Rubber-tipped poles (if you need them)</li></ul></div>
+  <div class="bp-compare-col"><h4>Prohibited</h4><ul><li>Tripods, monopods and selfie sticks</li><li>Drones</li><li>Umbrellas and parasols</li><li>Single-use plastics</li><li>Alcohol, cigarettes and vapes</li></ul></div>
+</div>
 
 ## 8. Quick Daypack Checklist (Night Before Departure)
 
@@ -245,6 +281,16 @@ Check off each item before zipping your pack:
 - [ ] **High-strength insect repellent** with DEET.
 - [ ] **Portable power bank** and charging cable for phone/camera.
 - [ ] **Personal energy snacks:** nuts, energy bars, or dried fruit.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/10-senderos-terrazas-machu-picchu.webp" alt="Stone Inca path with signage at Machu Picchu" loading="lazy" />
+    <figcaption>Stone paths, stairways and grass: the right shoes and backpack make the visit far more comfortable.</figcaption>
+  </figure>
+</div>
+
+> **💡 Peru Beyond Tip:** Pack your daypack the night before using this list and weigh it: if it exceeds 5 to 8 kg, leave the extra in your Cusco hotel’s free luggage storage.
 
 ---
 

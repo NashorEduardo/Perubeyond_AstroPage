@@ -43,11 +43,23 @@ imgAlbum:
   - "/images/Blog/montana-de-7-colores-guia-completa/franjas-minerales-colores.webp"
   - "/images/Blog/montana-de-7-colores-guia-completa/caminata-caballos-cusipata.webp"
   - "/images/Blog/montana-de-7-colores-guia-completa/cumbre-5200-metros.webp"
+  - "/images/Blog/montana-de-7-colores-guia-completa/06-cordillera-vinicunca-cielo-azul.webp"
+  - "/images/Blog/montana-de-7-colores-guia-completa/05-vinicunca-franjas-cumbre.webp"
+  - "/images/Blog/montana-de-7-colores-guia-completa/07-valle-rojo-vinicunca.webp"
+  - "/images/Blog/montana-de-7-colores-guia-completa/08-nevado-ausangate-desde-vinicunca.webp"
 ---
 
 A **Montanha Colorida** (conhecida originalmente em quéchua como **Vinicunca** ou *Winikunka*) se transformou na segunda atração turística mais visitada do Peru, logo atrás de Machu Picchu. Localizada na magnífica Cordilheira de Vilcanota a 5.200 metros de altitude, suas encostas exibem faixas de cores naturais que variam entre o rosa, turquesa, dourado e vermelho terracota.
 
 No entanto, conquistar esse cume a mais de 5 mil metros exige preparo físico e respeito às altitudes andinas. Neste **guia completo da Montanha Colorida no Peru para 2026**, apresentamos a explicação científica de suas cores, as estatísticas da trilha, a comparação com Palcoyo e o Vale Vermelho, além das melhores recomendações para evitar o mal de altitude (*soroche*).
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>5.200 m</strong><span>Altitude do mirante principal</span></div>
+  <div class="bp-stat"><strong>+570 m</strong><span>Desnível desde Phulawasipata</span></div>
+  <div class="bp-stat"><strong>7 km</strong><span>Caminhada ida e volta</span></div>
+  <div class="bp-stat"><strong>1.500+</strong><span>Visitantes por dia em Vinicunca</span></div>
+</div>
 
 ---
 
@@ -69,6 +81,28 @@ Antes de escolher o seu passeio, veja a comparação direta das montanhas com fa
 
 > **›› Dica Peru Beyond:** Se você estiver viajando com crianças, pessoas idosas ou se tiver muito receio da altitude, escolha sem hesitar o [Trekking na Montanha Palcoyo](/pt/tours/cusco/trekking-palcoyo). Para quem faz questão do mirante clássico tradicional com vista para o Nevado Ausangate, reserve o [Trekking Montanha 7 Cores (Vinicunca)](/pt/tours/cusco/trekking-montana-7-colores).
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude das montanhas coloridas de Cusco</p>
+  <p class="bp-chart-sub">Metros acima do nível do mar</p>
+  <div class="bp-bar"><span>Vinicunca (7 Cores)</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5.200 m</b></div>
+  <div class="bp-bar"><span>Vale Vermelho</span><span class="bp-bar-track"><i style="--v:97%"></i></span><b>5.050 m</b></div>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:94%"></i></span><b>4.900 m</b></div>
+  <div class="bp-bar"><span>Pallay Punchu</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>4.700 m</b></div>
+  <p class="bp-chart-note">Dados do quadro comparativo deste guia.</p>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/05-vinicunca-franjas-cumbre.webp" alt="Visitantes na crista da Montanha das 7 Cores" loading="lazy" />
+    <figcaption>O mirante principal a 5.200 m: as faixas aparecem melhor com céu limpo.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/06-cordillera-vinicunca-cielo-azul.webp" alt="Cordilheira colorida ao redor de Vinicunca com céu azul" loading="lazy" />
+    <figcaption>Toda a cordilheira ao redor de Vinicunca é tingida por minerais de ferro, enxofre e cobre.</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 2. O que é Vinicunca e por que ela tem essas cores?
@@ -89,8 +123,20 @@ Por séculos, a montanha esteve totalmente oculta sob o gelo do glaciar Ausangat
 
 > **›› Significado Sagrado:** Para as comunidades andinas locais, a montanha é protegida pelo sagrado **Apu Ausangate** (6.384 metros de altitude / 20.945 pés), o nevado mais imponente de Cusco, reverenciado como o senhor das águas e protetor dos rebanhos de alpacas.
 
-![Faixas de minerais na Montanha Colorida Vinicunca](/images/Blog/montana-de-7-colores-guia-completa/franjas-minerales-colores.webp)
-*As fascinantes camadas minerais que compõem o arco-íris natural de Vinicunca.*
+![Alpacas e viajante da Peru Beyond na trilha nevada de Vinicunca](/images/Blog/montana-de-7-colores-guia-completa/franjas-minerales-colores.webp)
+*Estação chuvosa em Vinicunca: a trilha pode amanhecer coberta de neve, com alpacas pastando ao lado do caminho.*
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/07-valle-rojo-vinicunca.webp" alt="Vale Vermelho ao lado da Montanha das 7 Cores" loading="lazy" />
+    <figcaption>O Vale Vermelho: um desvio opcional de cerca de 25 minutos com paisagens marcianas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/08-nevado-ausangate-desde-vinicunca.webp" alt="Nevado Ausangate visto da trilha de Vinicunca" loading="lazy" />
+    <figcaption>O Apu Ausangate (6.384 m), a montanha sagrada que protege Vinicunca.</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -106,6 +152,23 @@ Por séculos, a montanha esteve totalmente oculta sob o gelo do glaciar Ausangat
 | **Tempo de descida:** | 1 hora a 1h15 |
 | **Nivel de esforço:** | Exigente (pela falta de oxigênio) |
 | **Temperatura no topo:** | Entre 0 °C e 12 °C (sensação térmica negativa com vento) |
+
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Vinicunca (7 Cores clássica)</h4><ul><li>5.200 m de altitude máxima</li><li>+570 m de desnível, 1h30 a 2h de subida</li><li>A foto-postal mais famosa</li><li>Muito movimentada (1.500+ pessoas por dia)</li><li>Ideal para aventureiros aclimatados</li></ul></div>
+  <div class="bp-compare-col"><h4>Palcoyo (alternativa suave)</h4><ul><li>4.900 m de altitude máxima</li><li>+150 m de desnível, cerca de 40 minutos</li><li>Três montanhas coloridas e Floresta de Pedras</li><li>Tranquila (menos de 200 pessoas por dia)</li><li>Ideal para famílias e idosos</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/13-palcoyo-alternativa.webp" alt="Montanha colorida de Palcoyo" loading="lazy" />
+    <figcaption>Palcoyo: a alternativa com trilha quase plana e muito menos visitantes.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/10-cartel-cumbre-vinicunca.webp" alt="Viajante ao lado da placa do cume de Vinicunca" loading="lazy" />
+    <figcaption>A foto com a placa do cume: a lembrança mais procurada da caminhada.</figcaption>
+  </figure>
+</div>
 
 ---
 
@@ -123,6 +186,18 @@ O passeio começa na madrugada devido à distância:
 - **13h30:** Almoço buffet regional revigorante em Cusipata.
 - **16h30 - 17h00:** Retorno a Cusco.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/11-ruta-caballos-ascenso.webp" alt="Viajante com bastão e cavalos na trilha de Vinicunca" loading="lazy" />
+    <figcaption>Os cavalos são contratados no início da trilha (80 a 100 PEN) e apoiam as famílias locais.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/09-llamas-cumbre-vinicunca.webp" alt="Lhamas enfeitadas no cume de Vinicunca" loading="lazy" />
+    <figcaption>Lhamas com enfeites tradicionais esperam os viajantes perto do mirante.</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 5. Dicas Médicas Contra o Mal de Altitude (*Soroche*)
@@ -135,6 +210,15 @@ Para aproveitar o passeio sem dores de cabeça ou tonturas:
 3. **Coma Leve na Noite Anterior:** Evite carnes gordurosas e bebidas alcoólicas na véspera. Prefira sopas quentes e carboidratos leves.
 4. **Chá de Folha de Coca e Muña:** O tradicional chá de coca dilata os vasos sanguíneos e facilita a oxigenação natural.
 5. **Oxigênio de Emergência:** Todos os passeios operados pela **Peru Beyond** levam cilindro de oxigênio medicinal portátil e kit de primeiros socorros.
+
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Dias 1 e 2 · Aclimatação</strong><span>Vale Sagrado ou city tour tranquilo em Cusco. Nunca Vinicunca nos dois primeiros dias.</span></div>
+  <div class="bp-step"><strong>Noite anterior</strong><span>Jantar leve, sem álcool, e mochila com camadas de agasalho.</span></div>
+  <div class="bp-step"><strong>Dia do passeio · Café em Cusipata</strong><span>Chá de coca ou muña e algum carboidrato antes de subir.</span></div>
+  <div class="bp-step"><strong>Durante a subida</strong><span>Passos curtos, respiração ritmada e 2 a 3 litros de água ao longo do dia.</span></div>
+  <div class="bp-step"><strong>Se surgirem sintomas</strong><span>Pare, avise o guia e desça: descer é o melhor remédio contra o soroche.</span></div>
+</div>
 
 ---
 
@@ -149,3 +233,17 @@ Para aproveitar o passeio sem dores de cabeça ou tonturas:
 - [ ] Bastões de caminhada (ajudam a aliviar o peso nos joelhos).
 - [ ] Dinheiro em Soles peruanos (cerca de 100 Soles para o cavalo e 10 a 20 Soles para taxas locais).
 - [ ] Barrinhas de cereal, castanhas e chocolate para energia rápida.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/12-casa-andina-ruta-vinicunca.webp" alt="Casa andina de pedra e telhado de palha na trilha de Vinicunca" loading="lazy" />
+    <figcaption>Casas de pedra e palha das comunidades de Pitumarca, acima de 4.600 m.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/montana-de-7-colores-guia-completa/14-viajera-contemplando-vinicunca.webp" alt="Viajante agasalhada contemplando a Montanha das 7 Cores" loading="lazy" />
+    <figcaption>Agasalhe-se bem: no mirante sopra um vento gelado mesmo em dias de sol.</figcaption>
+  </figure>
+</div>
+
+> **💡 Dica Peru Beyond:** Programe Vinicunca no terceiro ou quarto dia do roteiro e deixe a tarde seguinte livre para descansar. Se viajar com crianças ou idosos, escolha Palcoyo.

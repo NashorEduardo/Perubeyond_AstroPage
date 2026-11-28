@@ -43,11 +43,23 @@ imgAlbum:
   - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/aguas-turquesas-laguna.webp"
   - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/ascenso-soraypampa-caminata.webp"
   - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/nevado-humantay-glaciar.webp"
+  - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/07-laguna-turquesa-glaciar-humantay.webp"
+  - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/05-soraypampa-valle-inicio-ruta.webp"
+  - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/08-nevado-humantay-cascadas-deshielo.webp"
+  - "/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/06-caminantes-ascenso-humantay.webp"
 ---
 
 Considerada um dos cenários naturais mais deslumbrantes da América do Sul, a **Laguna Humantay** é uma lagoa glacial de águas cor turquesa brilhante, localizada aos pés do nevado Humantay e do imponente **Apu Salkantay**. Cercada por paredões de gelo e rochas milenares, ela se tornou um dos passeios imperdíveis para quem visita Cusco.
 
 Neste **guia completo da Laguna Humantay no Peru em 2026**, detalhamos tudo o que você precisa saber antes de fazer a trilha: a explicação científica da sua cor esmeralda, estatísticas reais da subida, comparação com a Montanha Colorida e dicas práticas de aclimatação.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>4.200 m</strong><span>Altitude da lagoa</span></div>
+  <div class="bp-stat"><strong>+300 m</strong><span>Desnível desde Soraypampa</span></div>
+  <div class="bp-stat"><strong>4,5 km</strong><span>Caminhada ida e volta</span></div>
+  <div class="bp-stat"><strong>1h30–2h</strong><span>De subida em ritmo tranquilo</span></div>
+</div>
 
 ---
 
@@ -76,6 +88,28 @@ Antes de começar a caminhada, confira o resumo técnico da rota e veja a compar
 | **Temperatura Média:** | 5 °C a 14 °C (com vento frio na margem) |
 | **Melhor Época:** | Maio a Outubro (Estação seca com céus limpos) |
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude máxima dos passeios de 1 dia mais populares saindo de Cusco</p>
+  <p class="bp-chart-sub">Metros acima do nível do mar</p>
+  <div class="bp-bar"><span>Montanha Colorida</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5.200 m</b></div>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:94%"></i></span><b>4.900 m</b></div>
+  <div class="bp-bar"><span>7 Lagoas de Ausangate</span><span class="bp-bar-track"><i style="--v:89%"></i></span><b>4.650 m</b></div>
+  <div class="bp-bar"><span>Laguna Humantay</span><span class="bp-bar-track"><i style="--v:81%"></i></span><b>4.200 m</b></div>
+  <p class="bp-chart-note">Dados do quadro comparativo deste guia. Humantay é a mais baixa, mas sua subida é a mais íngreme.</p>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/05-soraypampa-valle-inicio-ruta.webp" alt="Vale de Soraypampa, ponto de partida da caminhada" loading="lazy" />
+    <figcaption>Soraypampa (3.900 m): aqui começa a caminhada e se alugam cavalos.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/07-laguna-turquesa-glaciar-humantay.webp" alt="Laguna Humantay turquesa com a geleira ao fundo" loading="lazy" />
+    <figcaption>A recompensa: a lagoa turquesa aos pés da geleira Humantay (5.473 m).</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 2. O que é a Laguna Humantay e por que suas águas são turquesas?
@@ -92,6 +126,18 @@ A tonalidade esmeralda e turquesa das águas decorre de um processo natural:
 ![Águas turquesas da Laguna Humantay sob o nevado](/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/nevado-humantay-glaciar.webp)
 *A beleza indescritível da Laguna Humantay com o glaciar ao fundo.*
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/08-nevado-humantay-cascadas-deshielo.webp" alt="Cascatas de degelo do nevado Humantay" loading="lazy" />
+    <figcaption>As cascatas de degelo alimentam a lagoa e trazem a "farinha de rocha" que lhe dá a cor.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/09-laguna-humantay-orilla-glaciar.webp" alt="Margem da Laguna Humantay sob a geleira" loading="lazy" />
+    <figcaption>É proibido entrar na água: é uma lagoa sagrada e sua temperatura fica entre 2 e 5 °C.</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 3. Roteiro do Passeio de 1 Dia Saindo de Cusco
@@ -107,8 +153,30 @@ O passeio de bate e volta é completo e muito bem estruturado:
 - **13h30:** Retorno a Mollepata para um saboroso almoço buffet com pratos peruanos.
 - **17h30 - 18h00:** Chegada ao hotel em Cusco.
 
-![Subida para a Laguna Humantay](/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/ascenso-soraypampa-caminata.webp)
-*A trilha de montanha que conduz até a margem sagrada da lagoa.*
+![Riacho de degelo no vale de Soraypampa](/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/ascenso-soraypampa-caminata.webp)
+*O vale de Soraypampa e seu riacho de degelo, no início da trilha até a lagoa.*
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/06-caminantes-ascenso-humantay.webp" alt="Caminhantes com mochila na subida a Humantay" loading="lazy" />
+    <figcaption>Caminhantes no trecho de subida: passos curtos e constantes são o segredo.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/laguna-humantay-todo-lo-que-tienes-que-saber/10-vida-andina-pastizales-soraypampa.webp" alt="Pastagens andinas com animais em Soraypampa" loading="lazy" />
+    <figcaption>A trilha cruza pastagens onde vivem famílias camponesas que alugam cavalos.</figcaption>
+  </figure>
+</div>
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Distância a pé (ida e volta)</p>
+  <p class="bp-chart-sub">Quilômetros de caminhada em cada passeio</p>
+  <div class="bp-bar"><span>7 Lagoas de Ausangate</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>10 km</b></div>
+  <div class="bp-bar"><span>Montanha Colorida</span><span class="bp-bar-track"><i style="--v:70%"></i></span><b>7 km</b></div>
+  <div class="bp-bar"><span>Laguna Humantay</span><span class="bp-bar-track"><i style="--v:45%"></i></span><b>4,5 km</b></div>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>3,5 km</b></div>
+  <p class="bp-chart-note">Distâncias aproximadas. O tempo real depende do seu ritmo e da aclimatação.</p>
+</div>
 
 ---
 
@@ -119,12 +187,24 @@ O passeio de bate e volta é completo e muito bem estruturado:
 3. **Aluguel de Cavalo:** Se sentir que a respiração está pesada ou as pernas cansadas, alugar um cavalo em Soraypampa (cerca de 80 a 90 Soles) é uma ótima opção.
 4. **Preservação:** Não entre na água e leve de volta todo o seu lixo.
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Subir caminhando</h4><ul><li>1h30 a 2h de subida</li><li>Subida íngreme em zigue-zague</li><li>Ideal após 2 dias de aclimatação</li><li>Use bastões e passos curtos</li><li>Você paga só a taxa comunitária (20 PEN)</li></ul></div>
+  <div class="bp-compare-col"><h4>Subir a cavalo</h4><ul><li>Cerca de 80 a 90 PEN por trecho</li><li>Recomendado se faltar fôlego ou houver dores</li><li>O último trecho continua sendo a pé</li><li>Apoia diretamente as famílias locais</li><li>Contratado em Soraypampa</li></ul></div>
+</div>
+
 ---
 
 ## 5. Melhor Época para Visitar
 
 - **Estação Seca (Maio a Outubro):** Período ideal com dias de sol forte, céu limpo e o tom turquesa da água no seu brilho máximo.
 - **Estação Chuvosa (Novembro a Abril):** Vegetação ao redor mais florida e menos turistas, embora possa haver lama na trilha e névoa no alto.
+
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Estação seca (maio a outubro)</h4><ul><li>Céu limpo e sol</li><li>O turquesa fica mais intenso</li><li>Noites e madrugadas muito frias</li><li>Mais visitantes na trilha</li></ul></div>
+  <div class="bp-compare-col"><h4>Estação chuvosa (novembro a abril)</h4><ul><li>Paisagens mais verdes</li><li>Possível lama na trilha</li><li>Nuvens podem cobrir a geleira</li><li>Muito menos turistas</li></ul></div>
+</div>
 
 ---
 
@@ -139,6 +219,9 @@ O passeio de bate e volta é completo e muito bem estruturado:
 - [ ] Garrafa de água reutilizável (pelo menos 1,5 litro).
 - [ ] Snacks: castanhas, chocolate e barrinhas de cereal.
 - [ ] Dinheiro em Soles para a taxa comunitária (20 Soles), banheiros e cavalo opcional.
+
+
+> **💡 Dica Peru Beyond:** Programe Humantay depois de pelo menos 2 dias em Cusco ou no Vale Sagrado. Ao chegar à margem, descanse 10 minutos antes das fotos e agasalhe-se: o vento da geleira esfria rápido.
 
 ---
 

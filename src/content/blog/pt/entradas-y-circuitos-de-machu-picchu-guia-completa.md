@@ -43,11 +43,22 @@ imgAlbum:
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/circuito-clasico-foto.webp"
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/terraza-superior-panoramica.webp"
   - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/huayna-picchu-vista.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/06-vista-clasica-ciudadela.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/07-templo-tres-ventanas.webp"
+  - "/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/09-machu-picchu-panoramica-terrazas.webp"
 ---
 
 Conhecer a mítica cidade sagrada dos Incas é o grande sonho de viajantes de todo o Brasil e do mundo. No entanto, visitar o santuário histórico em 2026 exige atenção às novas regras oficiais. Para proteger o patrimônio arqueológico contra o desgaste do turismo massivo e preservar este Patrimônio Mundial da UNESCO, o **Ministério da Cultura do Peru** reorganizou a visitação à *Llaqta Inka* em **3 Grandes Circuitos Oficiais divididos em 10 rotas específicas**.
 
 Se você está pesquisando sobre **ingressos e circuitos Machu Picchu**, este guia detalhado reúne todas as informações necessárias: qual rota escolher para garantir a melhor foto, os valores atualizados, os horários de entrada e por que o planejamento antecipado é o segredo para uma viagem inesquecível.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 · 10</strong><span>Circuitos e rotas oficiais</span></div>
+  <div class="bp-stat"><strong>5.600</strong><span>Visitantes máximos por dia na alta temporada</span></div>
+  <div class="bp-stat"><strong>3.082 m</strong><span>Cume da Montanha Machu Picchu (rota 1-A)</span></div>
+  <div class="bp-stat"><strong>17h30</strong><span>Horário de fechamento do santuário</span></div>
+</div>
 
 ---
 
@@ -82,6 +93,20 @@ Para assegurar a preservação do monumento para as próximas gerações, o gove
 - **Alta Temporada (1 de junho a 15 de outubro e datas festivas):** A capacidade é expandida para até 5.600 pessoas por dia por meio de rotas complementares.
 
 > **›› Significado em Quechua:** O nome *Machu Picchu* vem do Quechua, em que *Machu* significa "velho" e *Picchu* significa "montanha". O complexo foi erguido em meados do século XV sob o comando do nono imperador inca, **Pachacútec**, servindo como retiro cerimonial e observatório astronômico a 2.430 metros de altitude (7.972 pés).
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Tempo máximo de visita por rota</p>
+  <p class="bp-chart-sub">Horas dentro do santuário conforme a rota comprada</p>
+  <div class="bp-bar"><span>1-A Montanha Machu Picchu</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>4,0–4,5 h</b></div>
+  <div class="bp-bar"><span>3-A Huayna Picchu</span><span class="bp-bar-track"><i style="--v:89%"></i></span><b>3,5–4,0 h</b></div>
+  <div class="bp-bar"><span>3-C Grande Caverna</span><span class="bp-bar-track"><i style="--v:89%"></i></span><b>4,0 h</b></div>
+  <div class="bp-bar"><span>2-A Rota Clássica</span><span class="bp-bar-track"><i style="--v:67%"></i></span><b>2,5–3,0 h</b></div>
+  <div class="bp-bar"><span>2-B Terraço Inferior</span><span class="bp-bar-track"><i style="--v:56%"></i></span><b>2,5 h</b></div>
+  <div class="bp-bar"><span>1-B Terraço Superior</span><span class="bp-bar-track"><i style="--v:44%"></i></span><b>2,0 h</b></div>
+  <div class="bp-bar"><span>3-B Realeza Desenhada</span><span class="bp-bar-track"><i style="--v:44%"></i></span><b>2,0 h</b></div>
+  <p class="bp-chart-note">Tempos máximos referenciais conforme o quadro comparativo deste guia.</p>
+</div>
 
 ---
 
@@ -122,6 +147,34 @@ O **Circuito 3** percorre o setor baixo de Machu Picchu, onde viviam os sacerdot
 ![Subida para a montanha Huayna Picchu](/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/huayna-picchu-vista.webp)
 *O imponente cume de Huayna Picchu coroando a cidadela inca.*
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/05-senal-circuito-1-rutas.webp" alt="Placa do Circuito 1 com as rotas 1A, 1B, 1C e 1D" loading="lazy" />
+    <figcaption>Sinalização oficial: cada circuito tem sua própria placa com as rotas permitidas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/06-vista-clasica-ciudadela.webp" alt="Vista clássica da cidadela de Machu Picchu" loading="lazy" />
+    <figcaption>A foto-postal só é possível nas rotas 1-B, 2-A e 2-B.</figcaption>
+  </figure>
+</div>
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Escolha o Circuito 1 ou 2 se…</h4><ul><li>Quer a foto-postal com o Huayna Picchu ao fundo</li><li>É sua primeira visita (a 2-A é a mais completa)</li><li>Quer percorrer o setor urbano e os templos (Circuito 2)</li><li>Prefere uma vista panorâmica tranquila (1-B)</li><li>Pode comprar com 3 a 5 meses de antecedência</li></ul></div>
+  <div class="bp-compare-col"><h4>Escolha o Circuito 3 se…</h4><ul><li>Sonha em subir o Huayna Picchu (3-A)</li><li>Viaja com idosos: a 3-B é a mais plana</li><li>Os ingressos do Circuito 2 esgotaram</li><li>Tem interesse no setor real e nos Espelhos d’Água</li><li>Não se importa em ficar sem a foto-postal do alto</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/07-templo-tres-ventanas.webp" alt="Templo das Três Janelas no setor sagrado" loading="lazy" />
+    <figcaption>Templo das Três Janelas, parte do percurso pelo setor urbano e sagrado.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/08-huayna-picchu-neblina.webp" alt="Huayna Picchu envolto em neblina" loading="lazy" />
+    <figcaption>Huayna Picchu (2.693 m): vagas muito limitadas, compre com 4 a 5 meses de antecedência.</figcaption>
+  </figure>
+</div>
+
 ---
 
 ## 4. Preços Oficiais dos Ingressos em 2026
@@ -136,6 +189,19 @@ Os valores oficiais são estabelecidos pelo Ministério da Cultura do Peru:
 
 *Lembre-se de adicionar ao orçamento os bilhetes de trem turístico (PeruRail ou Inca Rail), o ônibus oficial de Aguas Calientes para a cidadela ($24 USD ida e volta) e os honorários do guia de turismo credenciado.*
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Tarifas oficiais por categoria</p>
+  <p class="bp-chart-sub">Soles (PEN) por pessoa</p>
+  <div class="bp-bar"><span>Estrangeiro + montanha</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>200 PEN</b></div>
+  <div class="bp-bar"><span>Estrangeiro padrão</span><span class="bp-bar-track"><i style="--v:76%"></i></span><b>152 PEN</b></div>
+  <div class="bp-bar"><span>Comunidade Andina + montanha</span><span class="bp-bar-track"><i style="--v:56%"></i></span><b>112 PEN</b></div>
+  <div class="bp-bar"><span>Estudante estrangeiro</span><span class="bp-bar-track"><i style="--v:39%"></i></span><b>77 PEN</b></div>
+  <div class="bp-bar"><span>Menor de 3 a 17 anos</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>70 PEN</b></div>
+  <div class="bp-bar"><span>Comunidade Andina padrão</span><span class="bp-bar-track"><i style="--v:32%"></i></span><b>64 PEN</b></div>
+  <p class="bp-chart-note">Tarifas referenciais 2026 indicadas neste guia. Confira na plataforma oficial antes de comprar.</p>
+</div>
+
 ---
 
 ## 5. Como Garantir sua Entrada com Segurança
@@ -146,6 +212,16 @@ Com a **Peru Beyond**, cuidamos de cada detalhe: garantimos os ingressos oficiai
 - [Passeio Machu Picchu Full Day](/pt/tours/cusco/machu-picchu-full-day-tour): O tour clássico saindo e retornando a Cusco em 1 dia.
 - [Cusco & Machu Picchu 3D/2N](/pt/tours/machupicchu/cusco-machu-picchu-3d-2n): Pacote ideal para estadias curtas.
 - [Cusco, Vale Sagrado & Machu Picchu 4D/3N](/pt/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n): O roteiro mais recomendado para aclimatação gradual.
+
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>1 · Defina data e circuito</strong><span>Decida se quer a foto-postal (1-B, 2-A, 2-B) ou subir uma montanha (1-A, 3-A).</span></div>
+  <div class="bp-step"><strong>2 · Compre o ingresso</strong><span>Na plataforma oficial, com os dados exatos do passaporte de cada viajante.</span></div>
+  <div class="bp-step"><strong>3 · Compre o trem</strong><span>Que chegue a Aguas Calientes pelo menos 1h30 antes do seu horário.</span></div>
+  <div class="bp-step"><strong>4 · Ônibus Consettur</strong><span>Ida e volta desde Aguas Calientes; cerca de 30 minutos por trecho.</span></div>
+  <div class="bp-step"><strong>5 · Guia oficial</strong><span>Com um guia credenciado você entende cada recinto que visita.</span></div>
+  <div class="bp-step"><strong>6 · No dia da visita</strong><span>Passaporte original, ingresso com QR e mochila pequena.</span></div>
+</div>
 
 ---
 
@@ -160,3 +236,11 @@ Com a **Peru Beyond**, cuidamos de cada detalhe: garantimos os ingressos oficiai
 - [ ] **Capa de chuva ou jaqueta impermeável corta-vento**.
 - [ ] **Tênis de caminhada confortável e antiderrapante**.
 - [ ] **Dinheiro vivo em Soles (PEN)** para uso dos banheiros na entrada (2 Soles).
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/entradas-y-circuitos-de-machu-picchu-guia-completa/09-machu-picchu-panoramica-terrazas.webp" alt="Panorâmica de Machu Picchu com seus terraços agrícolas" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Machu Picchu do alto: escolher bem o circuito define o que você verá e de onde.</figcaption>
+</figure>
+
+> **💡 Dica Peru Beyond:** Se o circuito que você queria esgotou, não desista da visita: as rotas 3-B e 1-B costumam ter mais disponibilidade e continuam sendo experiências memoráveis.

@@ -47,11 +47,22 @@ imgAlbum:
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/05-buses-consettur-subida-carretera.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/07-ruta-alternativa-hidroelectrica-caminata.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp"
 ---
 
 Traveling from the imperial city of Cusco to the legendary **Inca Citadel of Machu Picchu** is widely recognized as one of the world's greatest travel adventures. Yet, for first-time visitors, the journey can feel surprisingly complex: no roads lead directly to the ruins, train schedules and citadel entry slots must align with minute-by-minute precision, and travel options range from glass-domed luxury trains to multi-day alpine trekking expeditions across high Andean passes.
 
 In this comprehensive, step-by-step master guide created by the local specialists at **Peru Beyond**, we outline all available transportation routes, realistic travel times, exact elevations, price breakdowns, and insider logistical advice for planning your trip in 2026 and 2027.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3.5–4 h</strong><span>Cusco to the citadel by train + bus</span></div>
+  <div class="bp-stat"><strong>43 km</strong><span>Of railway from Ollantaytambo to Aguas Calientes</span></div>
+  <div class="bp-stat"><strong>30 min</strong><span>Consettur bus ride up to the sanctuary gate</span></div>
+  <div class="bp-stat"><strong>969 m</strong><span>Machu Picchu sits lower than Cusco</span></div>
+</div>
 
 ---
 
@@ -175,6 +186,25 @@ After stepping off the train in Aguas Calientes, walk 3 minutes through the hand
 </div>
 
 
+<div class="bp-steps">
+  <div class="bp-step"><strong>Step 1 · Pickup in Cusco</strong><span>1h 45m to 2h drive via Chinchero and Urubamba to Ollantaytambo station (2,792 m).</span></div>
+  <div class="bp-step"><strong>Step 2 · Panoramic train</strong><span>1h 35m to 1h 45m along the Urubamba River to Aguas Calientes (2,040 m).</span></div>
+  <div class="bp-step"><strong>Step 3 · Aguas Calientes</strong><span>A pedestrian town: leave large luggage in Cusco and walk 5 minutes to the bus stop.</span></div>
+  <div class="bp-step"><strong>Step 4 · Consettur bus</strong><span>30 minutes and 9 km up the Hiram Bingham road to the entrance (or a 1h 30m uphill hike).</span></div>
+  <div class="bp-step"><strong>Step 5 · Entry checkpoint</strong><span>Original passport plus a ticket with date, circuit and time slot. Arrive early: the grace period is short.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp" alt="Classic view of the Machu Picchu citadel and Huayna Picchu" loading="lazy" />
+    <figcaption>The grand prize: the Inca citadel at 2,430 m, almost 1,000 meters lower than Cusco.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/09-guia-senaletica-circuitos-machu-picchu.webp" alt="Guide pointing out the official route inside Machu Picchu" loading="lazy" />
+    <figcaption>Every circuit inside the sanctuary is signposted: follow the route on your ticket with your guide.</figcaption>
+  </figure>
+</div>
+
 ## 4. Option 2: Arriving via Historic Trekking Routes
 
 For adventurous travelers who seek a physical and spiritual pilgrimage, multiple world-class hiking trails lead to Machu Picchu:
@@ -192,6 +222,20 @@ For adventurous travelers who seek a physical and spiritual pilgrimage, multiple
 ### 3. Salkantay Trek (5 Days / 4 Nights — 65 km / 40 miles)
 - **The Experience:** Ranked by *National Geographic* among the world's top 25 treks. It links the glacial wilderness of **Mount Salkantay** (crossing the high pass at 4,630 m / 15,190 ft) with the coffee plantations, hot springs, and avocado groves of the high Amazon basin.
 - **Difficulty:** High / Strenuous. Requires solid fitness and proper altitude acclimatization, but does not sell out permits months ahead like the Classic Inca Trail.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">How much walking does each route involve?</p>
+  <p class="bp-chart-sub">Kilometers on foot from the starting point to Machu Picchu</p>
+  <div class="bp-bar"><span>Train + bus</span><span class="bp-bar-track"><i style="--v:2%"></i></span><b>0 km</b></div>
+  <div class="bp-bar"><span>Hidroeléctrica</span><span class="bp-bar-track"><i style="--v:15%"></i></span><b>10 km</b></div>
+  <div class="bp-bar"><span>Short Inca Trail</span><span class="bp-bar-track"><i style="--v:18%"></i></span><b>12 km</b></div>
+  <div class="bp-bar"><span>Classic Inca Trail</span><span class="bp-bar-track"><i style="--v:66%"></i></span><b>43 km</b></div>
+  <div class="bp-bar"><span>Salkantay Trek</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>65 km</b></div>
+  <p class="bp-chart-note">Approximate distances of the routes described in this guide. For reference only.</p>
+</div>
+
+> **📌 Key Fact:** If comfort is your priority, the train is the only effortless option. If adventure is your priority, trekking routes must be booked months in advance (the Inca Trail has legally capped permits).
 
 ---
 
@@ -243,11 +287,29 @@ Popular among long-term backpackers seeking to minimize rail costs, this route b
     <figcaption>Step 3: 25-minute Consettur bus ride ascending the Hiram Bingham switchbacks.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Machu Picchu entrance gate and checkpoint" loading="lazy" />
-    <figcaption>Sanctuary Entry: presenting your official ticket and original passport.</figcaption>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Official circuit signage inside Machu Picchu" loading="lazy" />
+    <figcaption>Inside the sanctuary: official signs mark every circuit and route; your ticket defines which one you can walk.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Full Day (1 day)</h4><ul><li>Ideal if you are short on vacation days</li><li>4:00 AM pickup, back in Cusco around 8:30 PM</li><li>You save one hotel night</li><li>Visit is tightly tied to train schedules</li><li>Less buffer for delays or rain</li></ul></div>
+  <div class="bp-compare-col"><h4>2 days / 1 night in Aguas Calientes</h4><ul><li>Relaxed pace without extreme early starts</li><li>Enter on the first time slot with soft light</li><li>Time for the hot springs and the town</li><li>Easier to add Huayna Picchu or the Mountain</li><li>Ideal for families and older travelers</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp" alt="Ollantaytambo town in the Sacred Valley" loading="lazy" />
+    <figcaption>Ollantaytambo, departure point for most trains: arrive early and stroll its Inca streets.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp" alt="Huayna Picchu wrapped in clouds at dawn" loading="lazy" />
+    <figcaption>Overnighting in Aguas Calientes lets you watch the mist lift off Huayna Picchu on the first time slot.</figcaption>
+  </figure>
+</div>
+
+> **💡 Peru Beyond Tip:** Book your train and your Machu Picchu ticket at the same time. Ideally leave at least 1h 30m between the train arriving in Aguas Calientes and your citadel entry time.
 
 ## 7. Recommended Guided Tour Packages with Peru Beyond
 

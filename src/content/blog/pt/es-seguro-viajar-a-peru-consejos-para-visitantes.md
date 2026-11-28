@@ -47,6 +47,8 @@ imgAlbum:
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/05-asistencia-turistica-peru-viajeros.webp"
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp"
   - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp"
+  - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/08-cusco-calles-centro-historico.webp"
+  - "/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/09-ollantaytambo-calles-coloridas.webp"
 ---
 
 Planejar uma viagem para o berço do Império Inca é um dos projetos mais fascinantes para qualquer viajante. Contudo, antes de emitir passagens aéreas e reservar hotéis, é comum surgir uma dúvida essencial: **é seguro viajar para o Peru hoje em dia?**
@@ -54,6 +56,14 @@ Planejar uma viagem para o berço do Império Inca é um dos projetos mais fasci
 A resposta direta e segura é **sim, é seguro viajar para o Peru**. Todos os anos, mais de 3,5 milhões de turistas de todo o mundo — incluindo dezenas de milhares de brasileiros — visitam o país com tranquilidade, acolhimento e alegria. Como em qualquer grande destino internacional, existem particularidades regionais e boas práticas que tornam sua estadia perfeita.
 
 Neste guia completo e atualizado para 2026 e 2027, elaborado pelos especialistas da **Peru Beyond**, mostramos os índices de segurança por destino, dicas de transporte, saúde, aclimatação à altitude e contatos oficiais para uma viagem tranquila e inesquecível.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>9,9 / 10</strong><span>Avaliação de segurança de Machu Picchu neste guia</span></div>
+  <div class="bp-stat"><strong>POLTUR</strong><span>Polícia de Turismo em todo o corredor sul</span></div>
+  <div class="bp-stat"><strong>24/7</strong><span>Assistência gratuita iPerú pelo WhatsApp</span></div>
+  <div class="bp-stat"><strong>105</strong><span>Emergências da Polícia Nacional</span></div>
+</div>
 
 ---
 
@@ -70,6 +80,18 @@ Veja a seguir o resumo dos níveis de segurança, melhores regiões para hospeda
 | **Paracas, Ica e Huacachina** | **Muito Alto (9.0/10)** | Baía de Paracas e resorts em Ica | Contratar passeios de buggy credenciados | Amantes do deserto, Famílias e Aventura |
 
 > **📌 Informação Essencial:** A rota turística do sul peruano (Lima – Paracas – Huacachina – Cusco – Vale Sagrado – Machu Picchu) dispõe de monitoramento constante da **Polícia de Turismo (POLTUR)** e assistência 24/7 da **IPERÚ (PromPerú)**, o órgão oficial de auxílio ao visitante.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Avaliação de segurança turística por destino</p>
+  <p class="bp-chart-sub">Escala de 0 a 10 conforme o quadro comparativo</p>
+  <div class="bp-bar"><span>Machu Picchu / Aguas Calientes</span><span class="bp-bar-track"><i style="--v:99%"></i></span><b>9,9</b></div>
+  <div class="bp-bar"><span>Vale Sagrado</span><span class="bp-bar-track"><i style="--v:98%"></i></span><b>9,8</b></div>
+  <div class="bp-bar"><span>Cusco (Centro Histórico)</span><span class="bp-bar-track"><i style="--v:95%"></i></span><b>9,5</b></div>
+  <div class="bp-bar"><span>Paracas, Ica e Huacachina</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>9,0</b></div>
+  <div class="bp-bar"><span>Lima (distritos turísticos)</span><span class="bp-bar-track"><i style="--v:85%"></i></span><b>8,5</b></div>
+  <p class="bp-chart-note">Avaliação editorial da Peru Beyond para zonas turísticas; não é um índice oficial.</p>
+</div>
 
 ---
 
@@ -127,8 +149,8 @@ Graças aos tratados vigentes do Mercosul, cidadãos brasileiros **não necessit
     <figcaption>Centro Histórico de Cusco: presença ativa da Polícia de Turismo dia e noite.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp" alt="Táxi oficial e traslados privados no aeroporto de Lima" loading="lazy" />
-    <figcaption>Traslados oficiais autorizados e motoristas credenciados para viagens sem preocupações.</figcaption>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/06-transporte-seguro-aeropuerto-lima.webp" alt="Circuito de praias e via costeira da Costa Verde em Lima" loading="lazy" />
+    <figcaption>Lima moderna: use aplicativos de transporte ou traslados privados combinados para circular por Miraflores e a Costa Verde.</figcaption>
   </figure>
 </div>
 
@@ -139,10 +161,21 @@ A viagem a partir do Brasil é surpreendentemente rápida e prática. Existem vo
 A partir do aeroporto de Lima, operam dezenas de conexões domésticas diárias com destino à cidade imperial de Cusco (CUZ), com duração de voo de apenas 1 hora e 15 minutos, sobrevoando as imponentes cordilheiras dos Andes peruanos. Voar com companhias tradicionais com bilhete conjugado garante a segurança de conexões pontuais e despacho integrado de bagagens.
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp" alt="Mercado Central de San Pedro em Cusco" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Mercado de San Pedro: cores, frutas exóticas e artesanatos andinos para vivenciar a cultura local com tranquilidade.</figcaption>
+  <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/07-mercado-san-pedro-cusco-seguridad.webp" alt="Feira de artesanato na praça de Chinchero" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Feiras como a de Chinchero são tranquilas: compre direto das tecelãs e leve a mochila na frente.</figcaption>
 </figure>
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/08-cusco-calles-centro-historico.webp" alt="Rua do centro histórico de Cusco com sacadas" loading="lazy" />
+    <figcaption>Centro histórico de Cusco: ruas movimentadas e vigiadas pela Polícia de Turismo.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/11-cusco-plaza-armas-portales.webp" alt="Arcadas e catedral da Praça de Armas de Cusco" loading="lazy" />
+    <figcaption>As arcadas da Praça de Armas, um dos pontos mais movimentados e seguros da cidade.</figcaption>
+  </figure>
+</div>
 
 ## 4. Segurança no Transporte: Como se Locomover com Calma
 
@@ -153,6 +186,15 @@ A partir do aeroporto de Lima, operam dezenas de conexões domésticas diárias 
 
 ### 4.2. Ônibus Intermunicipais e Trens
 Para viagens terrestres a Paracas ou Ica, opte por empresas conceituadas com terminais próprios e controle de passageiros (como **Cruz del Sur** ou **Peru Hop**). Para Machu Picchu, as viagens de trem operadas por **PeruRail** e **Inca Rail** seguem padrões rigorosos de manutenção internacional.
+
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Ao chegar a Lima</strong><span>Contrate o táxi oficial dentro do saguão de desembarque ou um traslado privado reservado.</span></div>
+  <div class="bp-step"><strong>Na cidade</strong><span>Use aplicativos de transporte com rastreamento de rota em vez de táxis de rua.</span></div>
+  <div class="bp-step"><strong>Em Cusco</strong><span>Táxis formais com placa no teto e telefone da empresa: 7 a 10 PEN no centro.</span></div>
+  <div class="bp-step"><strong>Entre cidades da costa</strong><span>Ônibus de primeira categoria com terminal privado e controle de passageiros.</span></div>
+  <div class="bp-step"><strong>Rumo a Machu Picchu</strong><span>Trens PeruRail ou Inca Rail e ônibus Consettur, serviços regulamentados.</span></div>
+</div>
 
 ---
 
@@ -200,6 +242,22 @@ O Peru é um destino acolhedor para pessoas que viajam sozinhas:
 </figure>
 
 
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Boas práticas</h4><ul><li>Compartilhe o roteiro com alguém de confiança</li><li>Guarde cópias digitais do passaporte</li><li>Use caixas eletrônicos dentro de bancos ou shoppings</li><li>Peça recomendações no hotel</li><li>Leve só o dinheiro do dia</li></ul></div>
+  <div class="bp-compare-col"><h4>Melhor evitar</h4><ul><li>Cambistas informais na rua</li><li>Táxis sem identificação</li><li>Exibir celular ou câmera em multidões</li><li>Caminhar sozinho por áreas periféricas à noite</li><li>Passeios com operadores não autorizados</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/09-ollantaytambo-calles-coloridas.webp" alt="Rua de Ollantaytambo com bandeirinhas coloridas" loading="lazy" />
+    <figcaption>Ollantaytambo e os vilarejos do Vale Sagrado são tranquilos para passear a pé.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/es-seguro-viajar-a-peru-consejos-para-visitantes/10-guia-local-machu-picchu.webp" alt="Guia local com mochila indicando a rota em Machu Picchu" loading="lazy" />
+    <figcaption>Viajar com um guia local autorizado traz informação e respaldo diante de imprevistos.</figcaption>
+  </figure>
+</div>
+
 ## 8. Telefones e Contatos de Emergência no Peru
 
 - **WhatsApp IPERÚ (Atendimento ao Turista 24/7):** `+51 944 492 314`
@@ -207,6 +265,16 @@ O Peru é um destino acolhedor para pessoas que viajam sozinhas:
 - **Central da Polícia Nacional:** `105`
 - **Bombeiros:** `116`
 - **Ambulância de Emergência (SAMU):** `106`
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>105</strong><span>Polícia Nacional (gratuito)</span></div>
+  <div class="bp-stat"><strong>116</strong><span>Bombeiros</span></div>
+  <div class="bp-stat"><strong>106</strong><span>Ambulâncias SAMU</span></div>
+  <div class="bp-stat"><strong>iPerú</strong><span>Assistência ao turista 24/7 pelo WhatsApp</span></div>
+</div>
+
+> **💡 Dica Peru Beyond:** Salve estes números no celular e compartilhe sua localização em tempo real com um familiar durante os passeios de dia inteiro.
 
 ---
 

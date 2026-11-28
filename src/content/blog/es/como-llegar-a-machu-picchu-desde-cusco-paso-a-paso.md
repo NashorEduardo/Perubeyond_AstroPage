@@ -47,11 +47,22 @@ imgAlbum:
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/05-buses-consettur-subida-carretera.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/07-ruta-alternativa-hidroelectrica-caminata.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp"
 ---
 
 Llegar a la imponente **Llaqta Inka de Machu Picchu** desde la ciudad imperial del Cusco es una de las travesías más emocionantes del planeta. Sin embargo, para los viajeros que planifican su visita por primera vez, la logística puede resultar desconcertante: la ciudadela no cuenta con carreteras de acceso vehicular directo, los boletos de tren y de ingreso tienen horarios estrictos que deben sincronizarse con exactitud, y existen múltiples alternativas que van desde viajes en trenes de lujo panorámicos hasta caminatas legendarias de varios días por las altas cumbres andinas.
 
 En esta mega-guía paso a paso elaborada por los guías y especialistas de **Peru Beyond**, te explicamos con absoluta claridad todas las rutas existentes, los tiempos reales de traslado, las altitudes, los costos desglosados y los consejos prácticos indispensables para planificar tu itinerario en 2026 y 2027 sin margen de error.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3.5–4 h</strong><span>De Cusco a la ciudadela en tren + bus</span></div>
+  <div class="bp-stat"><strong>43 km</strong><span>De vía férrea Ollantaytambo – Aguas Calientes</span></div>
+  <div class="bp-stat"><strong>30 min</strong><span>Bus Consettur hasta la puerta del santuario</span></div>
+  <div class="bp-stat"><strong>969 m</strong><span>Machu Picchu está más bajo que Cusco</span></div>
+</div>
 
 ---
 
@@ -175,6 +186,25 @@ Al descender en la estación de Aguas Calientes, caminas 3 minutos cruzando el m
 </div>
 
 
+<div class="bp-steps">
+  <div class="bp-step"><strong>Paso 1 · Recojo en Cusco</strong><span>Traslado por carretera de 1h 45m a 2h vía Chinchero y Urubamba hasta la estación de Ollantaytambo (2,792 m).</span></div>
+  <div class="bp-step"><strong>Paso 2 · Tren panorámico</strong><span>Entre 1h 35m y 1h 45m bordeando el río Urubamba hasta Aguas Calientes (2,040 m).</span></div>
+  <div class="bp-step"><strong>Paso 3 · Aguas Calientes</strong><span>Pueblo peatonal: deja el equipaje grande en Cusco y camina 5 minutos hasta el paradero de buses.</span></div>
+  <div class="bp-step"><strong>Paso 4 · Bus Consettur</strong><span>30 minutos y 9 km por la carretera Hiram Bingham hasta la entrada (o 1h 30m de caminata en subida).</span></div>
+  <div class="bp-step"><strong>Paso 5 · Control de ingreso</strong><span>Pasaporte original y boleto con fecha, circuito y horario. Llega con margen: la tolerancia es corta.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp" alt="Vista clásica de la ciudadela de Machu Picchu con el Huayna Picchu" loading="lazy" />
+    <figcaption>El premio final: la ciudadela inca a 2,430 m, casi 1,000 metros más abajo que Cusco.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/09-guia-senaletica-circuitos-machu-picchu.webp" alt="Guía señalando la ruta oficial dentro de Machu Picchu" loading="lazy" />
+    <figcaption>Dentro del santuario cada circuito está señalizado: sigue la ruta de tu boleto junto a tu guía.</figcaption>
+  </figure>
+</div>
+
 ## 4. Opción 2: Llegar Caminando por Rutas de Trekking
 
 Para quienes conciben el viaje como una peregrinación física y espiritual, existen rutas de senderismo legendarias que culminan en la maravilla inca:
@@ -192,6 +222,20 @@ Para quienes conciben el viaje como una peregrinación física y espiritual, exi
 ### 3. Salkantay Trek (5 Días / 4 Noches — 65 km)
 - **La Experiencia:** Elegida por *National Geographic* como una de las 25 mejores caminatas del mundo. Conecta el glacial salvaje del majestuoso **Apu Salkantay** (cruzando el paso a 4,630 m s. n. m. / 15,190 ft) con los cafetales, cascadas y plantaciones de orquídeas de la ceja de selva en Santa Teresa, arribando a Aguas Calientes por la vía de Hidroeléctrica.
 - **Dificultad:** Alta / Muy Exigente. No requiere permisos con tantos meses de antelación como el Camino Inca, pero demanda excelente resistencia física y buena aclimatación previa.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">¿Cuánto se camina según la ruta?</p>
+  <p class="bp-chart-sub">Kilómetros a pie desde el punto de inicio hasta Machu Picchu</p>
+  <div class="bp-bar"><span>Tren + bus</span><span class="bp-bar-track"><i style="--v:2%"></i></span><b>0 km</b></div>
+  <div class="bp-bar"><span>Hidroeléctrica</span><span class="bp-bar-track"><i style="--v:15%"></i></span><b>10 km</b></div>
+  <div class="bp-bar"><span>Camino Inca Corto</span><span class="bp-bar-track"><i style="--v:18%"></i></span><b>12 km</b></div>
+  <div class="bp-bar"><span>Camino Inca Clásico</span><span class="bp-bar-track"><i style="--v:66%"></i></span><b>43 km</b></div>
+  <div class="bp-bar"><span>Salkantay Trek</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>65 km</b></div>
+  <p class="bp-chart-note">Distancias aproximadas de las rutas descritas en esta guía. Referencial.</p>
+</div>
+
+> **📌 Dato Clave:** Si tu prioridad es la comodidad, el tren es la única opción sin esfuerzo físico. Si tu prioridad es la aventura, las rutas de trekking requieren reservar con meses de anticipación (el Camino Inca tiene cupos limitados por ley).
 
 ---
 
@@ -244,11 +288,29 @@ Esta alternativa nació como una opción económica para mochileros y aventurero
     <figcaption>Paso 3: Ascenso en bus Consettur de 25 minutos zigzagueando por la montaña.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Puerta de control e ingreso a Machu Picchu" loading="lazy" />
-    <figcaption>Control oficial: acceso al santuario con boleto oficial y pasaporte original.</figcaption>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Señalización oficial de circuitos dentro de Machu Picchu" loading="lazy" />
+    <figcaption>Dentro del santuario: la señalética oficial indica cada circuito y ruta; tu boleto define cuál puedes recorrer.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Full Day (1 día)</h4><ul><li>Ideal si tienes pocos días de vacaciones</li><li>Recojo a las 4:00 AM y retorno a Cusco cerca de las 8:30 PM</li><li>Ahorras una noche de hotel</li><li>Visita más ajustada a los horarios del tren</li><li>Menos margen ante retrasos o lluvia</li></ul></div>
+  <div class="bp-compare-col"><h4>2 días / 1 noche en Aguas Calientes</h4><ul><li>Ritmo relajado y sin madrugones extremos</li><li>Puedes entrar en el primer turno con luz suave</li><li>Tiempo para las aguas termales y el pueblo</li><li>Más fácil sumar Huayna Picchu o la Montaña</li><li>Ideal para familias y adultos mayores</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp" alt="Pueblo de Ollantaytambo en el Valle Sagrado" loading="lazy" />
+    <figcaption>Ollantaytambo, punto de partida de la mayoría de trenes: vale la pena llegar temprano y recorrer sus calles incas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp" alt="Huayna Picchu cubierto de nubes al amanecer" loading="lazy" />
+    <figcaption>Durmiendo en Aguas Calientes puedes ver cómo se levanta la neblina sobre el Huayna Picchu en el primer turno.</figcaption>
+  </figure>
+</div>
+
+> **💡 Tip Peru Beyond:** Compra el tren y la entrada a Machu Picchu al mismo tiempo. Lo ideal es dejar al menos 1h 30m entre la llegada del tren a Aguas Calientes y tu horario de ingreso a la ciudadela.
 
 ## 7. Paquetes y Circuitos Recomendados con Peru Beyond
 

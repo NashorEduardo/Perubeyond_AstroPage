@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/05-cusco-inti-raymi-fiesta-sol.webp"
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/06-neblina-mistica-machu-picchu-nubes.webp"
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/12-sierra-cielo-azul-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/16-laguna-humantay-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/15-qoya-inti-raymi-cusco.webp"
 ---
 
 Elegir la **mejor época para viajar a Perú** es una de las decisiones más cruciales al planificar tus vacaciones. A diferencia de otros países donde las cuatro estaciones del año están claramente delimitadas, Perú cuenta con 28 de los 32 climas existentes en el planeta debido a su geografía privilegiada: la costa desértica del Pacífico, la imponente Cordillera de los Andes y la densa cuenca amazónica.
@@ -54,6 +57,14 @@ Elegir la **mejor época para viajar a Perú** es una de las decisiones más cru
 Lo más fascinante (y lo que más sorprende a los viajeros primerizos) es que **el clima de la costa peruana es exactamente opuesto al clima de los Andes**. Mientras que Lima y las playas del norte disfrutan de un sol radiante de verano entre diciembre y marzo, en Cusco y Machu Picchu esa misma época marca la temporada de lluvias. 
 
 En esta mega-guía climática 2026 analizamos mes a mes cómo se comportan las temperaturas, las lluvias y las multitudes en cada región, para que elijas el mes perfecto según tus preferencias y presupuesto.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 regiones</strong><span>Costa, Andes y Amazonía con climas opuestos</span></div>
+  <div class="bp-stat"><strong>May–Oct</strong><span>Temporada seca en Cusco y Machu Picchu</span></div>
+  <div class="bp-stat"><strong>−2 °C</strong><span>Noches de julio en Cusco</span></div>
+  <div class="bp-stat"><strong>24 jun</strong><span>Inti Raymi, la gran fiesta del sol</span></div>
+</div>
 
 ---
 
@@ -77,6 +88,25 @@ Para planificar tu viaje rápidamente, consulta este resumen meteorológico, de 
 | **Diciembre** | Días cálidos (20 °C), noche (8 °C) | Altas | Caluroso de verano (25 °C) | Alta por fiestas | Santurantikuy (Feria navideña de arte en Cusco) |
 
 *Cielos azules y sol radiante: el panorama habitual en Machu Picchu entre junio y agosto.*
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Lluvias en los Andes mes a mes</p>
+  <p class="bp-chart-sub">Cusco y Machu Picchu · nivel relativo según el cuadro comparativo</p>
+  <div class="bp-bar"><span>Ene</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>Muy altas</b></div>
+  <div class="bp-bar"><span>Feb</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>Máximas</b></div>
+  <div class="bp-bar"><span>Mar</span><span class="bp-bar-track"><i style="--v:70%"></i></span><b>Moderadas a altas</b></div>
+  <div class="bp-bar"><span>Abr</span><span class="bp-bar-track"><i style="--v:30%"></i></span><b>Bajas</b></div>
+  <div class="bp-bar"><span>May</span><span class="bp-bar-track"><i style="--v:10%"></i></span><b>Mínimas</b></div>
+  <div class="bp-bar"><span>Jun</span><span class="bp-bar-track"><i style="--v:3%"></i></span><b>Nulas</b></div>
+  <div class="bp-bar"><span>Jul</span><span class="bp-bar-track"><i style="--v:3%"></i></span><b>Nulas</b></div>
+  <div class="bp-bar"><span>Ago</span><span class="bp-bar-track"><i style="--v:5%"></i></span><b>Casi nulas</b></div>
+  <div class="bp-bar"><span>Sep</span><span class="bp-bar-track"><i style="--v:25%"></i></span><b>Bajas</b></div>
+  <div class="bp-bar"><span>Oct</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>Esporádicas</b></div>
+  <div class="bp-bar"><span>Nov</span><span class="bp-bar-track"><i style="--v:55%"></i></span><b>Moderadas</b></div>
+  <div class="bp-bar"><span>Dic</span><span class="bp-bar-track"><i style="--v:80%"></i></span><b>Altas</b></div>
+  <p class="bp-chart-note">Escala editorial de Peru Beyond basada en la tabla mes a mes. No es un dato pluviométrico exacto.</p>
+</div>
 
 ---
 
@@ -103,12 +133,12 @@ Para entender el clima en Perú, primero hay que distinguir sus tres grandes reg
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/03-costa-lima-miraflores-verano.webp" alt="Verano en la costa y playas de Lima" loading="lazy" />
-    <figcaption>Costa y Lima (Diciembre a Abril): verano cálido, playas soleadas y puestas de sol en el Pacífico.</figcaption>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/03-costa-lima-miraflores-verano.webp" alt="Costa sur del Perú en verano, Reserva Nacional de Paracas" loading="lazy" />
+    <figcaption>Costa (diciembre a abril): verano cálido y soleado en Lima, Paracas e Ica, con playas y atardeceres sobre el Pacífico.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp" alt="Navegación por el río Tambopata en época seca" loading="lazy" />
-    <figcaption>Amazonía Peruana: de mayo a octubre bajan los caudales fluviales facilitando el avistamiento de jaguares, caimanes y nutrias gigantes en las orillas.</figcaption>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp" alt="Vista satelital de ríos amazónicos en Madre de Dios" loading="lazy" />
+    <figcaption>Amazonía peruana (vista satelital de Madre de Dios): de mayo a octubre bajan los ríos y mejora el avistamiento de fauna en sus orillas.</figcaption>
   </figure>
 </div>
 
@@ -145,6 +175,22 @@ Para muchos expertos de **Peru Beyond**, los meses de transición representan el
 </div>
 
 
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Temporada seca (mayo a octubre)</h4><ul><li>Cielos azules y mejor visibilidad</li><li>Ideal para trekking y montañas de colores</li><li>Noches muy frías (hasta −2 °C en julio)</li><li>Mayor afluencia y cupos que se agotan</li><li>Reserva Machu Picchu con meses de anticipación</li></ul></div>
+  <div class="bp-compare-col"><h4>Temporada de lluvias (noviembre a abril)</h4><ul><li>Paisajes verdes y cascadas activas</li><li>Menos turistas y más disponibilidad</li><li>Lluvias por la tarde, mañanas a veces despejadas</li><li>Camino Inca cerrado en febrero</li><li>Lleva poncho y calzado impermeable</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/12-sierra-cielo-azul-temporada-seca.webp" alt="Montañas nevadas con cielo azul en temporada seca" loading="lazy" />
+    <figcaption>Temporada seca en la sierra: cielos despejados y picos nevados con máxima nitidez.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/13-vinicunca-nevada-temporada-lluvias.webp" alt="Viajeros en la Montaña de 7 Colores cubierta de nieve" loading="lazy" />
+    <figcaption>En temporada de lluvias la Montaña de 7 Colores puede amanecer nevada: otra cara del mismo destino.</figcaption>
+  </figure>
+</div>
+
 ## 4. Calendario de Fiestas y Tradiciones Imperdibles
 
 Si quieres combinar maravillas arqueológicas con la viva cultura ancestral del Perú, programa tu viaje coincidiendo con estas fechas:
@@ -169,6 +215,17 @@ Quince santos y vírgenes ricamente ataviados salen en procesión desde sus parr
 </figure>
 
 
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/14-corpus-christi-cusco.webp" alt="Procesión del Corpus Christi en la Plaza de Armas del Cusco" loading="lazy" />
+    <figcaption>Corpus Christi (mayo/junio): los santos patronos recorren la Plaza de Armas del Cusco.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/15-qoya-inti-raymi-cusco.webp" alt="Representación de la Qoya durante el Inti Raymi en Cusco" loading="lazy" />
+    <figcaption>Inti Raymi (24 de junio): la Qoya y el Inca encabezan la escenificación de la fiesta del sol.</figcaption>
+  </figure>
+</div>
+
 ## 5. Qué Ropa Llevar: Packing List según la Época del Año
 
 ### Para la Temporada Seca (Mayo a Octubre en Cusco y los Andes):
@@ -191,6 +248,21 @@ Quince santos y vírgenes ricamente ataviados salen en procesión desde sus parr
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Andes y Rutas de Trekking: mayor claridad para fotografiar Vinicunca y Humantay en invierno andino.</figcaption>
 </figure>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Fotografía y trekking de altura</strong><span>Junio a agosto: cielos más despejados, pero reserva con mucha anticipación.</span></div>
+  <div class="bp-step"><strong>Equilibrio clima y afluencia</strong><span>Abril, mayo, septiembre y octubre: los "meses de oro" de Cusco y Machu Picchu.</span></div>
+  <div class="bp-step"><strong>Menos turistas y paisajes verdes</strong><span>Noviembre a marzo, con itinerario flexible (el Camino Inca cierra en febrero).</span></div>
+  <div class="bp-step"><strong>Playa y costa</strong><span>Diciembre a abril: verano soleado en Lima, Paracas e Ica.</span></div>
+  <div class="bp-step"><strong>Fiestas tradicionales</strong><span>Febrero para la Candelaria en Puno y junio para el Inti Raymi en Cusco.</span></div>
+</div>
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/16-laguna-humantay-temporada-seca.webp" alt="Laguna Humantay turquesa bajo cielo despejado" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Entre mayo y octubre la Laguna Humantay luce su turquesa más intenso.</figcaption>
+</figure>
+
+> **💡 Tip Peru Beyond:** Si viajas en temporada de lluvias, programa las excursiones de montaña por la mañana: las lluvias en los Andes suelen llegar por la tarde.
 
 ## 6. Paquetes Recomendados para Combinar Costa y Andes
 

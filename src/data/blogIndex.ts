@@ -181,6 +181,7 @@ export interface BlogListItem {
   category: string;
   categorySlug: BlogCategorySlug;
   isFeatured: boolean;
+  readingTime?: string;
 }
 
 function buildExcerpt(post: BlogPostLike): string {
@@ -210,6 +211,7 @@ export function getBlogList(lang: BlogLang): BlogListItem[] {
       category: post.category,
       categorySlug: getCategorySlug(lang, post.category),
       isFeatured: slug === featuredSlug,
+      readingTime: post.readingTime || post.readTime,
     };
   });
 }

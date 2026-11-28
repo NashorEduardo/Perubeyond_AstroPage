@@ -47,6 +47,10 @@ imgAlbum:
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/05-canon-colca-vuelo-condor.webp"
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/06-lago-titicaca-taquile-uros.webp"
   - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/07-selva-amazonica-puerto-maldonado.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/08-machu-picchu-ciudadela.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/09-cusco-plaza-de-armas.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/12-islas-ballestas-paracas.webp"
+  - "/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/14-palcoyo-cordillera-colores.webp"
 ---
 
 Peru is one of the most mesmerizing, geographically varied, and culturally rich nations on the planet. Covering 28 of the world's 32 distinct climate zones, its borders encompass everything from wind-swept Pacific coastal deserts and towering dunes to snow-crowned Andean cordilleras rising above 6,000 meters and lush Amazonian cloud forests.
@@ -54,6 +58,14 @@ Peru is one of the most mesmerizing, geographically varied, and culturally rich 
 If you are planning your adventure and wondering which **places to visit in Peru** truly deserve a spot on your bucket list, you are in the right place. Whether you seek the ancient cosmological genius of Incan stone citadels, the adrenaline of sandboarding down towering desert crests, or the serenity of turquoise glacial lagoons, Peru delivers memories of a lifetime.
 
 In this master guide authored by the expedition leaders and local guides at **Peru Beyond**, we unveil the **15 best places to visit in Peru**, detailing exact elevations, recommended visiting times, insider photography tips, and logistical advice for 2026 and 2027.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>15</strong><span>Must-see destinations in this guide</span></div>
+  <div class="bp-stat"><strong>28 of 32</strong><span>World climates found in Peru</span></div>
+  <div class="bp-stat"><strong>0–5,200 m</strong><span>From sea level to Rainbow Mountain</span></div>
+  <div class="bp-stat"><strong>4 circuits</strong><span>To group destinations by proximity</span></div>
+</div>
 
 ---
 
@@ -79,6 +91,23 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 | **14. Nazca Lines & Geoglyphs** | Ica (Nazca Desert) | 520 m / 1,706 ft | 1 Day | Easy (Flight sightseeing) · Mystery |
 | **15. Lake Titicaca & Colca Canyon** | Puno / Arequipa | 3,812 m – 3,635 m | 2 to 3 Days | Moderate · Floating islands & condors |
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude of the main destinations</p>
+  <p class="bp-chart-sub">Meters above sea level: plan your acclimatization</p>
+  <div class="bp-bar"><span>Rainbow Mountain</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5,200 m</b></div>
+  <div class="bp-bar"><span>Palcoyo</span><span class="bp-bar-track"><i style="--v:94%"></i></span><b>4,900 m</b></div>
+  <div class="bp-bar"><span>Ausangate</span><span class="bp-bar-track"><i style="--v:88%"></i></span><b>4,600 m</b></div>
+  <div class="bp-bar"><span>Humantay Lake</span><span class="bp-bar-track"><i style="--v:81%"></i></span><b>4,200 m</b></div>
+  <div class="bp-bar"><span>Lake Titicaca</span><span class="bp-bar-track"><i style="--v:73%"></i></span><b>3,812 m</b></div>
+  <div class="bp-bar"><span>Chinchero</span><span class="bp-bar-track"><i style="--v:72%"></i></span><b>3,762 m</b></div>
+  <div class="bp-bar"><span>Cusco</span><span class="bp-bar-track"><i style="--v:65%"></i></span><b>3,399 m</b></div>
+  <div class="bp-bar"><span>Machu Picchu</span><span class="bp-bar-track"><i style="--v:47%"></i></span><b>2,430 m</b></div>
+  <div class="bp-bar"><span>Huacachina</span><span class="bp-bar-track"><i style="--v:8%"></i></span><b>400 m</b></div>
+  <div class="bp-bar"><span>Paracas</span><span class="bp-bar-track"><i style="--v:1%"></i></span><b>0 m</b></div>
+  <p class="bp-chart-note">Altitudes from the comparison table in this guide.</p>
+</div>
+
 ---
 
 ## 2. In-Depth Guide to the 15 Best Places to Visit in Peru
@@ -88,6 +117,12 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 - **Why visit:** A New 7 Wonder of the World and UNESCO World Heritage site, this masterwork of Incan masonry was constructed under Emperor Pachacútec in the 15th century. Perched on an emerald ridge between Huayna Picchu and Machu Picchu mountain, it overlooks the roaring Urubamba River.
 - **Top highlights:** The Sacred Plaza, Intihuatana solar observatory, Temple of the Three Windows, Sacred Rock, and the Temple of the Sun.
 - **Peru Beyond Tip:** Book the **Circuit 2 Classic / Panoramic permit** at least 4 months ahead to secure the iconic postcard view from the upper terrace.
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/08-machu-picchu-ciudadela.webp" alt="Machu Picchu citadel with Huayna Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Machu Picchu: the Inca citadel among cloud-forest mountains, at 2,430 m.</figcaption>
+</figure>
 
 ### 2. Cusco Historic Center & Qoricancha Sun Temple
 - **Elevation:** 3,399 meters (11,152 feet).
@@ -100,6 +135,18 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 - **Elevation:** 2,792 m to 2,972 m (9,160 to 9,750 feet).
 - **Why visit:** The agricultural and spiritual heartland along the Vilcanota River. Pisac dazzles with sweeping agricultural terraces clinging to steep cliffs, while Ollantaytambo is the only surviving "Living Inca Town," with stone residences and freshwater channels unchanged since 1450.
 - **Featured Tour:** [Sacred Valley Full Day Tour with Buffet Lunch](/en/tours/cusco/valle-sagrado-full-day-almuerzo-buffet).
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/09-cusco-plaza-de-armas.webp" alt="Cusco main square with the Cathedral and La Compañía" loading="lazy" />
+    <figcaption>Cusco: the former Inca capital, with the Cathedral and La Compañía church on the main square.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/10-ollantaytambo-valle-sagrado.webp" alt="Ollantaytambo town surrounded by Sacred Valley mountains" loading="lazy" />
+    <figcaption>Ollantaytambo: a living Inca town and the departure point for trains to Machu Picchu.</figcaption>
+  </figure>
+</div>
 
 ### 4. Rainbow Mountain (Vinicunca)
 
@@ -141,6 +188,18 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 - **Elevation:** 3,762 meters (12,342 feet).
 - **Why visit:** Perched on a high plateau, Chinchero features the royal palace of Inca Túpac Yupanqui, an ornate colonial church, and women's weaving collectives demonstrating how alpaca wool is hand-spun and dyed with cochineal and native plants.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/18-salineras-de-maras.webp" alt="Maras salt mines with hundreds of salt pans" loading="lazy" />
+    <figcaption>Maras salt mines: salt pans worked by local families for centuries.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/11-chinchero-iglesia-colonial.webp" alt="Colonial church of Chinchero" loading="lazy" />
+    <figcaption>Chinchero: a colonial church built on Inca walls, next to its weaving market.</figcaption>
+  </figure>
+</div>
+
 ### 8. Huacachina Desert Oasis (Ica)
 - **Elevation:** 400 meters (1,312 feet).
 - **Why visit:** South America's only true desert oasis, featuring a natural palm-fringed lagoon surrounded by the continent's tallest dunes. The late-afternoon 4x4 dune buggy rides and sandboarding offer an exhilarating rush and golden desert sunsets.
@@ -160,6 +219,18 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 - **Elevation:** 0 to 150 meters.
 - **Why visit:** South America's only coastal capital and home to the world's highest-ranking restaurants (such as Central and Maido). Stroll along Miraflores' clifftop boardwalk, admire Spanish colonial balconies in the Historic Center, and sip pisco sours in artsy Barranco.
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/12-islas-ballestas-paracas.webp" alt="Rock arch of the Ballestas Islands in Paracas" loading="lazy" />
+    <figcaption>Ballestas Islands: sea lions, Humboldt penguins and seabirds.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/13-lima-plaza-mayor.webp" alt="Lima main square with yellow colonial buildings" loading="lazy" />
+    <figcaption>Lima: the Plaza Mayor, heart of the UNESCO-listed historic center.</figcaption>
+  </figure>
+</div>
+
 ### 11. Palcoyo Rainbow Mountain Range
 - **Elevation:** 4,900 meters (16,076 feet).
 - **Why visit:** The gentle, uncrowded alternative to Vinicunca. Palcoyo offers panoramic views of three distinct colored mountains and an otherworldly geological stone forest via an easy 30-minute walk with virtually no steep climbing.
@@ -170,10 +241,28 @@ Explore all 15 bucket-list destinations across Peru, categorized by region, elev
 - **Why visit:** An awe-inspiring alpine loop connecting seven glacial lakes of turquoise, green, and deep sapphire (such as Azulcocha and Otorongococha) directly beneath the sacred Apu Ausangate (6,384 m), concluding with a soak in natural volcanic hot springs.
 - **Featured Tour:** [7 Lakes of Ausangate Trek](/en/tours/cusco/trekking-7-lagunas-ausangate).
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/14-palcoyo-cordillera-colores.webp" alt="Palcoyo rainbow range with alpacas" loading="lazy" />
+    <figcaption>Palcoyo: rainbow mountains on an almost flat trail, ideal if you want less effort.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/15-ausangate-lagunas.webp" alt="Turquoise lakes beneath Ausangate" loading="lazy" />
+    <figcaption>Ausangate: colorful lakes beneath the most sacred peak of the southern Andes.</figcaption>
+  </figure>
+</div>
+
 ### 13. South Valley of Cusco: Tipón, Pikillacta & Andahuaylillas
 - **Elevation:** 3,150 m to 3,560 m.
 - **Why visit:** A journey spanning three historical eras: Tipón's monumental Incan water temple where aqueducts still channel mountain springs; the sprawling pre-Inca Wari city of Pikillacta; and Andahuaylillas' colonial church, celebrated as the "Sistine Chapel of the Americas" for its gold-leaf altars and painted ceilings.
 - **Featured Tour:** [South Valley Cusco Tour](/en/tours/cusco/valle-sur-cusco-tour).
+
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/16-tipon-valle-sur.webp" alt="Terraces and water channels of Tipón in the South Valley" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Tipón: Inca terraces and channels where water still flows today.</figcaption>
+</figure>
 
 ### 14. Nazca Lines and Geoglyphs
 - **Elevation:** 520 meters.
@@ -212,6 +301,28 @@ To minimize transit fatigue, group attractions logically:
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Peruvian Amazon (Tambopata): riverboat safaris through primary rainforest boasting unmatched biodiversity.</figcaption>
 </figure>
 
+
+> **📌 Key Fact:** Group destinations by geographic proximity: you avoid losing whole days to transfers and you respect altitude acclimatization.
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Coast & Desert Circuit · 3 to 4 days</strong><span>Lima → Paracas (Ballestas Islands) → Ica and Huacachina → Nazca.</span></div>
+  <div class="bp-step"><strong>Imperial Archaeological Circuit · 3 to 5 days</strong><span>Cusco → Sacred Valley (Pisac, Ollantaytambo, Chinchero, Maras and Moray) → Machu Picchu.</span></div>
+  <div class="bp-step"><strong>Adventure & Mountain Circuit · 2 to 3 days</strong><span>Humantay Lake → Rainbow Mountain or Palcoyo → Ausangate 7 Lakes.</span></div>
+  <div class="bp-step"><strong>Altiplano Extension · 3 to 4 days</strong><span>Route of the Sun → Lake Titicaca (Puno) → Arequipa and Colca Canyon.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/17-islas-uros-titicaca.webp" alt="Uros floating islands on Lake Titicaca" loading="lazy" />
+    <figcaption>Uros Islands: communities living on reed islands on Lake Titicaca.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/los-15-lugares-turisticos-de-peru-que-debes-conocer/19-palcoyo-bosque-de-piedras.webp" alt="Palcoyo stone forest" loading="lazy" />
+    <figcaption>Palcoyo’s Stone Forest, a stop on the adventure and mountain circuit.</figcaption>
+  </figure>
+</div>
+
+> **💡 Peru Beyond Tip:** If you only have one week, combine the imperial circuit (Cusco, Sacred Valley and Machu Picchu) with a mountain day trip. The coast can wait for a second trip.
 
 ## 4. Frequently Asked Questions (FAQs)
 

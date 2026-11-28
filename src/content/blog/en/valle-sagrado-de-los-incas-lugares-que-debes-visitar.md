@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/05-moray-anfiteatro-agricola.webp"
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp"
   - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/07-valle-sagrado-urubamba-rio-paisaje.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/08-ollantaytambo-templo-del-sol-monolitos.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/12-moray-circulos-concentricos.webp"
+  - "/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/10-chinchero-iglesia-colonial.webp"
 ---
 
 Stretching majestically between the soaring glacier-capped peaks of the Urubamba range and the winding shores of the sacred Willkamayu (Vilcanota) River, the **Sacred Valley of the Incas** is one of the most culturally profound and visually breathtaking landscapes in South America. For the Inca civilization, this valley was not merely a fertile geographical corridor, but the spiritual, agricultural, and astronomical heart of the Tahuantinsuyo empire.
@@ -54,6 +57,14 @@ Stretching majestically between the soaring glacier-capped peaks of the Urubamba
 With a mild year-round microclimate, rich alluvial soil that produced prized giant white maize (*paraqay sara*), and a celestial alignment mirroring the Milky Way (*Mayu*), the valley served as the favored sanctuary of Inca emperors, who constructed their royal estates, experimental agricultural centers, and mountain fortresses here.
 
 If you are planning your adventure in Cusco and want to know **which places in the Sacred Valley of the Incas you must visit**, how tickets work, and how to connect smoothly with the train to Machu Picchu, this comprehensive 2026-2027 guide by **Peru Beyond** covers every detail.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>2,800 m</strong><span>Average altitude, 600 m lower than Cusco</span></div>
+  <div class="bp-stat"><strong>6</strong><span>Essential places in this guide</span></div>
+  <div class="bp-stat"><strong>3,000+</strong><span>Salt pans at the Maras Salt Mines</span></div>
+  <div class="bp-stat"><strong>70 PEN</strong><span>Partial Tourist Ticket (Circuit III)</span></div>
+</div>
 
 ---
 
@@ -76,6 +87,19 @@ Compare the six core destinations of the Sacred Valley, their elevations, requir
 
 
 ![Ollantaytambo terraces](/images/ValleSagrado/ollantaytambo-3.webp)
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Altitude of the Sacred Valley sites</p>
+  <p class="bp-chart-sub">Meters above sea level</p>
+  <div class="bp-bar"><span>Chinchero</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>3,762 m</b></div>
+  <div class="bp-bar"><span>Moray</span><span class="bp-bar-track"><i style="--v:93%"></i></span><b>3,500 m</b></div>
+  <div class="bp-bar"><span>Maras Salt Mines</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>3,380 m</b></div>
+  <div class="bp-bar"><span>Pisac</span><span class="bp-bar-track"><i style="--v:79%"></i></span><b>2,972 m</b></div>
+  <div class="bp-bar"><span>Urubamba</span><span class="bp-bar-track"><i style="--v:76%"></i></span><b>2,870 m</b></div>
+  <div class="bp-bar"><span>Ollantaytambo</span><span class="bp-bar-track"><i style="--v:74%"></i></span><b>2,792 m</b></div>
+  <p class="bp-chart-note">Altitudes from the comparison table. Chinchero is the highest point: visit it once acclimatized.</p>
+</div>
 
 ## 2. Why Was the Sacred Valley the Core of the Incan Empire?
 
@@ -125,10 +149,33 @@ At the western end of the valley, Ollantaytambo is unique in the Americas: it is
 </figure>
 
 
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/08-ollantaytambo-templo-del-sol-monolitos.webp" alt="Monoliths of the Sun Temple in Ollantaytambo" loading="lazy" />
+    <figcaption>The pink porphyry monoliths of the Sun Temple, high on the Ollantaytambo fortress.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/15-pinkuylluna-colcas-ollantaytambo.webp" alt="Inca storehouses of Pinkuylluna facing Ollantaytambo" loading="lazy" />
+    <figcaption>The Pinkuylluna qollqas: storehouses built up high to preserve food with cold air.</figcaption>
+  </figure>
+</div>
+
 ### 3. Chinchero: The Rainbow Textile Heartland
 Resting on a high plateau at 3,762 meters with panoramic vistas of Mount Verónica, Chinchero was the country estate of Emperor Túpac Yupanqui.
 - **Colonial and Incan Heritage:** Features a grand Incan stone wall with twelve trapezoidal niches, upon which Spanish friars built the 17th-century Church of Our Lady of Monserrat, renowned for its gilded baroque altars and Cusqueña School frescoes.
 - **Ancestral Weaving Demonstrations:** Local Quechua women's weaving collectives demonstrate ancient textile arts: washing raw alpaca fleece with a native root (*saqta*), spinning thread on drop spindles, and producing vivid dyes from plants and **cochineal insects**.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/10-chinchero-iglesia-colonial.webp" alt="Colonial church of Chinchero on Inca walls" loading="lazy" />
+    <figcaption>Chinchero’s church was built on top of Inca Túpac Yupanqui’s palace.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/11-chinchero-llamas-andenes.webp" alt="Llamas grazing by the Inca walls of Chinchero" loading="lazy" />
+    <figcaption>Llamas grazing beside the Inca walls of Chinchero, at 3,762 m.</figcaption>
+  </figure>
+</div>
 
 ### 4. Moray: The Incan Agricultural Laboratory
 
@@ -152,6 +199,17 @@ Tucked into a steep canyon, the Maras Salt Pans create a stunning geometric visu
 </div>
 
 
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/12-moray-circulos-concentricos.webp" alt="Concentric circular terraces of Moray" loading="lazy" />
+    <figcaption>Moray: circular terraces with temperature differences of up to 15 °C between bottom and top.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/13-maras-pozas-de-sal.webp" alt="Salt pans of the Maras Salt Mines" loading="lazy" />
+    <figcaption>The Maras salt pans belong to more than 350 local families.</figcaption>
+  </figure>
+</div>
+
 ### 6. Urubamba: Gourmet Andean Dining & Peaceful Lodging
 Located in the geographical center of the valley at 2,870 meters, Urubamba is the valley's culinary and hotel capital.
 - **Andean Gastronomy:** Home to rustic country restaurants serving lavish buffets with fresh grilled trout, native corn, quinoa, roasted meats, and organic valley vegetables.
@@ -161,6 +219,18 @@ Located in the geographical center of the valley at 2,870 meters, Urubamba is th
 
 
 ![Maras salt ponds in the Sacred Valley](/images/Maras/F1.webp)
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/09-ollantaytambo-calles-incas.webp" alt="Ollantaytambo street with colorful bunting" loading="lazy" />
+    <figcaption>Ollantaytambo keeps its Inca street grid: its streets are still lived in.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/14-ollantaytambo-fortaleza-vista.webp" alt="View of Ollantaytambo town and fortress" loading="lazy" />
+    <figcaption>View of the town and the fortress terraces of Ollantaytambo.</figcaption>
+  </figure>
+</div>
 
 ## 4. Tour Route Comparison: Classic vs. Super VIP vs. Maras & Moray
 
@@ -175,8 +245,8 @@ Located in the geographical center of the valley at 2,870 meters, Urubamba is th
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp" alt="Chinchero traditional indigenous weavers" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Chinchero: indigenous master weavers practicing natural mineral and plant dyeing.</figcaption>
+  <img src="/images/Blog/valle-sagrado-de-los-incas-lugares-que-debes-visitar/06-chinchero-tejedoras-tradicionales-alpaca.webp" alt="Colonial church square and weaving market in Chinchero" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Chinchero: textiles made with natural-dye techniques passed down for centuries are sold on the colonial church square.</figcaption>
 </figure>
 
 
@@ -184,6 +254,14 @@ Located in the geographical center of the valley at 2,870 meters, Urubamba is th
 
 - **Cusco Tourist Ticket (BTC Circuit III):** Costs **70 PEN (~$19 USD)** for foreign travelers (valid 2 days), covering Pisac, Ollantaytambo, Chinchero, and Moray.
 - **Maras Salt Mines Community Ticket:** Requires an independent entry fee of **20 PEN (~$5.50 USD)** per person, payable in cash at the community gate.
+
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Partial ticket · Circuit III</h4><ul><li>70 PEN foreigners / 40 PEN Peruvians</li><li>Valid for 2 consecutive days</li><li>Includes Pisac, Ollantaytambo, Chinchero and Moray</li><li>Ideal if you only visit the Sacred Valley</li></ul></div>
+  <div class="bp-compare-col"><h4>General ticket · 10 days</h4><ul><li>130 PEN foreigners / 70 PEN Peruvians</li><li>Includes the 4 Sacred Valley sites</li><li>Adds 4 archaeological sites in Cusco and more</li><li>Ideal if you spend several days in Cusco</li></ul></div>
+</div>
+
+> **📌 Key Fact:** The Maras Salt Mines are not part of the Tourist Ticket: you pay separately (20 PEN) at the community booth.
 
 ---
 
@@ -194,6 +272,17 @@ The smartest way to streamline your journey:
 2. Around **4:00 PM**, complete your tour in **Ollantaytambo**. Instead of driving 2 hours back to Cusco, stay in town.
 3. Board an evening scenic train (between 4:30 PM and 7:00 PM) to Aguas Calientes (Machu Picchu Pueblo), a short **1 hour and 40 minute** rail journey.
 4. Sleep comfortably in Aguas Calientes and enter Machu Picchu first thing the following morning with zero morning rush.
+
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Morning · Leave Cusco</strong><span>With light hand luggage and your Sacred Valley tour.</span></div>
+  <div class="bp-step"><strong>Midday · Lunch in Urubamba</strong><span>Country-style buffet with valley produce.</span></div>
+  <div class="bp-step"><strong>15:30 to 16:00 · Ollantaytambo</strong><span>End the tour at the station instead of driving 2 hours back to Cusco.</span></div>
+  <div class="bp-step"><strong>Afternoon · Train to Aguas Calientes</strong><span>About 1h 40m of panoramic travel.</span></div>
+  <div class="bp-step"><strong>Next day · Machu Picchu</strong><span>Enter on the first time slots without a 3:00 AM wake-up.</span></div>
+</div>
+
+> **💡 Peru Beyond Tip:** If time is short, the Super Sacred Valley tour combines Chinchero, Moray, Maras and Ollantaytambo in one day. If you prefer a slower pace, split the valley into two days.
 
 ---
 

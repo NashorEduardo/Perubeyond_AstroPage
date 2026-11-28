@@ -47,11 +47,20 @@ imgAlbum:
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp"
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp"
   - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp"
+  - "/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/08-machu-picchu-clima-cambiante.webp"
 ---
 
 Montar a mala para conhecer a **Cidadela Inca de Machu Picchu** desperta grande entusiasmo, mas também muitas incertezas. Por estar localizada em uma região de transição ecológica de selva montanhosa (*ceja de selva*) a 2.430 metros de altitude, o clima varia de manhãs frescas e encobertas de névoa a tardes de sol tropical intenso em poucas horas. Além disso, as exigências de conservação do patrimônio e os limites de peso dos trens obrigam o viajante a empacar de forma estratégica.
 
 Para que você não passe frio, calor ou tenha pertences retidos na portaria, a equipe da **Peru Beyond** reuniu este guia definitivo com o **checklist completo do que levar para Machu Picchu em 2026 e 2027**.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 camadas</strong><span>O sistema de roupas para o clima de floresta nublada</span></div>
+  <div class="bp-stat"><strong>20–25 L</strong><span>Tamanho máximo de mochila na cidadela</span></div>
+  <div class="bp-stat"><strong>5–8 kg</strong><span>Bagagem de mão permitida no trem</span></div>
+  <div class="bp-stat"><strong>600–1.500+</strong><span>Degraus de granito em uma visita normal</span></div>
+</div>
 
 ---
 
@@ -93,8 +102,8 @@ Na portaria principal de Machu Picchu, a fiscalização de documentos é rigoros
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp" alt="Passaporte original e ingressos oficiais para Machu Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Documentos indispensáveis: passaporte físico original válido e ingresso oficial impresso exigidos na entrada do parque.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/07-pasaporte-boletos-oficiales-documentos.webp" alt="Placa oficial do Circuito 1 dentro de Machu Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Seu ingresso define circuito e rota: leve o passaporte original usado na compra e o ingresso impresso ou no celular.</figcaption>
 </figure>
 
 
@@ -124,15 +133,32 @@ Camiseta técnica dry-fit          Blusa de fleece leve ou casaco         Jaquet
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/03-ropa-impermeable-chamarra-lluvia.webp" alt="Jaqueta impermeável corta-vento" loading="lazy" />
-    <figcaption>Jaqueta impermeável e corta-vento: indispensável para o clima da selva nublada.</figcaption>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/03-ropa-impermeable-chamarra-lluvia.webp" alt="Viajantes com capas de chuva e bandeira do México na Montanha das 7 Cores" loading="lazy" />
+    <figcaption>Capa de chuva ou jaqueta impermeável: nos Andes o clima muda em minutos (viajantes da Peru Beyond em Vinicunca).</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/04-proteccion-solar-sombrero-lentes.webp" alt="Chapéu de abas largas e óculos escuros com proteção UV" loading="lazy" />
-    <figcaption>Proteção solar completa: chapéu de abas e óculos UV contra a radiação andina.</figcaption>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/04-proteccion-solar-sombrero-lentes.webp" alt="Viajante com chapéu e óculos de sol no cume de Vinicunca" loading="lazy" />
+    <figcaption>Proteção solar completa: chapéu e óculos UV; a radiação nos Andes é muito intensa.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Camada 1 · Base respirável</strong><span>Camiseta técnica de poliéster ou merino que afasta o suor. Nada de algodão grosso.</span></div>
+  <div class="bp-step"><strong>Camada 2 · Isolamento térmico</strong><span>Fleece fino ou blusa leve com zíper: fácil de guardar ao meio-dia.</span></div>
+  <div class="bp-step"><strong>Camada 3 · Proteção externa</strong><span>Corta-vento impermeável e, na estação chuvosa, uma capa de chuva resistente.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/09-capas-abrigo-altura.webp" alt="Viajantes agasalhados em camadas na neve andina" loading="lazy" />
+    <figcaption>O mesmo princípio vale para os passeios de altitude: camadas que você tira e coloca.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/08-machu-picchu-clima-cambiante.webp" alt="Huayna Picchu coberto de nuvens em Machu Picchu" loading="lazy" />
+    <figcaption>Em Machu Picchu o clima passa de neblina fria a sol forte em poucas horas.</figcaption>
+  </figure>
+</div>
 
 ## 4. Calçados Ideais e Calças Recomendadas
 
@@ -152,10 +178,15 @@ Você caminhará por mais de mil degraus de granito construídos pelos incas:
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/02-calzado-trekking-botas-senderismo.webp" alt="Botas de caminhada impermeáveis" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Botas de trilha antiderrapantes para escadarias de pedra antigas.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/02-calzado-trekking-botas-senderismo.webp" alt="Caminhantes em trilha de terra e pedra nos Andes" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Tênis de trekking com boa aderência fazem toda a diferença em trilhas de terra e escadarias de pedra.</figcaption>
 </figure>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Leve</h4><ul><li>Tênis de trekking com solado de alto relevo</li><li>Meias técnicas acolchoadas</li><li>Calça leve, de preferência removível</li><li>Calçado já amaciado</li><li>Botas de cano médio se subir o Huayna Picchu</li></ul></div>
+  <div class="bp-compare-col"><h4>Melhor evitar</h4><ul><li>Sapatos de sola lisa, salto ou sandálias</li><li>Jeans grossos que demoram a secar</li><li>Camisetas de algodão grosso</li><li>Estrear calçado no dia do passeio</li><li>Roupas volumosas que não cabem na mochila</li></ul></div>
+</div>
 
 ## 5. Regras de Mochila e Bagagem nos Trens
 
@@ -175,8 +206,8 @@ Você caminhará por mais de mil degraus de granito construídos pelos incas:
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/01-mochila-trekking-equipaje-mano.webp" alt="Mochila de trekking de 20-30 litros permitida" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Mochila de ataque (máx. 20-30L): tamanho regulamentar para o trem e a cidadela.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/01-mochila-trekking-equipaje-mano.webp" alt="Caminhantes com mochilas de ataque em uma trilha andina" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Mochila de ataque (20 a 25 L): o tamanho permitido na cidadela e confortável no trem.</figcaption>
 </figure>
 
 
@@ -191,8 +222,8 @@ Você caminhará por mais de mil degraus de granito construídos pelos incas:
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp" alt="Garrafa de água reutilizável e repelente de insetos" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Hidratação e cuidados: garrafa reutilizável e repelente para mosquitos locais.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/05-repelente-bloqueador-botella-agua.webp" alt="Viajante com mochila e chapéu diante da sinalização de Machu Picchu" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Hidratação e cuidado: garrafa reutilizável, protetor solar e repelente contra a "plumilla".</figcaption>
 </figure>
 
 
@@ -211,10 +242,15 @@ Para preservar o patrimônio histórico, os seguranças barram:
 ---
 
 <figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
-  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp" alt="Bastões de caminhada com ponteiras de borracha" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
-  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Bastões com pontas de borracha: obrigatórios para não desgastar as pedras incas.</figcaption>
+  <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/06-bastones-trekking-puntas-goma.webp" alt="Viajante com bastão de trekking na trilha de Vinicunca" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Bastões de trekking: em Machu Picchu só são aceitos com ponta de borracha e para quem realmente precisa.</figcaption>
 </figure>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Permitido na cidadela</h4><ul><li>Mochila de até 40 x 40 x 20 cm</li><li>Água em garrafa ou cantil reutilizável</li><li>Lanches pequenos em potes fechados</li><li>Capa de chuva</li><li>Bastões com ponta de borracha (se precisar)</li></ul></div>
+  <div class="bp-compare-col"><h4>Proibido</h4><ul><li>Tripés, monopés e paus de selfie</li><li>Drones</li><li>Guarda-chuvas e sombrinhas</li><li>Plásticos descartáveis</li><li>Álcool, cigarros e vapes</li></ul></div>
+</div>
 
 ## 8. Checklist Rápido para a Noite Anterior
 
@@ -234,6 +270,16 @@ Revise sua mochila antes de dormir:
 - [ ] **Repelente forte contra mosquitos.**
 - [ ] **Bateria portátil (Powerbank)** e cabo do celular.
 - [ ] **Snacks práticos:** castanhas, amendoim ou barras de cereal.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/que-llevar-a-machu-picchu-lista-para-preparar-tu-viaje/10-senderos-terrazas-machu-picchu.webp" alt="Caminho inca de pedra com sinalização em Machu Picchu" loading="lazy" />
+    <figcaption>Caminhos de pedra, escadarias e grama: o calçado e a mochila certos deixam a visita muito mais confortável.</figcaption>
+  </figure>
+</div>
+
+> **💡 Dica Peru Beyond:** Arrume a mochila na noite anterior com esta lista e pese: se passar de 5 a 8 kg, deixe o excesso no guarda-volumes gratuito do seu hotel em Cusco.
 
 ---
 

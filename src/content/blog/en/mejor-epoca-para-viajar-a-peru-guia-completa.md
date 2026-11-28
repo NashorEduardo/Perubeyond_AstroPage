@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/05-cusco-inti-raymi-fiesta-sol.webp"
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/06-neblina-mistica-machu-picchu-nubes.webp"
   - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/12-sierra-cielo-azul-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/16-laguna-humantay-temporada-seca.webp"
+  - "/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/15-qoya-inti-raymi-cusco.webp"
 ---
 
 Deciding on the **best time to visit Peru** is one of the most critical decisions when tailoring your South American vacation. Unlike destinations with predictable seasons, Peru features 28 of the world's 32 distinct climate zones across three distinct geographical realms: the arid Pacific coast, the towering Andes mountain range, and the dense Amazon basin.
@@ -54,6 +57,14 @@ Deciding on the **best time to visit Peru** is one of the most critical decision
 The most surprising fact for first-time travelers is that **coastal weather is the exact opposite of Andean weather**. When Lima and coastal beach resorts bask in tropical summer heat between December and March, Cusco and Machu Picchu experience their annual wet season.
 
 This comprehensive 2026 weather guide analyzes rainfall patterns, temperatures, and traveler crowds month by month so you can pinpoint the ideal time for your journey.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 regions</strong><span>Coast, Andes and Amazon with opposite climates</span></div>
+  <div class="bp-stat"><strong>May–Oct</strong><span>Dry season in Cusco and Machu Picchu</span></div>
+  <div class="bp-stat"><strong>−2 °C</strong><span>July nights in Cusco</span></div>
+  <div class="bp-stat"><strong>June 24</strong><span>Inti Raymi, the great sun festival</span></div>
+</div>
 
 ---
 
@@ -78,6 +89,25 @@ To help you choose the best timing for your adventure, here is an executive over
 
 *Crystal clear skies and vibrant colors at Machu Picchu during the June-to-August dry season.*
 
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Rainfall in the Andes month by month</p>
+  <p class="bp-chart-sub">Cusco and Machu Picchu · relative level from the comparison table</p>
+  <div class="bp-bar"><span>Jan</span><span class="bp-bar-track"><i style="--v:90%"></i></span><b>Very high</b></div>
+  <div class="bp-bar"><span>Feb</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>Peak</b></div>
+  <div class="bp-bar"><span>Mar</span><span class="bp-bar-track"><i style="--v:70%"></i></span><b>Moderate to high</b></div>
+  <div class="bp-bar"><span>Apr</span><span class="bp-bar-track"><i style="--v:30%"></i></span><b>Low</b></div>
+  <div class="bp-bar"><span>May</span><span class="bp-bar-track"><i style="--v:10%"></i></span><b>Minimal</b></div>
+  <div class="bp-bar"><span>Jun</span><span class="bp-bar-track"><i style="--v:3%"></i></span><b>None</b></div>
+  <div class="bp-bar"><span>Jul</span><span class="bp-bar-track"><i style="--v:3%"></i></span><b>None</b></div>
+  <div class="bp-bar"><span>Aug</span><span class="bp-bar-track"><i style="--v:5%"></i></span><b>Almost none</b></div>
+  <div class="bp-bar"><span>Sep</span><span class="bp-bar-track"><i style="--v:25%"></i></span><b>Low</b></div>
+  <div class="bp-bar"><span>Oct</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>Sporadic</b></div>
+  <div class="bp-bar"><span>Nov</span><span class="bp-bar-track"><i style="--v:55%"></i></span><b>Moderate</b></div>
+  <div class="bp-bar"><span>Dec</span><span class="bp-bar-track"><i style="--v:80%"></i></span><b>High</b></div>
+  <p class="bp-chart-note">Peru Beyond editorial scale based on the month-by-month table. Not exact rainfall data.</p>
+</div>
+
 ---
 
 ## 2. Understanding Peru's 3 Distinct Climate Zones
@@ -97,12 +127,12 @@ To help you choose the best timing for your adventure, here is an executive over
 
 <div class="blog-img-grid">
   <figure>
-    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/03-costa-lima-miraflores-verano.webp" alt="Sunny summer in coastal Lima Miraflores" loading="lazy" />
-    <figcaption>Coastal Lima (December to April): warm summer weather, Pacific beaches, and sunset surfs.</figcaption>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/03-costa-lima-miraflores-verano.webp" alt="Southern coast of Peru in summer, Paracas National Reserve" loading="lazy" />
+    <figcaption>Coast (December to April): warm, sunny summer in Lima, Paracas and Ica, with beaches and Pacific sunsets.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp" alt="Tambopata river cruising during dry season" loading="lazy" />
-    <figcaption>Peruvian Amazon: May to October offers lower river levels, maximizing sightings of jaguars, caimans, and giant river otters on sandy banks.</figcaption>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/07-selva-amazonia-rio-temporada-seca.webp" alt="Satellite view of Amazon rivers in Madre de Dios" loading="lazy" />
+    <figcaption>Peruvian Amazon (satellite view of Madre de Dios): from May to October rivers drop and wildlife sightings along the banks improve.</figcaption>
   </figure>
 </div>
 
@@ -135,6 +165,33 @@ To help you choose the best timing for your adventure, here is an executive over
 </div>
 
 
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Dry season (May to October)</h4><ul><li>Blue skies and better visibility</li><li>Ideal for trekking and rainbow mountains</li><li>Very cold nights (down to −2 °C in July)</li><li>More crowds and permits selling out</li><li>Book Machu Picchu months in advance</li></ul></div>
+  <div class="bp-compare-col"><h4>Rainy season (November to April)</h4><ul><li>Green landscapes and active waterfalls</li><li>Fewer tourists and more availability</li><li>Afternoon rain, mornings often clear</li><li>Inca Trail closed in February</li><li>Pack a poncho and waterproof shoes</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/12-sierra-cielo-azul-temporada-seca.webp" alt="Snowy mountains under blue skies in the dry season" loading="lazy" />
+    <figcaption>Dry season in the highlands: clear skies and razor-sharp snowy peaks.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/13-vinicunca-nevada-temporada-lluvias.webp" alt="Travelers on a snow-covered Rainbow Mountain" loading="lazy" />
+    <figcaption>In the rainy season Rainbow Mountain can wake up under snow: another face of the same place.</figcaption>
+  </figure>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/14-corpus-christi-cusco.webp" alt="Corpus Christi procession in Cusco main square" loading="lazy" />
+    <figcaption>Corpus Christi (May/June): patron saints parade around Cusco’s main square.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/15-qoya-inti-raymi-cusco.webp" alt="The Qoya portrayed during Inti Raymi in Cusco" loading="lazy" />
+    <figcaption>Inti Raymi (June 24): the Qoya and the Inca lead the reenactment of the sun festival.</figcaption>
+  </figure>
+</div>
+
 ## 4. Packing List: Essential Clothing by Season
 
 ### For the Dry Season (May to October):
@@ -157,6 +214,21 @@ To help you choose the best timing for your adventure, here is an executive over
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">June in Cusco: the imperial Jubilee month and the grand Inti Raymi solstice celebration at Sacsayhuamán.</figcaption>
 </figure>
 
+
+<div class="bp-steps">
+  <div class="bp-step"><strong>Photography and high-altitude trekking</strong><span>June to August: clearest skies, but book far in advance.</span></div>
+  <div class="bp-step"><strong>Balance of weather and crowds</strong><span>April, May, September and October: the "golden months" for Cusco and Machu Picchu.</span></div>
+  <div class="bp-step"><strong>Fewer tourists and green scenery</strong><span>November to March, with a flexible itinerary (the Inca Trail closes in February).</span></div>
+  <div class="bp-step"><strong>Beach and coast</strong><span>December to April: sunny summer in Lima, Paracas and Ica.</span></div>
+  <div class="bp-step"><strong>Traditional festivals</strong><span>February for Candelaria in Puno and June for Inti Raymi in Cusco.</span></div>
+</div>
+
+<figure class="my-8 rounded-2xl overflow-hidden shadow-lg border border-slate-200/80 not-prose">
+  <img src="/images/Blog/mejor-epoca-para-viajar-a-peru-guia-completa/16-laguna-humantay-temporada-seca.webp" alt="Turquoise Humantay Lake under clear skies" class="w-full h-80 sm:h-96 object-cover cursor-zoom-in" loading="lazy" />
+  <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Between May and October Humantay Lake shows its most intense turquoise.</figcaption>
+</figure>
+
+> **💡 Peru Beyond Tip:** If you travel in the rainy season, schedule mountain excursions in the morning: Andean rain usually arrives in the afternoon.
 
 ## 5. Recommended Multi-Destination Packages
 

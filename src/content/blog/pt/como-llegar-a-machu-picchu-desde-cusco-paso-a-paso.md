@@ -47,11 +47,22 @@ imgAlbum:
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/05-buses-consettur-subida-carretera.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp"
   - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/07-ruta-alternativa-hidroelectrica-caminata.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp"
+  - "/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp"
 ---
 
 Viajar da mágica cidade de Cusco até a lendária **Cidadela Inca de Machu Picchu** é uma das maiores experiências do turismo mundial. No entanto, para os viajantes que planejam a viagem pela primeira vez, a logística pode gerar muitas dúvidas: não existem estradas asfaltadas que levem carros diretamente às ruínas, os horários dos trens e dos ingressos devem se encaixar com exatidão milimétrica, e há opções que vão desde trens panorâmicos luxuosos até trilhas lendárias de vários dias cruzando montanhas nevadas.
 
 Neste guia completo passo a passo preparado pelos especialistas e guias da **Peru Beyond**, explicamos todas as opções de transporte, tempos reais de viagem, altitudes, valores detalhados e as melhores recomendações práticas para organizar sua viagem em 2026 e 2027 com tranquilidade absoluta.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3h30–4h</strong><span>De Cusco à cidadela de trem + ônibus</span></div>
+  <div class="bp-stat"><strong>43 km</strong><span>De ferrovia entre Ollantaytambo e Aguas Calientes</span></div>
+  <div class="bp-stat"><strong>30 min</strong><span>Ônibus Consettur até a entrada do santuário</span></div>
+  <div class="bp-stat"><strong>969 m</strong><span>Machu Picchu fica mais baixo que Cusco</span></div>
+</div>
 
 ---
 
@@ -175,6 +186,25 @@ Ao desembarcar na estação de Aguas Calientes, você caminha poucos metros pela
 </div>
 
 
+<div class="bp-steps">
+  <div class="bp-step"><strong>Passo 1 · Saída de Cusco</strong><span>Traslado de 1h45 a 2h via Chinchero e Urubamba até a estação de Ollantaytambo (2.792 m).</span></div>
+  <div class="bp-step"><strong>Passo 2 · Trem panorâmico</strong><span>Entre 1h35 e 1h45 margeando o Rio Urubamba até Aguas Calientes (2.040 m).</span></div>
+  <div class="bp-step"><strong>Passo 3 · Aguas Calientes</strong><span>Vilarejo só para pedestres: deixe a bagagem grande em Cusco e caminhe 5 minutos até o ponto de ônibus.</span></div>
+  <div class="bp-step"><strong>Passo 4 · Ônibus Consettur</strong><span>30 minutos e 9 km pela estrada Hiram Bingham até a entrada (ou 1h30 de subida a pé).</span></div>
+  <div class="bp-step"><strong>Passo 5 · Controle de entrada</strong><span>Passaporte original e ingresso com data, circuito e horário. Chegue com folga: a tolerância é curta.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/08-machu-picchu-vista-clasica.webp" alt="Vista clássica da cidadela de Machu Picchu com o Huayna Picchu" loading="lazy" />
+    <figcaption>A grande recompensa: a cidadela inca a 2.430 m, quase 1.000 metros abaixo de Cusco.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/09-guia-senaletica-circuitos-machu-picchu.webp" alt="Guia indicando a rota oficial dentro de Machu Picchu" loading="lazy" />
+    <figcaption>Cada circuito dentro do santuário é sinalizado: siga a rota do seu ingresso junto com o guia.</figcaption>
+  </figure>
+</div>
+
 ## 4. Opção 2: Chegar Caminhando por Trilhas Famosas
 
 Para os viajantes que desejam uma experiência transformadora em contato com a natureza, existem trilhas imperdíveis:
@@ -192,6 +222,20 @@ Para os viajantes que desejam uma experiência transformadora em contato com a n
 ### 3. Salkantay Trek (5 Dias / 4 Noites — 65 km)
 - **A Experiência:** Eleita pela revista *National Geographic* como uma das melhores trilhas do planeta. Cruza o imponente passo glaciar do **Nevado Salkantay a 4.630 metros de altitude** e desce até as plantações de café e fontes termais de Santa Teresa, chegando a Aguas Calientes por Hidroelétrica.
 - **Dificuldade:** Alta / Exigente. Exige bom fôlego e aclimatação prévia a grandes altitudes.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Quanto se caminha em cada rota?</p>
+  <p class="bp-chart-sub">Quilômetros a pé do ponto de partida até Machu Picchu</p>
+  <div class="bp-bar"><span>Trem + ônibus</span><span class="bp-bar-track"><i style="--v:2%"></i></span><b>0 km</b></div>
+  <div class="bp-bar"><span>Hidroelétrica</span><span class="bp-bar-track"><i style="--v:15%"></i></span><b>10 km</b></div>
+  <div class="bp-bar"><span>Trilha Inca Curta</span><span class="bp-bar-track"><i style="--v:18%"></i></span><b>12 km</b></div>
+  <div class="bp-bar"><span>Trilha Inca Clássica</span><span class="bp-bar-track"><i style="--v:66%"></i></span><b>43 km</b></div>
+  <div class="bp-bar"><span>Salkantay Trek</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>65 km</b></div>
+  <p class="bp-chart-note">Distâncias aproximadas das rotas descritas neste guia. Referencial.</p>
+</div>
+
+> **📌 Dado-Chave:** Se a sua prioridade é conforto, o trem é a única opção sem esforço físico. Se a prioridade é aventura, as trilhas precisam ser reservadas com meses de antecedência (a Trilha Inca tem vagas limitadas por lei).
 
 ---
 
@@ -242,11 +286,29 @@ Criada como alternativa econômica para quem deseja fugir dos custos das passage
     <figcaption>Passo 3: Subida de 25 minutos em ônibus turístico pelas curvas da montanha.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Portão de entrada e controle oficial de Machu Picchu" loading="lazy" />
-    <figcaption>Controle de acesso oficial com bilhete impresso e passaporte original.</figcaption>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/06-puerta-ingreso-machu-picchu-control.webp" alt="Sinalização oficial dos circuitos dentro de Machu Picchu" loading="lazy" />
+    <figcaption>Dentro do santuário: a sinalização oficial indica cada circuito e rota; o seu ingresso define qual você pode percorrer.</figcaption>
   </figure>
 </div>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Bate e volta (1 dia)</h4><ul><li>Ideal para quem tem poucos dias de férias</li><li>Saída às 4h00 e retorno a Cusco por volta das 20h30</li><li>Você economiza uma noite de hotel</li><li>Visita mais presa aos horários do trem</li><li>Menos margem para atrasos ou chuva</li></ul></div>
+  <div class="bp-compare-col"><h4>2 dias / 1 noite em Aguas Calientes</h4><ul><li>Ritmo tranquilo, sem madrugadas extremas</li><li>Entrada no primeiro horário, com luz suave</li><li>Tempo para as águas termais e o vilarejo</li><li>Mais fácil incluir Huayna Picchu ou a Montanha</li><li>Ideal para famílias e viajantes da terceira idade</li></ul></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/10-ollantaytambo-pueblo-inca-viviente.webp" alt="Vilarejo de Ollantaytambo no Vale Sagrado" loading="lazy" />
+    <figcaption>Ollantaytambo, ponto de partida da maioria dos trens: chegue cedo e caminhe pelas suas ruas incas.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/como-llegar-a-machu-picchu-desde-cusco-paso-a-paso/11-huayna-picchu-entre-nubes.webp" alt="Huayna Picchu coberto de nuvens ao amanhecer" loading="lazy" />
+    <figcaption>Pernoitando em Aguas Calientes você vê a neblina se abrir sobre o Huayna Picchu no primeiro horário.</figcaption>
+  </figure>
+</div>
+
+> **💡 Dica Peru Beyond:** Compre o trem e o ingresso de Machu Picchu ao mesmo tempo. O ideal é deixar pelo menos 1h30 entre a chegada do trem a Aguas Calientes e o seu horário de entrada na cidadela.
 
 ## 7. Pacotes Recomendados com a Peru Beyond
 

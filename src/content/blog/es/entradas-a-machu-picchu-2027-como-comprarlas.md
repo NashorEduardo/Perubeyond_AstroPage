@@ -47,11 +47,21 @@ imgAlbum:
   - "/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/05-montana-machu-picchu-vista-alta.webp"
   - "/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/06-control-acceso-puerta-boletos.webp"
   - "/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/07-guia-oficial-turismo-machu-picchu.webp"
+  - "/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/08-senal-circuito-1-machu-picchu.webp"
+  - "/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/09-templo-tres-ventanas.webp"
 ---
 
 Planificar un viaje a la maravilla del mundo moderno para el año 2027 exige conocer de antemano el funcionamiento del sistema de reservas del gobierno peruano. Con el propósito de salvaguardar la estructura milenaria de piedra contra el desgaste ocasionado por el turismo masivo y garantizar una experiencia segura, el **Ministerio de Cultura del Perú** consolidó una rigurosa reglamentación que divide la visita en **3 Circuitos Oficiales y 10 sub-rutas específicas**, cada una con cupos diarios limitados y turnos horarios estrictos.
 
 Si estás planificando tus vacaciones en Perú y buscas cómo asegurar tus **entradas a Machu Picchu 2027**, en esta guía integral te explicamos cuándo se habilita la venta oficial, cómo comprar tus boletos en la plataforma estatal paso a paso, qué circuito te conviene según tu perfil y por qué coordinar tu viaje con **Peru Beyond** evita el riesgo de quedarte sin acceso.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>3 · 10</strong><span>Circuitos y rutas oficiales de visita</span></div>
+  <div class="bp-stat"><strong>4,500–5,600</strong><span>Visitantes máximos por día según temporada</span></div>
+  <div class="bp-stat"><strong>152 PEN</strong><span>Entrada general extranjero (rutas estándar)</span></div>
+  <div class="bp-stat"><strong>30 min</strong><span>Tolerancia habitual tras tu horario de ingreso</span></div>
+</div>
 
 ---
 
@@ -106,6 +116,18 @@ Machu Picchu cuenta con un límite estricto de capacidad de carga establecido po
 </div>
 
 
+<div class="bp-chart">
+  <p class="bp-chart-title">¿Con cuánta anticipación comprar cada ruta?</p>
+  <p class="bp-chart-sub">Meses antes de la visita, temporada alta 2027</p>
+  <div class="bp-bar"><span>2-A Ruta Clásica</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>4–6 meses</b></div>
+  <div class="bp-bar"><span>3-A Huayna Picchu</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>5–6 meses</b></div>
+  <div class="bp-bar"><span>2-B Terraza Inferior</span><span class="bp-bar-track"><i style="--v:83%"></i></span><b>3–5 meses</b></div>
+  <div class="bp-bar"><span>1-B Terraza Superior</span><span class="bp-bar-track"><i style="--v:66%"></i></span><b>3–4 meses</b></div>
+  <div class="bp-bar"><span>1-A Montaña Machu Picchu</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>2–3 meses</b></div>
+  <div class="bp-bar"><span>3-B Realeza Diseñada</span><span class="bp-bar-track"><i style="--v:33%"></i></span><b>1–2 meses</b></div>
+  <p class="bp-chart-note">Referencial, según la tabla comparativa de esta guía. La demanda real varía cada año.</p>
+</div>
+
 ## 3. Cómo Comprar las Entradas a Machu Picchu 2027 Paso a Paso
 
 Existen dos maneras de adquirir tus accesos oficiales:
@@ -143,6 +165,11 @@ Al reservar con **Peru Beyond**, nosotros nos encargamos de:
 </div>
 
 
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Opción A · Por tu cuenta (Tu Boleto)</h4><ul><li>Pagas solo la entrada oficial</li><li>Debes vigilar tú la apertura de ventas</li><li>Riesgo de no encontrar tren para tu horario</li><li>Un error en el pasaporte puede impedir el ingreso</li><li>Guía, bus y traslados se compran aparte</li></ul></div>
+  <div class="bp-compare-col"><h4>Opción B · Paquete con Peru Beyond</h4><ul><li>Entrada, tren y bus sincronizados</li><li>Monitoreamos la apertura de ventas 2027</li><li>Guía oficial bilingüe incluido</li><li>Soporte ante cambios de horario o clima</li><li>Un solo contacto por WhatsApp</li></ul></div>
+</div>
+
 ## 4. Tipos de Tarifas y Descuentos Oficiales para 2027
 
 Los precios de las entradas son estipulados por ley del gobierno peruano y se dividen en categorías claras:
@@ -167,6 +194,19 @@ Los precios de las entradas son estipulados por ley del gobierno peruano y se di
 - Ciudadanos y residentes acreditados de **Perú, Colombia, Ecuador y Bolivia**:
   - Adulto: 64 PEN (~$17 USD) boleto estándar / 112 PEN (~$29 USD) con montaña.
   - Estudiante y Menores de edad: 32 PEN (~$9 USD) / 80 PEN con montaña.
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">Tarifas oficiales 2027 por categoría</p>
+  <p class="bp-chart-sub">Soles (PEN), entrada con subida a montaña vs. ruta estándar</p>
+  <div class="bp-bar"><span>Extranjero adulto + montaña</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>200 PEN</b></div>
+  <div class="bp-bar"><span>Extranjero adulto estándar</span><span class="bp-bar-track"><i style="--v:76%"></i></span><b>152 PEN</b></div>
+  <div class="bp-bar"><span>Estudiante universitario</span><span class="bp-bar-track"><i style="--v:39%"></i></span><b>77 PEN</b></div>
+  <div class="bp-bar"><span>Menor de 3 a 17 años</span><span class="bp-bar-track"><i style="--v:35%"></i></span><b>70 PEN</b></div>
+  <div class="bp-bar"><span>Comunidad Andina adulto</span><span class="bp-bar-track"><i style="--v:32%"></i></span><b>64 PEN</b></div>
+  <div class="bp-bar"><span>Menor de 3 años</span><span class="bp-bar-track"><i style="--v:1%"></i></span><b>Gratis</b></div>
+  <p class="bp-chart-note">Tarifas referenciales indicadas en esta guía. Confirma siempre en la plataforma oficial antes de pagar.</p>
+</div>
 
 ---
 
@@ -196,6 +236,25 @@ Para que el flujo de personas dentro de la ciudadela sea ordenado y no se formen
 </div>
 
 
+<div class="bp-steps">
+  <div class="bp-step"><strong>Llega a Aguas Calientes</strong><span>Idealmente 1h 30m antes de tu turno de ingreso a la ciudadela.</span></div>
+  <div class="bp-step"><strong>Fila del bus Consettur</strong><span>En temporada alta la fila puede ser larga: el trayecto dura unos 30 minutos.</span></div>
+  <div class="bp-step"><strong>Ten listos tus documentos</strong><span>Pasaporte original y boleto (impreso o en el teléfono) con el mismo número de documento.</span></div>
+  <div class="bp-step"><strong>Ingresa dentro de tu turno</strong><span>Los turnos son de 60 minutos entre las 06:00 y las 15:00 horas.</span></div>
+  <div class="bp-step"><strong>Respeta la tolerancia</strong><span>30 minutos en temporada regular y hasta 45 en temporada alta; después el torniquete bloquea el QR.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/08-senal-circuito-1-machu-picchu.webp" alt="Letrero oficial del Circuito 1 con sus rutas 1A, 1B, 1C y 1D" loading="lazy" />
+    <figcaption>Cada circuito está señalizado dentro del santuario: el letrero indica las rutas 1A, 1B, 1C y 1D.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/10-camino-inca-terraza-superior.webp" alt="Sendero inca con señalización hacia la terraza superior e Inti Punku" loading="lazy" />
+    <figcaption>Señalización hacia la Terraza Superior, la Montaña Machu Picchu e Inti Punku dentro del Circuito 1.</figcaption>
+  </figure>
+</div>
+
 ## 6. ¿Qué Hacer si se Agotaron las Entradas Online para tu Fecha en 2027?
 
 Si intentas comprar boletos por la web oficial y encuentras que tu fecha deseada está 100% agotada, existe una última alternativa de emergencia: el **contingente presencial de 1,000 boletos diarios**.
@@ -215,6 +274,20 @@ Por decreto gubernamental, el Ministerio de Cultura reserva hasta 1,000 entradas
 - **Temporada de congestión:** En julio, agosto o feriados, las colas pueden comenzar desde la madrugada.
 
 > **💡 Consejo de Oro:** Evita a toda costa la incertidumbre de las filas presenciales reservando tu viaje con meses de anticipación con **Peru Beyond**.
+
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/11-aguas-calientes-estacion-tren.webp" alt="Pueblo de Aguas Calientes y vías del tren rodeadas de montañas" loading="lazy" />
+    <figcaption>Aguas Calientes: aquí funciona la venta presencial de saldos de entradas, con cupos muy limitados.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/entradas-a-machu-picchu-2027-como-comprarlas/09-templo-tres-ventanas.webp" alt="Templo de las Tres Ventanas en Machu Picchu" loading="lazy" />
+    <figcaption>El Templo de las Tres Ventanas, uno de los recintos más fotografiados del sector sagrado.</figcaption>
+  </figure>
+</div>
+
+> **💡 Tip Peru Beyond:** Antes de pagar, revisa letra por letra el nombre y el número de pasaporte de cada viajero. Es el error más común y en la puerta no se puede corregir.
 
 ---
 

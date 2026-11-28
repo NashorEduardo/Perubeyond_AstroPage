@@ -47,6 +47,9 @@ imgAlbum:
   - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/05-visita-chinchero-familia-alpacas.webp"
   - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/06-senderos-faciles-machu-picchu-ninos.webp"
   - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/07-hotel-familiar-valle-sagrado-jardines.webp"
+  - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/08-alpacas-ollantaytambo-ninos.webp"
+  - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/09-moray-andenes-circulares.webp"
+  - "/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/10-salineras-maras-familia.webp"
 ---
 
 Visitar la maravilla del mundo moderno en familia es una de las vivencias más enriquecedoras que padres e hijos pueden compartir. Ver a los niños maravillarse con las llamas que pastan libremente entre los andenes incas, tocar las gigantescas piedras pulidas que encajan sin cemento y asomarse a los miradores del cañón del Urubamba crea recuerdos imborrables para toda la vida.
@@ -54,6 +57,14 @@ Visitar la maravilla del mundo moderno en familia es una de las vivencias más e
 Sin embargo, viajar con niños a los Andes requiere una planificación logística diferente: cuidar la aclimatación a la altitud, elegir el circuito de Machu Picchu con menos escalones, conocer las restricciones de equipaje y coordinar tiempos de descanso para evitar rabietas o agotamiento físico.
 
 En esta guía maestra elaborada por los especialistas en viajes familiares de **Peru Beyond**, te revelamos todos los secretos, consejos médicos, normativas oficiales y recomendaciones de rutas para que tu aventura en **Machu Picchu con niños** sea cómoda, divertida y 100% segura.
+
+
+<div class="bp-stats">
+  <div class="bp-stat"><strong>2,430 m</strong><span>Altitud de Machu Picchu, casi 1,000 m menos que Cusco</span></div>
+  <div class="bp-stat"><strong>Gratis</strong><span>Entrada para menores de 3 años</span></div>
+  <div class="bp-stat"><strong>70 PEN</strong><span>Entrada para niños de 3 a 17 años</span></div>
+  <div class="bp-stat"><strong>0</strong><span>Coches de bebé permitidos en la ciudadela</span></div>
+</div>
 
 ---
 
@@ -95,8 +106,8 @@ Antes de organizar tus actividades, consulta esta tabla comparativa para planifi
     <figcaption>Encuentros mágicos: llamas y alpacas conviviendo libremente en los andenes verdes.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/02-mochila-portabebes-trekking-familia.webp" alt="Mochila portabebés ergonómica de trekking" loading="lazy" />
-    <figcaption>Mochila portabebés: obligatoria para menores de 3 años ante la prohibición de carritos de bebé.</figcaption>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/02-mochila-portabebes-trekking-familia.webp" alt="Familias caminando por los andenes incas de Ollantaytambo" loading="lazy" />
+    <figcaption>Escalinatas incas: para menores de 3 años lleva mochila portabebés, porque los coches con ruedas no están permitidos en Machu Picchu.</figcaption>
   </figure>
 </div>
 
@@ -129,6 +140,23 @@ Si hay un consejo que transforma por completo un viaje familiar a Perú, es la *
 </figure>
 
 
+<div class="bp-steps">
+  <div class="bp-step"><strong>Días 1 y 2 · Valle Sagrado (2,792–2,870 m)</strong><span>Traslado directo desde el aeropuerto de Cusco; hoteles con jardines y clima templado para aclimatarse.</span></div>
+  <div class="bp-step"><strong>Día 3 · Machu Picchu (2,430 m)</strong><span>Tren panorámico desde Ollantaytambo; los niños suelen tener mucha energía en la ciudadela.</span></div>
+  <div class="bp-step"><strong>Día 4 · Cusco (3,399 m)</strong><span>Con el cuerpo ya aclimatado, la ciudad se disfruta sin dolor de cabeza.</span></div>
+</div>
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/08-alpacas-ollantaytambo-ninos.webp" alt="Alpacas en el parque arqueológico de Ollantaytambo" loading="lazy" />
+    <figcaption>En el Valle Sagrado es común encontrar alpacas y llamas: el mejor recuerdo para los niños.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/09-moray-andenes-circulares.webp" alt="Andenes circulares de Moray" loading="lazy" />
+    <figcaption>Moray, el "laboratorio agrícola" inca: sus círculos concéntricos despiertan la curiosidad de los niños.</figcaption>
+  </figure>
+</div>
+
 ## 4. ¿Cuál es el Mejor Circuito de Machu Picchu para ir con Niños?
 
 La elección del boleto de entrada determina cuántos escalones subirán tus hijos:
@@ -156,6 +184,11 @@ La elección del boleto de entrada determina cuántos escalones subirán tus hij
   <figcaption class="p-3 bg-slate-50 text-center text-xs text-slate-500 italic border-t border-slate-100">Circuitos recomendados: senderos llanos en el sector inferior para caminar con seguridad.</figcaption>
 </figure>
 
+
+<div class="bp-compare">
+  <div class="bp-compare-col"><h4>Circuitos recomendados para familias</h4><ul><li>3-B Realeza Diseñada: el de menor desnivel, ideal para menores de 6 años</li><li>2-B Terraza Inferior: foto postal + templos, ideal de 7 a 12 años</li><li>1-B Terraza Superior: solo la vista panorámica, recorrido corto</li><li>2-A Clásico: adolescentes con buena energía</li></ul></div>
+  <div class="bp-compare-col"><h4>Rutas desaconsejadas con niños</h4><ul><li>3-A Huayna Picchu: escalones verticales sobre precipicios</li><li>1-A Montaña Machu Picchu: más de 1,600 gradas de subida</li><li>Edades mínimas que pueden cambiar según temporada</li><li>Cansancio y riesgo innecesario para los pequeños</li></ul></div>
+</div>
 
 ## 5. Reglas e Infraestructura para Familias en Machu Picchu
 
@@ -185,6 +218,8 @@ Para evitar contratiempos en la puerta de control, ten en cuenta estas tres norm
 </figure>
 
 
+> **📌 Dato Clave:** Dentro de la ciudadela no hay baños: los servicios están afuera, junto a la entrada. Lleva a los niños al baño unos 15 minutos antes de tu horario de ingreso.
+
 ## 6. Experiencias que Fascinan a los Niños en la Ruta
 
 Para que el viaje no sea solo piedras e historia, combina las excursiones arqueológicas con experiencias interactivas que encantan a los niños:
@@ -205,11 +240,22 @@ Para que el viaje no sea solo piedras e historia, combina las excursiones arqueo
     <figcaption>Taller en el ChocoMuseo: una tarde interactiva elaborando chocolate artesanal peruano.</figcaption>
   </figure>
   <figure>
-    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/05-visita-chinchero-familia-alpacas.webp" alt="Alimentando alpacas en granja del Valle Sagrado" loading="lazy" />
-    <figcaption>Granjas del Valle Sagrado: alimentar crías de alpaca es una experiencia inolvidable para los pequeños.</figcaption>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/05-visita-chinchero-familia-alpacas.webp" alt="Llamas pastando entre muros incas en Chinchero" loading="lazy" />
+    <figcaption>Llamas y alpacas en el Valle Sagrado: verlas de cerca es una experiencia inolvidable para los más pequeños.</figcaption>
   </figure>
 </div>
 
+
+<div class="blog-img-grid">
+  <figure>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/10-salineras-maras-familia.webp" alt="Salineras de Maras con sus pozas blancas" loading="lazy" />
+    <figcaption>Salineras de Maras: más de 3,000 pozas que a los niños les parecen un paisaje lunar.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/Blog/machu-picchu-en-familia-consejos-para-viajar-con-ninos/11-taller-toritos-de-pucara.webp" alt="Viajera pintando un torito de Pucará en un taller artesanal de Cusco" loading="lazy" />
+    <figcaption>Pintar un torito de Pucará: un taller artesanal que entretiene a niños y adultos por igual.</figcaption>
+  </figure>
+</div>
 
 ## 7. Descuentos Familiares en Boletos, Trenes y Buses
 
@@ -218,6 +264,20 @@ Viajar en familia también ofrece ventajas económicas si conoces las tarifas of
 - **Boleto de Machu Picchu:** Menores de 3 años entran gratis. Niños de 3 a 17 años pagan tarifa reducida de **70 PEN (~$18 - $19 USD)** presentando su pasaporte físico en la puerta.
 - **Trenes Turísticos (PeruRail e Inca Rail):** Los infantes menores de 3 años viajan gratis en el regazo de sus padres (sin ocupar asiento adicional). Niños de 3 a 11 años cuentan con 50% de descuento sobre la tarifa regular de adultos.
 - **Buses Consettur:** Niños de hasta 11 años pagan **$12 USD ida y vuelta** (50% de descuento sobre los $24 USD del boleto adulto).
+
+
+<div class="bp-chart">
+  <p class="bp-chart-title">¿Cuánto ahorran los niños?</p>
+  <p class="bp-chart-sub">Descuento sobre la tarifa adulta según el servicio</p>
+  <div class="bp-bar"><span>Entrada Machu Picchu (menor de 3)</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>Gratis</b></div>
+  <div class="bp-bar"><span>Tren (menor de 3, en brazos)</span><span class="bp-bar-track"><i style="--v:100%"></i></span><b>Gratis</b></div>
+  <div class="bp-bar"><span>Entrada Machu Picchu (3 a 17)</span><span class="bp-bar-track"><i style="--v:54%"></i></span><b>70 vs. 152 PEN</b></div>
+  <div class="bp-bar"><span>Tren (3 a 11 años)</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>50%</b></div>
+  <div class="bp-bar"><span>Bus Consettur (hasta 11)</span><span class="bp-bar-track"><i style="--v:50%"></i></span><b>$12 vs. $24</b></div>
+  <p class="bp-chart-note">Descuentos referenciales indicados en esta guía; confirma las condiciones vigentes al reservar.</p>
+</div>
+
+> **💡 Tip Peru Beyond:** Lleva siempre el pasaporte físico de cada niño: lo piden para aplicar la tarifa infantil en la entrada, el tren y el bus.
 
 ---
 
