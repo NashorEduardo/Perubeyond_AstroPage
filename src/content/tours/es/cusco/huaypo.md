@@ -1,8 +1,9 @@
 ---
-title: huaypo
+title: "Tour Laguna de Huaypo"
 price: '50'
 duration: 1 Día
 image: /images/Tours/huaypo/huaypo.webp
+description: "Excursión de un día a la Laguna de Huaypo, una laguna andina cerca de Cusco rodeada de campos de cultivo y con vistas a los nevados, con transporte turístico y guía profesional bilingüe."
 availability: Todos los días
 frequency: Salidas diarias
 difficulty: Grado I – caminata ligera
@@ -20,10 +21,7 @@ itinerary:
       - Recojo en hotel
       - Visita guiada
 gallery:
-  - /images/Tours/huaypo/captura-desde-2026-10-21-19-37-52.webp
-  - /images/Tours/huaypo/ticktock_perubeyond.webp
   - /images/Tours/huaypo/huaypo.webp
-  - /images/Tours/huaypo/the-witcher-game-art-4k-wallpaper-uhdpaper-com-144-0-i.webp
 ---
 
 
