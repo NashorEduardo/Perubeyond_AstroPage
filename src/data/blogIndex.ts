@@ -128,6 +128,12 @@ export const featuredSlug = 'paquetes-a-peru-desde-mexico-que-revisar-antes-de-r
 
 // Orden de aparición en el listado (debajo del destacado).
 const gridOrder = [
+  'laguna-humantay-o-montana-de-7-colores-cual-elegir',
+  'cuanto-cuesta-viajar-a-peru-desde-mexico-2027',
+  'siete-lagunas-de-ausangate-guia-completa',
+  'city-tour-cusco-qoricancha-sacsayhuaman-guia',
+  'ollantaytambo-y-chinchero-que-ver',
+  'valle-sur-de-cusco-tipon-pikillacta-andahuaylillas',
   'requisitos-para-entrar-a-peru-con-pasaporte-mexicano',
   'viajar-a-peru-en-navidad-y-ano-nuevo-destinos-para-tus-vacaciones',
   'lomo-saltado-aji-de-gallina-y-causa-limena-guia-de-la-gastronomia-peruana',
