@@ -13,7 +13,6 @@ includes:
   - "3 noches de alojamiento en hoteles turísticos"
   - "Traslados y transportes"
   - "Guías locales en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "3 desayunos + 1 almuerzo"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "¿La caminata a la Laguna Humantay es difícil?"
     answer: "Es de nivel moderado, con tramos en altura (4,200 msnm). Se recomienda aclimatarse en Cusco antes."
   - question: "¿El paquete incluye entradas a Machu Picchu y Laguna Humantay?"
-    answer: "Sí, el paquete incluye entradas, transporte y guía profesional."
+    answer: "No. El paquete incluye transporte y guía profesional; las entradas a Machu Picchu y a la Laguna Humantay se pagan aparte."
   - question: "¿Qué comidas están incluidas?"
     answer: "Incluye desayunos diarios y un almuerzo durante la excursión a la Laguna Humantay."
   - question: "¿El transporte hacia Machu Picchu está incluido?"

@@ -13,7 +13,6 @@ includes:
   - "6 nights accommodation in tourist hotels"
   - "Daily breakfasts"
   - "Guided tours in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "Train + bus tickets to Machu Picchu"
   - "Excursions to Humantay Lake and Rainbow Mountain"
   - "Buffet lunches x2"

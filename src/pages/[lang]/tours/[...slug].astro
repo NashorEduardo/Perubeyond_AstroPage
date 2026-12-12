@@ -63,6 +63,23 @@ const langAlternates = Object.fromEntries(
     .filter((code) => availableTourIds.has(`${code}/${slug}`))
     .map((code) => [code, `${siteOrigin}/${code}/tours/${slug}/`]),
 ) as { es?: string; en?: string; pt?: string };
+
+// ── WhatsApp: mensaje prellenado con el tour, duración, precio y enlace ──
+const WA_PHONE = '51943491959';
+const tourUrl = `${siteOrigin}/${lang}/tours/${slug}/`;
+const waCopy = {
+  es: { intro: 'Hola Peru Beyond, quiero reservar este tour:', from: 'desde', date: 'Fecha', people: 'Personas', pending: 'por definir' },
+  en: { intro: 'Hi Peru Beyond, I would like to book this tour:', from: 'from', date: 'Date', people: 'Travelers', pending: 'to be confirmed' },
+  pt: { intro: 'Olá Peru Beyond, quero reservar este passeio:', from: 'a partir de', date: 'Data', people: 'Pessoas', pending: 'a definir' },
+}[lang];
+const buildWaText = (date = waCopy.pending, people = waCopy.pending) =>
+  `${waCopy.intro}\n*${title}*\n${duration} · ${waCopy.from} $${price} USD\n📅 ${waCopy.date}: ${date}\n👥 ${waCopy.people}: ${people}\n🔗 ${tourUrl}`;
+const waHref = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(buildWaText())}`;
+const waLabels = {
+  es: { date: 'Fecha del tour', people: 'Personas', hint: 'Opcional: se añade a tu mensaje de WhatsApp' },
+  en: { date: 'Tour date', people: 'Travelers', hint: 'Optional: added to your WhatsApp message' },
+  pt: { date: 'Data do passeio', people: 'Pessoas', hint: 'Opcional: incluído na sua mensagem de WhatsApp' },
+}[lang];
 ---
 
 <Layout
@@ -729,15 +746,24 @@ const langAlternates = Object.fromEntries(
             {t['tour.safe_booking']}
           </p>
 
+          <!-- Fecha y personas (opcional) que viajan en el mensaje de WhatsApp -->
+          <div class="wa-quick grid grid-cols-2 gap-2" data-wa-intro={waCopy.intro} data-wa-pending={waCopy.pending}>
+            <label class="flex flex-col text-[11px] font-semibold text-gray-500 uppercase tracking-wide">
+              {waLabels.date}
+              <input type="date" id="wa-date" class="mt-1 border border-gray-200 rounded-lg px-2 py-2 text-sm text-gray-800 normal-case font-normal focus:outline-none focus:ring-2 focus:ring-[#25D366]/40" />
+            </label>
+            <label class="flex flex-col text-[11px] font-semibold text-gray-500 uppercase tracking-wide">
+              {waLabels.people}
+              <input type="number" id="wa-people" min="1" max="30" inputmode="numeric" placeholder="2" class="mt-1 border border-gray-200 rounded-lg px-2 py-2 text-sm text-gray-800 normal-case font-normal focus:outline-none focus:ring-2 focus:ring-[#25D366]/40" />
+            </label>
+            <p class="col-span-2 text-[11px] text-gray-400 -mt-0.5">{waLabels.hint}</p>
+          </div>
+
           <!-- Botón WhatsApp (Prioridad - ENCIMA de WeTravel) -->
           <a
-            href={`https://wa.me/51943491959?text=${encodeURIComponent(
-              lang === 'en'
-                ? `Hello, I would like more information about the tour "${title}"`
-                : lang === 'pt'
-                ? `Olá, gostaria de mais informações sobre o passeio "${title}"`
-                : `Hola, deseo más información sobre el tour "${title}"`
-            )}`}
+            href={waHref}
+            data-wa-dynamic
+            data-wa-base={JSON.stringify({ phone: WA_PHONE, title, duration, price, url: tourUrl, copy: waCopy })}
             target="_blank"
             rel="noopener noreferrer"
             class="w-full flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold py-3.5 px-4 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg text-sm tracking-wide group"
@@ -835,13 +861,8 @@ const langAlternates = Object.fromEntries(
             </button>
 
             <a
-              href={`https://wa.me/51943491959?text=${encodeURIComponent(
-                lang === 'en'
-                  ? `Hello, I would like more information about the tour "${title}"`
-                  : lang === 'pt'
-                  ? `Olá, gostaria de mais informações sobre o passeio "${title}"`
-                  : `Hola, deseo más información sobre el tour "${title}"`
-              )}`}
+              href={waHref}
+              data-wa-dynamic
               aria-label="Contactar por WhatsApp"
               target="_blank"
               rel="noopener noreferrer"
@@ -1305,12 +1326,38 @@ const langAlternates = Object.fromEntries(
     });
   </script>
 
+  <script>
+    // Actualiza todos los enlaces de WhatsApp con la fecha y las personas elegidas.
+    (() => {
+      const baseEl = document.querySelector('[data-wa-base]') as HTMLElement | null;
+      const dateEl = document.getElementById('wa-date') as HTMLInputElement | null;
+      const peopleEl = document.getElementById('wa-people') as HTMLInputElement | null;
+      if (!baseEl || !dateEl || !peopleEl) return;
+      const base = JSON.parse(baseEl.dataset.waBase || '{}');
+      const c = base.copy;
+      const fmtDate = (v: string) => {
+        if (!v) return c.pending;
+        const [y, m, d] = v.split('-');
+        return `${d}/${m}/${y}`;
+      };
+      const update = () => {
+        const text = `${c.intro}\n*${base.title}*\n${base.duration} · ${c.from} $${base.price} USD\n📅 ${c.date}: ${fmtDate(dateEl.value)}\n👥 ${c.people}: ${peopleEl.value || c.pending}\n🔗 ${base.url}`;
+        const href = `https://wa.me/${base.phone}?text=${encodeURIComponent(text)}`;
+        document.querySelectorAll<HTMLAnchorElement>('a[data-wa-dynamic]').forEach((a) => { a.href = href; });
+      };
+      const today = new Date();
+      dateEl.min = today.toISOString().slice(0, 10);
+      dateEl.addEventListener('change', update);
+      peopleEl.addEventListener('input', update);
+    })();
+  </script>
+
   <!-- Script WeTravel (solo si el tour tiene UUID) -->
   <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet" />
   <script src="https://cdn.wetravel.com/widgets/embed_checkout.js" is:inline></script>
 
   <Footer lang={lang} />
-  <a href="https://wa.me/51943491959" target="_blank" rel="noopener" class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 text-white text-3xl flex items-center justify-center shadow-xl hover:scale-110 transition z-50" aria-label="WhatsApp">
+  <a href={waHref} data-wa-dynamic target="_blank" rel="noopener" class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 text-white text-3xl flex items-center justify-center shadow-xl hover:scale-110 transition z-50" aria-label="WhatsApp">
     <i class="bi bi-whatsapp"></i>
   </a>
 </Layout>

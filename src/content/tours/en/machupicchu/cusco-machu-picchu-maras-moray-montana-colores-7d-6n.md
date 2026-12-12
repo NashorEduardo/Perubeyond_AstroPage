@@ -13,7 +13,6 @@ includes:
   - "6 nights of accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "6 breakfasts + 3 lunches"
   - "Train + bus tickets to Machu Picchu"
   - "Excursion to Maras and Moray"

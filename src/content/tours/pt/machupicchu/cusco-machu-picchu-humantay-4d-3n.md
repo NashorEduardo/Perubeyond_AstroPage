@@ -13,7 +13,6 @@ includes:
   - "3 noites de hospedagem em hotéis turísticos"
   - "Traslados e transportes"
   - "Guias locais em espanhol/inglês"
-  - "Ingressos para as atrações mencionadas"
   - "3 café da manhã + 1 almoço"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "A caminhada até a Lagoa Humantay é difícil?"
     answer: "É de nível moderado, com trechos em altitude (4.200 m.s.n.m.). Recomenda-se aclimatizar-se em Cusco antes."
   - question: "O pacote inclui ingressos para Machu Picchu e Lagoa Humantay?"
-    answer: "Sim, o pacote inclui ingressos, transporte e guia profissional."
+    answer: "Não. O pacote inclui transporte e guia profissional; os ingressos de Machu Picchu e da Lagoa Humantay são pagos à parte."
   - question: "Quais refeições estão incluídas?"
     answer: "Inclui café da manhã diários e um almoço durante a excursão à Lagoa Humantay."
   - question: "O transporte até Machu Picchu está incluído?"

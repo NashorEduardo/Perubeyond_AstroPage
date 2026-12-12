@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Humantay: moderate | Rainbow Mountain: demanding due to altitude"
   mejorEpoca: "May to October (dry season) for both"
   ubicacion: "Humantay: Mollepata (Anta) | Rainbow Mountain: Pitumarca (Canchis), Cusco"
-  precio: "Each tour with Peru Beyond from $28 USD (breakfast, lunch and entrance)"
+  precio: "Each tour with Peru Beyond from $28 USD (breakfast and lunch; entrance extra)"
 faqs:
   - question: "Which is harder: Humantay or Rainbow Mountain?"
     answer: "Rainbow Mountain is more demanding because it goes above 5,000 meters and the hike is longer (about 7 km round trip with roughly 570 m of elevation gain). Humantay is shorter (about 4.5 km and 300 m of gain), but its climb is steeper over a short stretch."
@@ -176,6 +176,6 @@ That is the best option if you have at least five days in Cusco. The order matte
 
 ## 7. Book with Peru Beyond
 
-At **Peru Beyond** we run the [Humantay Lake Tour](/en/tours/cusco/trekking-laguna-humantay-full-day/) and the [Rainbow Mountain Tour](/en/tours/cusco/trekking-montana-7-colores/), both with hotel pickup, transport, breakfast, buffet lunch, entrance and a professional guide. To do both along with Machu Picchu, see our [Cusco, Machu Picchu, Humantay and Rainbow Mountain 5-day package](/en/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
+At **Peru Beyond** we run the [Humantay Lake Tour](/en/tours/cusco/trekking-laguna-humantay-full-day/) and the [Rainbow Mountain Tour](/en/tours/cusco/trekking-montana-7-colores/), both with hotel pickup, transport, breakfast, buffet lunch and a professional guide (the entrance fee is paid separately). To do both along with Machu Picchu, see our [Cusco, Machu Picchu, Humantay and Rainbow Mountain 5-day package](/en/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
 
 Message us on WhatsApp with your dates and we will tell you which one fits your itinerary best.

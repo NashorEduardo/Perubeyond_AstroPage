@@ -13,7 +13,6 @@ includes:
   - "5 nights accommodation in tourist hotels"
   - "Daily breakfasts"
   - "Guided tours in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "Train + bus tickets to Machu Picchu"
   - "1 buffet lunch in the Sacred Valley"
   - "Buggy ride in Huacachina"

@@ -13,7 +13,6 @@ includes:
   - "Transporte turístico ida y retorno"
   - "Desayuno buffet en Mollepata"
   - "Almuerzo buffet en Mollepata"
-  - "Ingresos a la Laguna Humantay"
   - "Guía profesional"
 excludes:
   - "No incluye entradas a los recintos o centros arqueológicos."

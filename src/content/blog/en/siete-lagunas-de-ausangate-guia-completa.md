@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Moderate to challenging (altitude and long hike, no technical sections)"
   mejorEpoca: "May to October (dry season, clearer skies)"
   ubicacion: "Pacchanta, Ocongate district, Quispicanchi province, Cusco"
-  precio: "Full-day tour with Peru Beyond from $50 USD (breakfast, lunch, entrance fees and hot springs)"
+  precio: "Full-day tour with Peru Beyond from $50 USD (breakfast and lunch; entrance fees extra)"
 faqs:
   - question: "How hard is the Ausangate 7 Lakes hike?"
     answer: "It is a moderate to challenging hike. There are no technical sections, but it takes place above 4,000 meters and lasts several hours, so altitude is the main challenge. If you have spent at least two days acclimatizing in Cusco or the Sacred Valley and walk at your own pace, it is a very enjoyable route."
@@ -185,6 +185,6 @@ The 7 Lakes are ideal if you have already done the best-known day trips, if you 
 
 ## 8. Book Your 7 Lakes Tour with Peru Beyond
 
-At **Peru Beyond** we run the [Ausangate 7 Lakes Trek](/en/tours/cusco/trekking-7-lagunas-ausangate/) with hotel pickup, tourist transport, breakfast and buffet lunch, entrance fees to the lakes and hot springs, and a professional guide. To combine it with other high-altitude day trips, see our [Rainbow Mountain Tour](/en/tours/cusco/trekking-montana-7-colores/) and [Humantay Lake Tour](/en/tours/cusco/trekking-laguna-humantay-full-day/).
+At **Peru Beyond** we run the [Ausangate 7 Lakes Trek](/en/tours/cusco/trekking-7-lagunas-ausangate/) with hotel pickup, tourist transport, breakfast and buffet lunch, and a professional guide. Entrance fees to the lakes and hot springs are paid separately. To combine it with other high-altitude day trips, see our [Rainbow Mountain Tour](/en/tours/cusco/trekking-montana-7-colores/) and [Humantay Lake Tour](/en/tours/cusco/trekking-laguna-humantay-full-day/).
 
 Message us on WhatsApp with your dates and we will help you fit the 7 Lakes into the best day of your itinerary.

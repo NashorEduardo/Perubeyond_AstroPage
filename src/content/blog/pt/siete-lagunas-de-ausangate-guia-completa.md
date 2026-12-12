@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Moderada a exigente (altitude e caminhada longa, sem trechos técnicos)"
   mejorEpoca: "Maio a outubro (estação seca, céu mais limpo)"
   ubicacion: "Pacchanta, distrito de Ocongate, província de Quispicanchi, Cusco"
-  precio: "Passeio de dia inteiro com a Peru Beyond a partir de $50 USD (café, almoço, entradas e termas)"
+  precio: "Passeio de dia inteiro com a Peru Beyond a partir de $50 USD (café e almoço; ingressos à parte)"
 faqs:
   - question: "Qual é a dificuldade da trilha das 7 Lagoas de Ausangate?"
     answer: "É uma caminhada de dificuldade moderada a exigente. Não tem trechos técnicos, mas acontece acima de 4.000 metros e dura várias horas, então o principal desafio é a altitude. Se você passou pelo menos dois dias se aclimatando em Cusco ou no Vale Sagrado e caminhar no seu ritmo, é uma rota muito agradável."
@@ -185,6 +185,6 @@ As 7 Lagoas são ideais se você já fez os passeios mais conhecidos, se busca p
 
 ## 8. Reserve seu Passeio às 7 Lagoas com a Peru Beyond
 
-Na **Peru Beyond** organizamos o [Passeio Trekking 7 Lagoas de Ausangate](/pt/tours/cusco/trekking-7-lagunas-ausangate/) com busca no hotel, transporte turístico, café da manhã e almoço bufê, entradas nas lagoas e nas águas termais, e guia profissional. Para combinar com outros passeios de altitude, veja também o [Passeio Montanha Colorida](/pt/tours/cusco/trekking-montana-7-colores/) e o [Passeio Laguna Humantay](/pt/tours/cusco/trekking-laguna-humantay-full-day/).
+Na **Peru Beyond** organizamos o [Passeio Trekking 7 Lagoas de Ausangate](/pt/tours/cusco/trekking-7-lagunas-ausangate/) com busca no hotel, transporte turístico, café da manhã e almoço bufê, e guia profissional. Os ingressos das lagoas e das águas termais são pagos à parte. Para combinar com outros passeios de altitude, veja também o [Passeio Montanha Colorida](/pt/tours/cusco/trekking-montana-7-colores/) e o [Passeio Laguna Humantay](/pt/tours/cusco/trekking-laguna-humantay-full-day/).
 
 Fale conosco pelo WhatsApp com suas datas e ajudamos a encaixar as 7 Lagoas no melhor dia do seu roteiro.

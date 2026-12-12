@@ -13,7 +13,6 @@ includes:
   - "6 noites de hospedagem em hotéis turísticos"
   - "Café da manhã diário"
   - "Passeios guiados em espanhol/inglês"
-  - "Ingressos para os atrativos mencionados"
   - "Passagens de trem + ônibus para Machu Picchu"
   - "Excursão à Laguna Humantay e Montanha das Cores"
   - "Almoço buffet x1"

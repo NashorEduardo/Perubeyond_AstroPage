@@ -13,7 +13,6 @@ includes:
   - "2 noches de alojamiento en hoteles turísticos"
   - "Traslados y transporte"
   - "Guías locales en español e inglés"
-  - "Entradas a los atractivos mencionados"
   - "2 desayunos"
 
 excludes:
@@ -74,7 +73,7 @@ videoUrl: "https://www.youtube.com/watch?v=HjTJtS7r8do&t=23s"
 
 faq:
   - question: "¿Qué incluye el paquete Cusco 3 días / 2 noches?"
-    answer: "Incluye 2 noches de hotel en Cusco, traslados, entradas a los atractivos turísticos, guías profesionales bilingües y 2 desayunos."
+    answer: "Incluye 2 noches de hotel en Cusco, traslados, guías profesionales bilingües y 2 desayunos. Las entradas a los atractivos no están incluidas."
   - question: "¿El tour a Machu Picchu está incluido?"
     answer: "Sí, el tour incluye el traslado, tren, bus y visita guiada a Machu Picchu."
   - question: "¿Qué atractivos se visitan en el City Tour?"

@@ -13,7 +13,6 @@ includes:
   - "2 nights of accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "2 breakfasts"
 
 excludes:
@@ -74,7 +73,7 @@ faq:
   - question: "What is the best time to travel to Cusco and Machu Picchu?"
     answer: "The best season is between April and October, when the weather is dry and sunny. However, Machu Picchu can be visited year round."
   - question: "Are the Machu Picchu entrance tickets included?"
-    answer: "Yes, the package includes admission tickets to Machu Picchu."
+    answer: "No. The Machu Picchu entrance ticket is not included in the package price. We help you book it and tell you the current amount when we send your quote."
   - question: "What type of accommodation is included?"
     answer: "Comfortable tourist hotels with basic services included."
   - question: "Is airport transportation included?"

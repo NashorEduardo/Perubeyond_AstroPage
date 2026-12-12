@@ -13,7 +13,6 @@ includes:
   - "3 noches de alojamiento en hoteles turísticos"
   - "Traslados y transportes"
   - "Guías locales en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "3 desayunos + 1 almuerzo buffet"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "¿Cuál es la mejor época para realizar este tour?"
     answer: "La temporada ideal es de abril a octubre, época seca y con mejor clima para visitar los sitios arqueológicos."
   - question: "¿Los boletos de entrada a Machu Picchu están incluidos?"
-    answer: "Sí, el paquete incluye los ingresos a los atractivos mencionados, incluyendo Machu Picchu."
+    answer: "No. Las entradas a los atractivos, incluida la de Machu Picchu, no están incluidas en el precio del paquete. Te ayudamos a reservarlas y te indicamos el monto vigente al cotizar."
   - question: "¿Qué tipo de alojamiento está contemplado?"
     answer: "Hoteles turísticos cómodos con servicios básicos incluidos."
   - question: "¿Qué comidas están incluidas?"

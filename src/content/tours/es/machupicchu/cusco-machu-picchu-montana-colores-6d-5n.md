@@ -13,7 +13,6 @@ includes:
   - "5 noches de alojamiento en hoteles turísticos"
   - "Traslados y transportes"
   - "Guías locales en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "5 desayunos + 3 almuerzos"
   - "Tickets de tren + bus a Machu Picchu"
   - "Excursión a Laguna Humantay"

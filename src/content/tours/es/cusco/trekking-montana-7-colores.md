@@ -13,7 +13,6 @@ includes:
   - "Transporte turístico ida y retorno"
   - "Desayuno en ruta"
   - "Almuerzo buffet en Cusipata"
-  - "Ingreso a la Montaña de 7 Colores"
   - "Bastones de trekking"
   - "Guía profesional"
 excludes:

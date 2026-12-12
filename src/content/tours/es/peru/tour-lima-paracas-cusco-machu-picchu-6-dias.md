@@ -13,7 +13,6 @@ includes:
   - "5 noches de alojamiento en hoteles turísticos"
   - "Desayunos diarios"
   - "Excursiones guiadas en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "Tickets de tren + bus a Machu Picchu"
   - "1 almuerzo buffet en el Valle Sagrado"
   - "Paseo en buggy en Huacachina"

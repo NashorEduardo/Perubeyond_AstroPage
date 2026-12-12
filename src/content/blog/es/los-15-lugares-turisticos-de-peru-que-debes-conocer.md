@@ -34,7 +34,7 @@ faqs:
   - question: "¿Vale la pena combinar Lima, Paracas y Huacachina antes de ir a Cusco?"
     answer: "Sí, es sumamente recomendable. Esta combinación te permite disfrutar del contraste entre el desierto costero y los Andes, a la vez que te ayuda a comenzar tu viaje al nivel del mar, relajándote con la brisa marina antes de ascender a la altura de Cusco."
   - question: "¿Cómo reservar un paquete que incluya los principales lugares turísticos de Perú?"
-    answer: "A través de una agencia de viajes local registrada y autorizada como Peru Beyond. Diseñamos itinerarios a medida que incluyen todos los boletos de ingreso a monumentos, pasajes de tren panorámico, traslados privados, hoteles seleccionados y guías profesionales bilingües certificados."
+    answer: "A través de una agencia de viajes local registrada y autorizada como Peru Beyond. Diseñamos itinerarios a medida que coordinan la reserva de entradas a monumentos, pasajes de tren panorámico, traslados privados, hoteles seleccionados y guías profesionales bilingües certificados."
 relatedTours:
   - "machu-picchu-full-day-tour"
   - "trekking-montana-7-colores"

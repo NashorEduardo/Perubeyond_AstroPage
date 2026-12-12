@@ -13,7 +13,6 @@ includes:
   - "3 nights of accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "3 breakfasts + 1 lunch"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "What is the best time to do this tour?"
     answer: "The best season is from April to October (dry season), with better conditions to visit Machu Picchu and Rainbow Mountain."
   - question: "Are entrance tickets and transportation included?"
-    answer: "Yes, the package includes entrance tickets, transportation and a professional guide."
+    answer: "Transportation and a professional guide are included. Entrance fees to the attractions are not included and are paid separately; we tell you the current amounts when we send your quote."
   - question: "What type of accommodation is included?"
     answer: "Comfortable tourist hotels with basic services included."
   - question: "Is the hike to Rainbow Mountain difficult?"

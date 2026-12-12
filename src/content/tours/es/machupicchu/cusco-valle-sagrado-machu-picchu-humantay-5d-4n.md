@@ -14,7 +14,6 @@ includes:
   - "Traslados aeropuerto–hotel–aeropuerto"
   - "Transportes durante todo el itinerario"
   - "Guías locales en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "4 desayunos + 2 almuerzos"
 
 excludes:

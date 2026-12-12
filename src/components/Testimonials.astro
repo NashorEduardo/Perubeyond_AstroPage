@@ -3,16 +3,17 @@ interface Props {
   lang?: 'es' | 'en' | 'pt';
   showPageLink?: boolean;
 }
+import { getGoogleReviews, GOOGLE_REVIEWS_URL, GOOGLE_WRITE_REVIEW_URL } from '../lib/googleReviews';
+
 const { lang = 'es', showPageLink = true } = Astro.props;
 
-const PLACE_ID = 'ChIJK_vMJWBfiioRH9_2oYWbNhY';
-
-const reviews = [
+// Respaldo: reseñas publicadas en Google por viajeros de Peru Beyond.
+// Solo se usan si no hay GOOGLE_PLACES_API_KEY o si Google no responde.
+const fallbackReviews = [
   {
     name: 'Jhadira Ccahuana',
     initials: 'JC',
     color: '#8B7355',
-    time: 'Hace 4 meses',
     text: 'Para mi viaje a Sillustani, en Puno, elegí Peru Beyond y fue mi mejor decisión. Tienen un servicio excelente y transmiten mucha confianza con su trato cálido y amable.',
     photo: null,
   },
@@ -20,7 +21,6 @@ const reviews = [
     name: 'Tony MCh',
     initials: 'TM',
     color: '#1A5276',
-    time: 'Hace 3 meses',
     text: '¡Excelente experiencia con Peru Beyond! Viajé con ellos por Cusco y fue una de las mejores decisiones que tomé. Desde el primer contacto todo estuvo muy bien organizado.',
     photo: null,
   },
@@ -28,7 +28,6 @@ const reviews = [
     name: 'José PC',
     initials: 'JP',
     color: '#2E7D6B',
-    time: 'Hace 3 meses',
     text: 'Tuve una excelente experiencia con Peru Beyond en mi viaje a Arequipa. La agencia organizó todo de forma muy profesional: visitamos la Plaza de Armas, el Mirador de Yanahuara y los principales atractivos de la ciudad.',
     photo: null,
   },
@@ -36,7 +35,6 @@ const reviews = [
     name: 'Milton Caceres Quispe',
     initials: 'MC',
     color: '#C0392B',
-    time: 'Hace 6 meses',
     text: 'Mi experiencia con Peru Beyond en el tour a las Salineras de Maras fue excepcional. Cuidaron cada detalle, desde la reserva hasta el final de la actividad, con un servicio amable y claro. El guía conocía muy bien la zona.',
     photo: null,
   },
@@ -44,7 +42,6 @@ const reviews = [
     name: 'Williams Morocco Gutierrez',
     initials: 'WM',
     color: '#6C3483',
-    time: 'Hace 2 meses',
     text: '¡Un viaje absolutamente inolvidable con Peru Beyond a las Salineras de Maras! El equipo manejó cada detalle del tour a la perfección, desde la reserva hasta el retorno, siempre con un trato cálido y claro.',
     photo: null,
   },
@@ -52,7 +49,6 @@ const reviews = [
     name: 'Maria Camila Pancca Huaman',
     initials: 'MP',
     color: '#5B8A6F',
-    time: 'Hace 3 meses',
     text: 'Tuve una experiencia muy agradable con Peru Beyond en mi viaje a Cusco. El servicio fue puntual y con un alto nivel de profesionalismo. Visitamos lugares increíbles como Sacsayhuamán, Qorikancha y la encantadora Plaza de Armas.',
     photo: null,
   },
@@ -60,13 +56,35 @@ const reviews = [
     name: 'Jhoans Yampier Quispe Mamani',
     initials: 'JQ',
     color: '#A9762C',
-    time: 'Hace 4 meses',
     text: 'Peru Beyond me dio una experiencia de viaje maravillosa. Desde el inicio, el equipo me hizo sentir bienvenido y bien atendido. El personal fue muy amable, profesional y siempre dispuesto a ayudar.',
     photo: null,
   },
 ];
 
-const totalReviews = 128;
+const palette = ['#8B7355', '#1A5276', '#2E7D6B', '#C0392B', '#6C3483', '#5B8A6F', '#A9762C'];
+const initialsOf = (name: string) =>
+  name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase() ?? '').join('');
+
+const live = await getGoogleReviews(lang);
+const reviews = live && live.reviews.length > 0
+  ? live.reviews.map((r, i) => ({
+      name: r.name,
+      initials: initialsOf(r.name),
+      color: palette[i % palette.length],
+      time: r.time,
+      text: r.text,
+      photo: r.photo,
+      rating: Math.round(r.rating) || 5,
+    }))
+  : fallbackReviews.map((r) => ({ ...r, time: '', rating: 5 }));
+
+const countLabel = {
+  es: (n: number) => `${n} reseñas en Google`,
+  en: (n: number) => `${n} Google reviews`,
+  pt: (n: number) => `${n} avaliações no Google`,
+}[lang];
+const genericLabel = { es: 'Reseñas de viajeros en Google', en: 'Traveler reviews on Google', pt: 'Avaliações de viajantes no Google' }[lang];
+const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
 ---
 
 <section class="section white">
@@ -84,16 +102,16 @@ const totalReviews = 128;
       <div class="grev-left">
         <div class="grev-logo-row">
           <img src="/images/PeruBeyond/Logo.webp" alt="Peru Beyond" class="grev-logo" onerror="this.style.display='none'" loading="lazy" decoding="async" />
-          <span class="grev-biz-name">Perú más allá</span>
+          <span class="grev-biz-name">Peru Beyond</span>{ratingText && <span class="grev-rating-num">{ratingText}</span>}
         </div>
         <div class="grev-stars-row">
           {Array.from({ length: 5 }).map(() => (
             <svg viewBox="0 0 24 24" class="grev-star-icon"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           ))}
         </div>
-        <p class="grev-count">{totalReviews} reseñas de Google</p>
+        <p class="grev-count">{live?.count != null ? countLabel(live.count) : genericLabel}</p>
         <a
-          href={`https://search.google.com/local/writereview?placeid=${PLACE_ID}`}
+          href={GOOGLE_WRITE_REVIEW_URL}
           target="_blank"
           rel="noopener noreferrer"
           class="grev-write-btn"
@@ -122,7 +140,7 @@ const totalReviews = 128;
                   </div>
                   <div class="grev-meta">
                     <span class="grev-name">{r.name}</span>
-                    <span class="grev-time">{r.time}</span>
+                    {r.time && <span class="grev-time">{r.time}</span>}
                   </div>
                   <svg class="grev-g-logo" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
@@ -133,7 +151,7 @@ const totalReviews = 128;
                 </div>
 
                 <div class="grev-rating-row">
-                  {Array.from({ length: 5 }).map(() => (
+                  {Array.from({ length: r.rating }).map(() => (
                     <svg viewBox="0 0 24 24" class="grev-star-sm"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   ))}
                   <svg class="grev-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#4285F4"/><path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -159,7 +177,7 @@ const totalReviews = 128;
     <!-- CTA ver todas -->
     <div class="text-center mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
       <a
-        href={`https://search.google.com/local/reviews?placeid=${PLACE_ID}`}
+        href={GOOGLE_REVIEWS_URL}
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 border border-gray-300 rounded-full px-6 py-2.5 text-sm font-semibold hover:bg-white hover:shadow transition"
@@ -186,6 +204,12 @@ const totalReviews = 128;
 </section>
 
 <style>
+.grev-rating-num {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d1b2e;
+  line-height: 1;
+}
 /* ── Widget layout ─────────────────────────────────────────────── */
 .grev-widget {
   display: flex;

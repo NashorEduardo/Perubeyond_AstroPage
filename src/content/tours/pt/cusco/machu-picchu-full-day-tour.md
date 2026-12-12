@@ -13,7 +13,6 @@ includes:
   - "Transporte bimodal (Cusco – Ollantaytambo – Cusco)"
   - "Ingresso de trem turístico (Ollantaytambo – Aguas Calientes – Ollantaytambo)"
   - "Ingresso de ônibus Consettur (Aguas Calientes – Machu Picchu – Aguas Calientes)"
-  - "Entrada oficial a Machu Picchu"
   - "Guia profissional"
   - "Almoço turístico em Aguas Calientes"
 excludes:

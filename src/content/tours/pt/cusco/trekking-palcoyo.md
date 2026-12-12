@@ -15,7 +15,6 @@ includes:
   - "Guia profissional bilíngue"
   - "Café da manhã durante o percurso"
   - "Almoço buffet"
-  - "Ingresso para a Montanha Palcoyo"
   - "Assistência permanente durante o passeio"
 
 excludes:

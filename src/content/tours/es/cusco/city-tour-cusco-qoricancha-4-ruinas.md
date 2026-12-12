@@ -12,7 +12,6 @@ includes:
   - "Recojo desde el hotel en Cusco"
   - "Transporte turístico"
   - "Guía profesional bilingüe"
-  - "Tickets de ingreso (Boleto parcial + Qoricancha)"
   - "Asesoramiento constante durante el tour"
 excludes:
   - "No incluye entradas adicionales a los recintos o centros arqueológicos."

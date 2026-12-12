@@ -13,7 +13,6 @@ includes:
   - "3 noches de alojamiento en hoteles turísticos"
   - "Traslados y transportes"
   - "Guías locales en español/inglés"
-  - "Entradas a los atractivos mencionados"
   - "3 desayunos + 1 almuerzo"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "¿Cuál es la mejor época para realizar este tour?"
     answer: "La mejor temporada es de abril a octubre (época seca), con mejores condiciones para visitar Machu Picchu y la Montaña de Colores."
   - question: "¿Están incluidas las entradas y el transporte?"
-    answer: "Sí, el paquete incluye entradas, transporte y guía profesional."
+    answer: "El transporte y el guía profesional sí están incluidos. Las entradas a los atractivos no están incluidas y se pagan aparte; te indicamos los montos vigentes al cotizar."
   - question: "¿Qué tipo de alojamiento incluye?"
     answer: "Hoteles turísticos cómodos con servicios básicos incluidos."
   - question: "¿Es difícil la caminata a la Montaña de Colores?"

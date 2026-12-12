@@ -167,7 +167,7 @@ When booking with **Peru Beyond**, our Cusco logistics team:
 
 <div class="bp-compare">
   <div class="bp-compare-col"><h4>Option A · On your own (Tu Boleto)</h4><ul><li>You only pay the official ticket</li><li>You must watch for sales opening yourself</li><li>Risk of no train matching your time slot</li><li>One passport typo can block your entry</li><li>Guide, bus and transfers bought separately</li></ul></div>
-  <div class="bp-compare-col"><h4>Option B · Package with Peru Beyond</h4><ul><li>Ticket, train and bus synchronized</li><li>We monitor the 2027 sales opening</li><li>Official bilingual guide included</li><li>Support if schedules or weather change</li><li>A single contact on WhatsApp</li></ul></div>
+  <div class="bp-compare-col"><h4>Option B · Package with Peru Beyond</h4><ul><li>We help you book ticket, train and bus with coordinated times</li><li>We monitor the 2027 sales opening</li><li>Official bilingual guide included</li><li>Support if schedules or weather change</li><li>A single contact on WhatsApp</li></ul></div>
 </div>
 
 ## 4. Official 2027 Ticket Pricing & Discount Categories

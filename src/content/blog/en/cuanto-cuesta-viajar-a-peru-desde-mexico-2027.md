@@ -29,7 +29,7 @@ faqs:
   - question: "Should I bring pesos, dollars or soles?"
     answer: "Bring new, undamaged US dollar bills and exchange them for soles at authorized exchange offices, or withdraw soles from ATMs inside banks. Mexican pesos are hard to exchange in Peru. For large payments, a card is usually more convenient and safer."
   - question: "Is it cheaper to plan the trip myself or buy a package?"
-    answer: "On your own you may save on some items if you are very flexible, but you take the risk that train times and your Machu Picchu entry slot, both with limited availability, do not match. A package bundles hotels, transfers, train, tickets and guides with coordinated schedules and a single point of contact."
+    answer: "On your own you may save on some items if you are very flexible, but you take the risk that train times and your Machu Picchu entry slot, both with limited availability, do not match. A package bundles hotels, transfers, train and guides with coordinated schedules and a single point of contact; at Peru Beyond, entrance fees are paid separately."
 relatedTours:
   - "tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias"
   - "cusco-valle-sagrado-machu-picchu-4d-3n"
@@ -59,7 +59,7 @@ The short answer: **the trip has three blocks: the international flight, the lan
 
 <div class="bp-steps">
   <div class="bp-step"><strong>Block 1 · International flight</strong><span>Mexico City – Lima round trip. The most variable item: it depends on the date, how early you book and whether checked luggage is included.</span></div>
-  <div class="bp-step"><strong>Block 2 · Land package in Peru</strong><span>Hotels, transfers, train and bus to Machu Picchu, tickets, guides and excursions. The easiest item to compare between agencies.</span></div>
+  <div class="bp-step"><strong>Block 2 · Land package in Peru</strong><span>Hotels, transfers, train and bus to Machu Picchu, guides and excursions. Check whether entrance fees are included: at Peru Beyond they are paid separately.</span></div>
   <div class="bp-step"><strong>Block 3 · Personal expenses</strong><span>Meals not included, tips, souvenirs, taxis and extras. You control this one.</span></div>
 </div>
 
@@ -179,6 +179,6 @@ If you prefer to plan it yourself, these are the main items and their reference 
 
 ## 7. Request Your Quote from Peru Beyond
 
-At **Peru Beyond** we send you a written quote with hotels, train, tickets and what each service does and does not include. You can start from our packages [Lima, Paracas, Huacachina and Machu Picchu 7 days](/en/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias/), [Cusco, Sacred Valley and Machu Picchu 4 days](/en/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n/) or [Lima, Huacachina, Machu Picchu and Rainbow Mountain 10 days](/en/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias/).
+At **Peru Beyond** we send you a written quote with hotels, train, what each service does and does not include, and the entrance fees, which are paid separately. You can start from our packages [Lima, Paracas, Huacachina and Machu Picchu 7 days](/en/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias/), [Cusco, Sacred Valley and Machu Picchu 4 days](/en/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n/) or [Lima, Huacachina, Machu Picchu and Rainbow Mountain 10 days](/en/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias/).
 
 If you are still comparing options, also read our guide [Peru packages from Mexico: what to check before booking](/en/blog/paquetes-a-peru-desde-mexico-que-revisar-antes-de-reservar/). Message us on WhatsApp with your dates, how many people are traveling and your approximate budget.

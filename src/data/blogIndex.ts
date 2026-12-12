@@ -128,6 +128,10 @@ export const featuredSlug = 'paquetes-a-peru-desde-mexico-que-revisar-antes-de-r
 
 // Orden de aparición en el listado (debajo del destacado).
 const gridOrder = [
+  'itinerario-7-dias-en-peru',
+  'machu-picchu-en-1-dia-o-2-dias-que-conviene',
+  'huayna-picchu-o-montana-machu-picchu',
+  'valle-sagrado-clasico-o-super-valle-sagrado',
   'laguna-humantay-o-montana-de-7-colores-cual-elegir',
   'cuanto-cuesta-viajar-a-peru-desde-mexico-2027',
   'siete-lagunas-de-ausangate-guia-completa',

@@ -52,7 +52,7 @@ faq:
   - question: "É recomendável para famílias com crianças?"
     answer: "Sim, é ideal para famílias pois não requer grande esforço físico."
   - question: "Preciso de boleto turístico para este tour?"
-    answer: "Sim, o tour inclui o boleto parcial e a entrada para a igreja de Andahuaylillas."
+    answer: "Sim. Os ingressos não estão incluídos no tour: para Tipón e Pikillacta você precisa do Boleto Turístico de Cusco, e a igreja de Andahuaylillas tem ingresso à parte. Ambos são pagos diretamente."
 
 ---
 

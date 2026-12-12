@@ -13,7 +13,6 @@ includes:
   - "Bimodal transport (Cusco – Ollantaytambo – Cusco)"
   - "Tourist train ticket (Ollantaytambo – Aguas Calientes – Ollantaytambo)"
   - "Consettur bus ticket (Aguas Calientes – Machu Picchu – Aguas Calientes)"
-  - "Official entrance to Machu Picchu"
   - "Professional guide"
   - "Tourist lunch in Aguas Calientes"
 excludes:

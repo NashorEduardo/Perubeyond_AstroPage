@@ -52,7 +52,7 @@ faq:
   - question: "Is it suitable for families with children?"
     answer: "Yes, it is ideal for families as it does not require significant physical effort."
   - question: "Do I need a tourist ticket for this tour?"
-    answer: "Yes, the tour includes the partial ticket and the entrance to the Andahuaylillas church."
+    answer: "Yes. Entrance fees are not included in the tour: Tipón and Pikillacta require the Cusco Tourist Ticket, and the Andahuaylillas church has a separate entrance fee. Both are paid directly."
 
 ---
 

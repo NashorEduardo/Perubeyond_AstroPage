@@ -18,14 +18,14 @@ quickStats:
   dificultad: "Fácil (caminatas cortas con algunas escaleras)"
   mejorEpoca: "Todo el año (ideal para el primer o segundo día en Cusco)"
   ubicacion: "Centro histórico del Cusco y parque arqueológico de Sacsayhuamán"
-  precio: "Tour con Peru Beyond desde $20 USD (incluye boleto parcial y Qoricancha)"
+  precio: "Tour con Peru Beyond desde $20 USD (entradas no incluidas)"
 faqs:
   - question: "¿Qué lugares se visitan en el City Tour de Cusco?"
     answer: "El recorrido clásico incluye el Qoricancha (el templo del sol inca, en el centro de la ciudad) y cuatro sitios arqueológicos en las colinas cercanas: Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay."
   - question: "¿Cuánto dura el City Tour en Cusco?"
     answer: "Es un tour de medio día. Puedes elegir el turno de la mañana o el de la tarde, con recojo en tu hotel del centro de Cusco."
   - question: "¿Qué entradas necesito para el City Tour?"
-    answer: "Las cuatro ruinas (Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay) se visitan con el Boleto Turístico del Cusco, y el Qoricancha tiene una entrada aparte. En el City Tour de Peru Beyond el boleto parcial y la entrada al Qoricancha ya están incluidos."
+    answer: "Las cuatro ruinas (Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay) se visitan con el Boleto Turístico del Cusco, y el Qoricancha tiene una entrada aparte. Las entradas no están incluidas en el precio del tour y se pagan aparte."
   - question: "¿Es bueno hacer el City Tour el primer día en Cusco?"
     answer: "Sí, es una de las mejores opciones para el primer o segundo día: las caminatas son cortas, se hace en vehículo entre sitio y sitio y te ayuda a aclimatarte sin esfuerzo excesivo. Te recomendamos el turno de la tarde si llegaste esa misma mañana en avión."
   - question: "¿Dónde se celebra el Inti Raymi?"
@@ -103,7 +103,7 @@ El tour continúa por la carretera que sube hacia el norte de la ciudad, con tre
   <div class="bp-step"><strong>Tambomachay · Los "baños del Inca"</strong><span>Fuentes y canales de agua finamente construidos que siguen funcionando hoy. Un lugar dedicado al culto del agua.</span></div>
 </div>
 
-> **📌 Dato Clave:** Los cuatro sitios arqueológicos del tour (Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay) se visitan con el Boleto Turístico del Cusco. El Qoricancha tiene una entrada aparte. En nuestro City Tour, el boleto parcial y la entrada al Qoricancha están incluidos.
+> **📌 Dato Clave:** Los cuatro sitios arqueológicos del tour (Sacsayhuamán, Q'enqo, Puka Pukara y Tambomachay) se visitan con el Boleto Turístico del Cusco. El Qoricancha tiene una entrada aparte. Ninguna de las dos está incluida en el precio del tour.
 
 <div class="blog-img-grid">
   <figure>
@@ -117,8 +117,8 @@ El tour continúa por la carretera que sube hacia el norte de la ciudad, con tre
 ## 4. Itinerario y Detalles del Tour
 
 <div class="bp-compare">
-  <div class="bp-compare-col"><h4>Incluido</h4><ul><li>Recojo en tu hotel de Cusco (mañana o tarde)</li><li>Transporte turístico entre los sitios</li><li>Guía profesional bilingüe</li><li>Boleto parcial y entrada al Qoricancha</li><li>Asesoramiento durante todo el recorrido</li></ul></div>
-  <div class="bp-compare-col"><h4>No incluido</h4><ul><li>Entradas adicionales no mencionadas</li><li>Alimentación</li><li>Propinas</li><li>Gastos personales</li></ul></div>
+  <div class="bp-compare-col"><h4>Incluido</h4><ul><li>Recojo en tu hotel de Cusco (mañana o tarde)</li><li>Transporte turístico entre los sitios</li><li>Guía profesional bilingüe</li><li>Asesoramiento durante todo el recorrido</li></ul></div>
+  <div class="bp-compare-col"><h4>No incluido</h4><ul><li>Boleto Turístico del Cusco y entrada al Qoricancha</li><li>Alimentación</li><li>Propinas</li><li>Gastos personales</li></ul></div>
 </div>
 
 <div class="bp-chart">
@@ -176,6 +176,6 @@ El City Tour te da el contexto para todo lo que verás después en el Valle Sagr
 
 ## 7. Reserva tu City Tour con Peru Beyond
 
-En **Peru Beyond** organizamos el [City Tour Cusco con Qoricancha y 4 ruinas](/es/tours/cusco/city-tour-cusco-qoricancha-4-ruinas/) con recojo en tu hotel, transporte, guía bilingüe y el boleto parcial más la entrada al Qoricancha incluidos. Combínalo con el [Tour Valle Sur](/es/tours/cusco/valle-sur-cusco-tour/) o con nuestro paquete [Cusco y Machu Picchu 3 días](/es/tours/machupicchu/cusco-machu-picchu-3d-2n/).
+En **Peru Beyond** organizamos el [City Tour Cusco con Qoricancha y 4 ruinas](/es/tours/cusco/city-tour-cusco-qoricancha-4-ruinas/) con recojo en tu hotel, transporte, y guía bilingüe. Las entradas se pagan aparte. Combínalo con el [Tour Valle Sur](/es/tours/cusco/valle-sur-cusco-tour/) o con nuestro paquete [Cusco y Machu Picchu 3 días](/es/tours/machupicchu/cusco-machu-picchu-3d-2n/).
 
 Escríbenos por WhatsApp con tu fecha de llegada y te recomendamos el mejor turno para tu primer día.

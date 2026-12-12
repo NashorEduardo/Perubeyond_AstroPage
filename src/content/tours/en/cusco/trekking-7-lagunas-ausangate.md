@@ -10,7 +10,6 @@ frequency: "All year round"
 difficulty: "Grade II, III – maximum altitude 4500 m.a.s.l."
 includes:
   - "Breakfast and buffet lunch en route"
-  - "Entrance to the lakes and hot springs"
   - "Professional tourism guide"
   - "Round-trip tourist transport"
 excludes:

@@ -167,7 +167,7 @@ Al reservar con **Peru Beyond**, nosotros nos encargamos de:
 
 <div class="bp-compare">
   <div class="bp-compare-col"><h4>Opción A · Por tu cuenta (Tu Boleto)</h4><ul><li>Pagas solo la entrada oficial</li><li>Debes vigilar tú la apertura de ventas</li><li>Riesgo de no encontrar tren para tu horario</li><li>Un error en el pasaporte puede impedir el ingreso</li><li>Guía, bus y traslados se compran aparte</li></ul></div>
-  <div class="bp-compare-col"><h4>Opción B · Paquete con Peru Beyond</h4><ul><li>Entrada, tren y bus sincronizados</li><li>Monitoreamos la apertura de ventas 2027</li><li>Guía oficial bilingüe incluido</li><li>Soporte ante cambios de horario o clima</li><li>Un solo contacto por WhatsApp</li></ul></div>
+  <div class="bp-compare-col"><h4>Opción B · Paquete con Peru Beyond</h4><ul><li>Te ayudamos a reservar entrada, tren y bus con horarios coordinados</li><li>Monitoreamos la apertura de ventas 2027</li><li>Guía oficial bilingüe incluido</li><li>Soporte ante cambios de horario o clima</li><li>Un solo contacto por WhatsApp</li></ul></div>
 </div>
 
 ## 4. Tipos de Tarifas y Descuentos Oficiales para 2027

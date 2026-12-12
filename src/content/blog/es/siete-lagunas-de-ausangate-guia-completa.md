@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Moderada a exigente (altura y caminata larga, sin tramos técnicos)"
   mejorEpoca: "Mayo a octubre (temporada seca, cielos más despejados)"
   ubicacion: "Pacchanta, distrito de Ocongate, provincia de Quispicanchi, Cusco"
-  precio: "Tour full day con Peru Beyond desde $50 USD (desayuno, almuerzo, entradas y termales)"
+  precio: "Tour full day con Peru Beyond desde $50 USD (desayuno y almuerzo; entradas aparte)"
 faqs:
   - question: "¿Qué tan difícil es el trekking de las 7 Lagunas de Ausangate?"
     answer: "Es una caminata de dificultad moderada a exigente. No tiene tramos técnicos, pero se realiza por encima de los 4,000 metros y dura varias horas, por lo que el reto principal es la altura. Si llevas al menos dos días aclimatándote en Cusco o el Valle Sagrado y caminas a tu ritmo, es una ruta muy disfrutable."
@@ -185,6 +185,6 @@ Las 7 Lagunas son ideales si ya hiciste las excursiones más conocidas, si busca
 
 ## 8. Reserva tu Tour a las 7 Lagunas con Peru Beyond
 
-En **Peru Beyond** organizamos el [Tour Trekking 7 Lagunas de Ausangate](/es/tours/cusco/trekking-7-lagunas-ausangate/) con recojo en tu hotel, transporte turístico, desayuno y almuerzo buffet, entradas a las lagunas y a las aguas termales, y guía profesional. Si quieres combinarlo con otras excursiones de altura, también puedes ver nuestro [Tour Montaña de 7 Colores](/es/tours/cusco/trekking-montana-7-colores/) y el [Tour Laguna Humantay](/es/tours/cusco/trekking-laguna-humantay-full-day/).
+En **Peru Beyond** organizamos el [Tour Trekking 7 Lagunas de Ausangate](/es/tours/cusco/trekking-7-lagunas-ausangate/) con recojo en tu hotel, transporte turístico, desayuno y almuerzo buffet, y guía profesional. Las entradas a las lagunas y a las aguas termales se pagan aparte. Si quieres combinarlo con otras excursiones de altura, también puedes ver nuestro [Tour Montaña de 7 Colores](/es/tours/cusco/trekking-montana-7-colores/) y el [Tour Laguna Humantay](/es/tours/cusco/trekking-laguna-humantay-full-day/).
 
 Escríbenos por WhatsApp con tus fechas y te ayudamos a ubicar las 7 Lagunas en el mejor día de tu itinerario.

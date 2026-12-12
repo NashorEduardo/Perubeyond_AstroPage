@@ -29,7 +29,7 @@ faqs:
   - question: "¿Conviene llevar pesos, dólares o soles?"
     answer: "Lleva dólares en billetes nuevos y en buen estado, y cámbialos a soles en casas de cambio autorizadas o retira soles de cajeros dentro de bancos. Los pesos mexicanos son difíciles de cambiar en Perú. Para pagos grandes, la tarjeta suele ser más cómoda y segura."
   - question: "¿Sale más barato armar el viaje por mi cuenta o con paquete?"
-    answer: "Por tu cuenta puedes ahorrar en algunos rubros si viajas con mucha flexibilidad, pero asumes el riesgo de que no coincidan los horarios del tren y de la entrada a Machu Picchu, que tienen cupos limitados. Un paquete agrupa hoteles, traslados, tren, entradas y guías con horarios coordinados y un solo responsable."
+    answer: "Por tu cuenta puedes ahorrar en algunos rubros si viajas con mucha flexibilidad, pero asumes el riesgo de que no coincidan los horarios del tren y de la entrada a Machu Picchu, que tienen cupos limitados. Un paquete agrupa hoteles, traslados, tren y guías con horarios coordinados y un solo responsable; en Peru Beyond las entradas a los atractivos se pagan aparte."
 relatedTours:
   - "tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias"
   - "cusco-valle-sagrado-machu-picchu-4d-3n"
@@ -59,7 +59,7 @@ La respuesta corta: **el viaje se compone de tres bloques: el vuelo internaciona
 
 <div class="bp-steps">
   <div class="bp-step"><strong>Bloque 1 · Vuelo internacional</strong><span>Ciudad de México – Lima ida y vuelta. Es el rubro más variable: depende de la fecha, la anticipación y si incluye equipaje documentado.</span></div>
-  <div class="bp-step"><strong>Bloque 2 · Paquete terrestre en Perú</strong><span>Hoteles, traslados, tren y bus a Machu Picchu, entradas, guías y excursiones. Es el rubro que mejor se compara entre agencias.</span></div>
+  <div class="bp-step"><strong>Bloque 2 · Paquete terrestre en Perú</strong><span>Hoteles, traslados, tren y bus a Machu Picchu, guías y excursiones. Revisa si incluye entradas: en Peru Beyond se pagan aparte.</span></div>
   <div class="bp-step"><strong>Bloque 3 · Gastos personales</strong><span>Comidas no incluidas, propinas, souvenirs, taxis y extras. Lo controlas tú.</span></div>
 </div>
 
@@ -179,6 +179,6 @@ Si prefieres armarlo por tu cuenta, estos son los rubros principales y sus rango
 
 ## 7. Pide tu Cotización con Peru Beyond
 
-En **Peru Beyond** te enviamos una cotización por escrito con hoteles, tren, entradas y lo que incluye y no incluye cada servicio. Puedes partir de nuestros paquetes [Lima, Paracas, Huacachina y Machu Picchu 7 días](/es/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias/), [Cusco, Valle Sagrado y Machu Picchu 4 días](/es/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n/) o [Lima, Huacachina, Machu Picchu y Montaña Arcoíris 10 días](/es/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias/).
+En **Peru Beyond** te enviamos una cotización por escrito con hoteles, tren, lo que incluye y no incluye cada servicio y el monto de las entradas, que se pagan aparte. Puedes partir de nuestros paquetes [Lima, Paracas, Huacachina y Machu Picchu 7 días](/es/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias/), [Cusco, Valle Sagrado y Machu Picchu 4 días](/es/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n/) o [Lima, Huacachina, Machu Picchu y Montaña Arcoíris 10 días](/es/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias/).
 
 Si todavía estás comparando opciones, revisa también nuestra guía [Paquetes a Perú desde México: qué revisar antes de reservar](/es/blog/paquetes-a-peru-desde-mexico-que-revisar-antes-de-reservar/). Escríbenos por WhatsApp con tus fechas, cuántas personas viajan y tu presupuesto aproximado.

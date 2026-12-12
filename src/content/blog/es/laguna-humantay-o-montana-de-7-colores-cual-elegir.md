@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Humantay: moderada | 7 Colores: exigente por la altura"
   mejorEpoca: "Mayo a octubre (temporada seca) para ambas"
   ubicacion: "Humantay: Mollepata (Anta) | 7 Colores: Pitumarca (Canchis), Cusco"
-  precio: "Cada tour con Peru Beyond desde $28 USD (desayuno, almuerzo y entrada)"
+  precio: "Cada tour con Peru Beyond desde $28 USD (desayuno y almuerzo; entrada aparte)"
 faqs:
   - question: "¿Qué es más difícil: Humantay o la Montaña de 7 Colores?"
     answer: "La Montaña de 7 Colores es más exigente porque supera los 5,000 metros y la caminata es más larga (unos 7 km ida y vuelta con un desnivel de alrededor de 570 m). Humantay es más corta (unos 4.5 km y 300 m de desnivel), pero su subida es más empinada en un tramo corto."
@@ -176,6 +176,6 @@ Es la mejor opción si tienes al menos cinco días en Cusco. El orden importa:
 
 ## 7. Reserva con Peru Beyond
 
-En **Peru Beyond** operamos el [Tour Laguna Humantay](/es/tours/cusco/trekking-laguna-humantay-full-day/) y el [Tour Montaña de 7 Colores](/es/tours/cusco/trekking-montana-7-colores/), ambos con recojo en tu hotel, transporte, desayuno, almuerzo buffet, entrada y guía profesional. Si quieres las dos junto con Machu Picchu, revisa nuestro paquete [Cusco, Machu Picchu, Humantay y Montaña de 7 Colores 5 días](/es/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
+En **Peru Beyond** operamos el [Tour Laguna Humantay](/es/tours/cusco/trekking-laguna-humantay-full-day/) y el [Tour Montaña de 7 Colores](/es/tours/cusco/trekking-montana-7-colores/), ambos con recojo en tu hotel, transporte, desayuno, almuerzo buffet y guía profesional (la entrada se paga aparte). Si quieres las dos junto con Machu Picchu, revisa nuestro paquete [Cusco, Machu Picchu, Humantay y Montaña de 7 Colores 5 días](/es/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
 
 Escríbenos por WhatsApp con tus fechas y te decimos cuál conviene según tu itinerario.

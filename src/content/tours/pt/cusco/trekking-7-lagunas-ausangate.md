@@ -10,7 +10,6 @@ frequency: "O ano todo"
 difficulty: "Grau II, III – altitude máxima 4500 m.s.n.m."
 includes:
   - "Café da manhã e almoço buffet no caminho"
-  - "Ingressos para as lagoas e águas termais"
   - "Guia profissional em turismo"
   - "Transporte turístico de ida e volta"
 excludes:

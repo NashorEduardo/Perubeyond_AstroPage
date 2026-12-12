@@ -15,7 +15,6 @@ includes:
   - "Professional bilingual guide"
   - "Breakfast on the route"
   - "Buffet lunch"
-  - "Entrance ticket to Palcoyo Mountain"
   - "Permanent assistance during the tour"
 
 excludes:

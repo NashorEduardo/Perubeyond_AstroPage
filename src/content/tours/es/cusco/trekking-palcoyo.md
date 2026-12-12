@@ -15,7 +15,6 @@ includes:
   - "Guía profesional bilingüe"
   - "Desayuno en ruta"
   - "Almuerzo buffet"
-  - "Ingreso a la Montaña Palcoyo"
   - "Asesoramiento constante durante el tour"
 
 excludes:

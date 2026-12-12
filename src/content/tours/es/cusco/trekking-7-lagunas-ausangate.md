@@ -10,7 +10,6 @@ frequency: "Todo el año"
 difficulty: "Grado II, III – altura máxima 4500 m.s.n.m."
 includes:
   - "Desayuno y almuerzo buffet en ruta"
-  - "Ingresos a las lagunas y aguas termales"
   - "Guía profesional en turismo"
   - "Transporte turístico ida y vuelta"
 excludes:

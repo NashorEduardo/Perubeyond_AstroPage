@@ -725,7 +725,7 @@ export const blogPostsPt = {
         paragraphs: [
           'Hospedagem: de US$ 25-40 por noite em hostel central a US$ 80-150 em hotel boutique. Alimentação: de US$ 10-15 por dia comendo em mercados e menus locais a US$ 30-50 em restaurantes turísticos. Ingresso Turístico de Cusco (10 sítios): 130 soles (~US$ 35) para estrangeiros.',
           'City Tour meio período: de US$ 15-25. Vale Sagrado full day: de US$ 30-50. Trem para Machu Picchu (ida e volta): de US$ 60-140. Entrada para Machu Picchu: a partir de 152 soles (~US$ 40). Total estimado para 3 dias (orçamento médio): US$ 300-500 por pessoa, sem incluir voos.',
-          'Na Peru Beyond oferecemos pacotes de 3 dias que incluem tudo: transporte, ingressos, guia, hospedagem e atividades, otimizados para que você não perca tempo com logística e aproveite cada minuto.',
+          'Na Peru Beyond oferecemos pacotes de 3 dias com transporte, guia, hospedagem e atividades (os ingressos são pagos à parte), otimizados para que você não perca tempo com logística e aproveite cada minuto.',
         ],
         image: null,
         highlight: null,

@@ -13,7 +13,6 @@ includes:
   - "2 nights of accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish and English"
-  - "Entrance fees to the mentioned attractions"
   - "2 breakfasts"
 
 excludes:
@@ -74,7 +73,7 @@ videoUrl: "https://www.youtube.com/watch?v=HjTJtS7r8do&t=23s"
 
 faq:
   - question: "What does the Cusco 3 days / 2 nights package include?"
-    answer: "It includes 2 hotel nights in Cusco, transfers, entrance fees to tourist attractions, bilingual professional guides and 2 breakfasts."
+    answer: "It includes 2 hotel nights in Cusco, transfers, bilingual professional guides and 2 breakfasts. Entrance fees to the attractions are not included."
   - question: "Is the Machu Picchu tour included?"
     answer: "Yes, the tour includes transfer, train, bus and guided visit to Machu Picchu."
   - question: "Which attractions are visited on the City Tour?"

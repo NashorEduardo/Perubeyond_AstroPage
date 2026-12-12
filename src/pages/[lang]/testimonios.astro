@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { getGoogleReviews } from '../../lib/googleReviews';
 import Testimonials from '../../components/Testimonials.astro';
 import TripadvisorReviews from '../../components/TripadvisorReviews.astro';
 import { ui } from '../../i18n/ui';
@@ -19,7 +20,7 @@ const t = ui[lang] ?? ui.es;
 const copy = {
   es: {
     metaTitle: 'Testimonios y Reseñas de Viajeros | Peru Beyond',
-    metaDesc: 'Lee las experiencias reales de viajeros que reservaron con Peru Beyond en Cusco, Machu Picchu y todo Perú. 4.9/5 en Google con más de 190 reseñas.',
+    metaDesc: 'Lee las experiencias reales de viajeros que reservaron con Peru Beyond en Cusco, Machu Picchu y todo Perú. Reseñas reales en Google y TripAdvisor.',
     kicker: 'Reseñas verificadas',
     title1: 'Lo que dicen nuestros',
     title2: 'viajeros',
@@ -34,7 +35,7 @@ const copy = {
   },
   en: {
     metaTitle: 'Traveler Testimonials & Reviews | Peru Beyond',
-    metaDesc: 'Read real experiences from travelers who booked with Peru Beyond in Cusco, Machu Picchu and across Peru. 4.9/5 on Google with 190+ reviews.',
+    metaDesc: 'Read real experiences from travelers who booked with Peru Beyond in Cusco, Machu Picchu and across Peru. Real reviews on Google and TripAdvisor.',
     kicker: 'Verified reviews',
     title1: 'What our',
     title2: 'travelers say',
@@ -49,7 +50,7 @@ const copy = {
   },
   pt: {
     metaTitle: 'Depoimentos e Avaliações de Viajantes | Peru Beyond',
-    metaDesc: 'Leia experiências reais de viajantes que reservaram com a Peru Beyond em Cusco, Machu Picchu e em todo o Peru. 4.9/5 no Google com mais de 190 avaliações.',
+    metaDesc: 'Leia experiências reais de viajantes que reservaram com a Peru Beyond em Cusco, Machu Picchu e em todo o Peru. Avaliações reais no Google e no TripAdvisor.',
     kicker: 'Avaliações verificadas',
     title1: 'O que dizem nossos',
     title2: 'viajantes',
@@ -65,6 +66,8 @@ const copy = {
 } as const;
 
 const c = copy[lang] ?? copy.es;
+// Calificación y total reales de Google (solo si hay GOOGLE_PLACES_API_KEY).
+const google = await getGoogleReviews(lang);
 ---
 
 <Layout title={c.metaTitle} description={c.metaDesc} lang={lang}>
@@ -81,12 +84,6 @@ const c = copy[lang] ?? copy.es;
     '@type': 'TravelAgency',
     name: 'Peru Beyond',
     url: 'https://www.perubeyond.com',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '95',
-      bestRating: '5',
-    },
   })} />
 
   <Header lang={lang} />
@@ -116,17 +113,19 @@ const c = copy[lang] ?? copy.es;
           <span class="text-white/80">{c.breadcrumbSelf}</span>
         </nav>
 
-        <div class="tst-stats">
-          <div class="tst-stat">
-            <span class="tst-stat-num">4.9<span class="tst-stat-star">★</span></span>
-            <span class="tst-stat-label">{c.statRating}</span>
+        {google?.rating != null && google?.count != null && (
+          <div class="tst-stats">
+            <div class="tst-stat">
+              <span class="tst-stat-num">{google.rating.toFixed(1)}<span class="tst-stat-star">★</span></span>
+              <span class="tst-stat-label">{c.statRating}</span>
+            </div>
+            <div class="tst-stat-sep"></div>
+            <div class="tst-stat">
+              <span class="tst-stat-num">{google.count}</span>
+              <span class="tst-stat-label">{c.statReviews}</span>
+            </div>
           </div>
-          <div class="tst-stat-sep"></div>
-          <div class="tst-stat">
-            <span class="tst-stat-num">190+</span>
-            <span class="tst-stat-label">{c.statReviews}</span>
-          </div>
-        </div>
+        )}
       </div>
     </section>
 

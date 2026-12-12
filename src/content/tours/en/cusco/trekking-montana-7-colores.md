@@ -13,7 +13,6 @@ includes:
   - "Round-trip tourist transport"
   - "Breakfast en route"
   - "Buffet lunch in Cusipata"
-  - "Entrance to Rainbow Mountain"
   - "Trekking poles"
   - "Professional guide"
 excludes:

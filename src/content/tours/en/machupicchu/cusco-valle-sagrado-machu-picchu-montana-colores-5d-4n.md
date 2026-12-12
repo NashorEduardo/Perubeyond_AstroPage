@@ -13,7 +13,6 @@ includes:
   - "4 nights accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish/English"
-  - "Entrance tickets to mentioned attractions"
   - "4 breakfasts + 2 lunches"
 
 excludes:

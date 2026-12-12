@@ -13,7 +13,6 @@ includes:
   - "6 noites de hospedagem em hotéis turísticos"
   - "Traslados e transportes"
   - "Guias locais em espanhol/inglês"
-  - "Ingressos para as atrações mencionadas"
   - "6 café da manhã + 3 almoços"
   - "Ingressos de trem + ônibus a Machu Picchu"
   - "Excursão a Maras e Moray"

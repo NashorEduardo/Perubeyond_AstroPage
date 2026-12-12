@@ -13,7 +13,6 @@ includes:
   - "3 nights of accommodation in tourist hotels"
   - "Transfers and transportation"
   - "Local guides in Spanish/English"
-  - "Entrance fees to the mentioned attractions"
   - "3 breakfasts + 1 lunch"
 
 excludes:
@@ -85,7 +84,7 @@ faq:
   - question: "Is the hike to Humantay Lake difficult?"
     answer: "It is a moderate level hike, with sections at high altitude (4,200 m above sea level). It is recommended to acclimatize in Cusco beforehand."
   - question: "Does the package include entrance tickets to Machu Picchu and Humantay Lake?"
-    answer: "Yes, the package includes entrance tickets, transportation and a professional guide."
+    answer: "No. The package includes transportation and a professional guide; entrance fees to Machu Picchu and Humantay Lake are paid separately."
   - question: "What meals are included?"
     answer: "It includes daily breakfasts and one lunch during the Humantay Lake excursion."
   - question: "Is transportation to Machu Picchu included?"

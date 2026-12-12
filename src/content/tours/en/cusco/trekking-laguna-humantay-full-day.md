@@ -13,7 +13,6 @@ includes:
   - "Round-trip tourist transport"
   - "Buffet breakfast in Mollepata"
   - "Buffet lunch in Mollepata"
-  - "Entrance to Humantay Lake"
   - "Professional guide"
 excludes:
   - "Does not include entrance tickets to archaeological sites or monuments."

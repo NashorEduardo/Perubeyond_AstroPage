@@ -13,7 +13,6 @@ includes:
   - "4 noites de hospedagem em hotéis turísticos"
   - "Traslados e transportes"
   - "Guias locais em espanhol/inglês"
-  - "Ingressos para os atrativos mencionados"
   - "4 cafés da manhã + 2 almoços"
 
 excludes:

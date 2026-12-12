@@ -725,7 +725,7 @@ export const blogPostsEn = {
         paragraphs: [
           'Lodging: from $25-40 USD per night at a central hostel, up to $80-150 USD at a boutique hotel. Food: from $10-15 USD per day eating at markets and local menus, up to $30-50 USD at tourist restaurants. Cusco Tourist Ticket (10 sites): 130 soles (~$35 USD) for foreigners.',
           'Half-day City Tour: from $15-25 USD. Full-day Sacred Valley: from $30-50 USD. Round-trip train to Machu Picchu: from $60-140 USD. Machu Picchu entrance: from 152 soles (~$40 USD). Estimated total for 3 days (mid-range budget): $300-500 USD per person, not including flights.',
-          'At Peru Beyond, we offer 3-day packages that include everything: transportation, entrance fees, guide, lodging, and activities, optimized so you don\'t waste time on logistics and can enjoy every minute.',
+          'At Peru Beyond, we offer 3-day packages with transportation, guide, lodging, and activities (entrance fees are paid separately), optimized so you don\'t waste time on logistics and can enjoy every minute.',
         ],
         image: null,
         highlight: null,

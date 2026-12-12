@@ -18,7 +18,7 @@ quickStats:
   dificultad: "Humantay: moderada | Montanha Colorida: exigente pela altitude"
   mejorEpoca: "Maio a outubro (estação seca) para as duas"
   ubicacion: "Humantay: Mollepata (Anta) | Montanha Colorida: Pitumarca (Canchis), Cusco"
-  precio: "Cada passeio com a Peru Beyond a partir de $28 USD (café, almoço e entrada)"
+  precio: "Cada passeio com a Peru Beyond a partir de $28 USD (café e almoço; ingresso à parte)"
 faqs:
   - question: "Qual é mais difícil: Humantay ou a Montanha Colorida?"
     answer: "A Montanha Colorida é mais exigente porque passa dos 5.000 metros e a caminhada é mais longa (cerca de 7 km ida e volta com desnível de uns 570 m). Humantay é mais curta (cerca de 4,5 km e 300 m de desnível), mas a subida é mais íngreme num trecho curto."
@@ -176,6 +176,6 @@ A grande diferença entre as duas não é a distância, mas a **altitude**. Na M
 
 ## 7. Reserve com a Peru Beyond
 
-Na **Peru Beyond** operamos o [Passeio Laguna Humantay](/pt/tours/cusco/trekking-laguna-humantay-full-day/) e o [Passeio Montanha Colorida](/pt/tours/cusco/trekking-montana-7-colores/), ambos com busca no hotel, transporte, café da manhã, almoço bufê, entrada e guia profissional. Para fazer as duas junto com Machu Picchu, veja o nosso pacote [Cusco, Machu Picchu, Humantay e Montanha Colorida 5 dias](/pt/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
+Na **Peru Beyond** operamos o [Passeio Laguna Humantay](/pt/tours/cusco/trekking-laguna-humantay-full-day/) e o [Passeio Montanha Colorida](/pt/tours/cusco/trekking-montana-7-colores/), ambos com busca no hotel, transporte, café da manhã, almoço bufê e guia profissional (o ingresso é pago à parte). Para fazer as duas junto com Machu Picchu, veja o nosso pacote [Cusco, Machu Picchu, Humantay e Montanha Colorida 5 dias](/pt/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n/).
 
 Fale conosco pelo WhatsApp com suas datas e dizemos qual combina mais com o seu roteiro.

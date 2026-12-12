@@ -13,7 +13,6 @@ includes:
   - "Transporte turístico de ida e volta"
   - "Café da manhã buffet em Mollepata"
   - "Almoço buffet em Mollepata"
-  - "Ingressos para a Lagoa Humantay"
   - "Guia profissional"
 excludes:
   - "Não inclui ingressos para os sítios ou centros arqueológicos."
