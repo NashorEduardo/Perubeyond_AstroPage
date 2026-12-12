@@ -5,6 +5,8 @@
     { "source": "/tours/en/:slug*", "destination": "/en/tours/:slug*", "permanent": true },
     { "source": "/tours/pt/:slug*", "destination": "/pt/tours/:slug*", "permanent": true },
     { "source": "/tours/cusco", "destination": "/es/tours/cusco/", "permanent": true },
+    { "source": "/es/tours/cusco/huaypo", "destination": "/es/tours/cusco/", "permanent": true },
+    { "source": "/es/tours/cusco/huaypo/", "destination": "/es/tours/cusco/", "permanent": true },
     { "source": "/tours/machu-picchu", "destination": "/es/tours/machu-picchu/", "permanent": true },
     { "source": "/tours", "destination": "/es/tours/", "permanent": true },
     { "source": "/tours/:slug*", "destination": "/es/tours/:slug*", "permanent": true },
