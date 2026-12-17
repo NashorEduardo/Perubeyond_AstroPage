@@ -1,5 +1,7 @@
 ---
 import { tripadvisorProfile, tripadvisorReviews } from '../data/tripadvisorReviews';
+import { reviewMedia, reviewCopy } from '../data/reviewMedia';
+import ReviewMedia from './ReviewMedia.astro';
 
 interface Props {
   lang?: 'es' | 'en' | 'pt';
@@ -34,6 +36,8 @@ const copy = {
 }[lang];
 
 const hasReviews = tripadvisorReviews.length > 0;
+const rv = reviewCopy[lang];
+const items = tripadvisorReviews.map((r, i) => ({ ...r, media: reviewMedia(lang, r.text, r.place, i) }));
 const hasAggregate = tripadvisorProfile.rating != null && tripadvisorProfile.reviewCount != null;
 ---
 
@@ -86,8 +90,9 @@ const hasAggregate = tripadvisorProfile.rating != null && tripadvisorProfile.rev
 
             <div class="ta-track-outer">
               <div class="ta-track" id="taTrack">
-                {tripadvisorReviews.map((r) => (
+                {items.map((r) => (
                   <div class="ta-card">
+                    <ReviewMedia media={r.media} lang={lang} name={r.name} photos={r.photos} accent="#00aa6c" />
                     <div class="ta-card-top">
                       <div class="ta-avatar">
                         {r.avatar ? <img src={r.avatar} alt={r.name} class="ta-avatar-img" loading="lazy" decoding="async" /> : <span>{r.name.charAt(0)}</span>}
@@ -104,6 +109,9 @@ const hasAggregate = tripadvisorProfile.rating != null && tripadvisorProfile.rev
                       <span class="ta-date">{r.date}</span>
                     </div>
                     <p class="ta-text">{r.text}</p>
+                    {r.media.tourHref && (
+                      <a href={r.media.tourHref} class="ta-tour-link">{rv.viewTour} <span aria-hidden="true">→</span></a>
+                    )}
                   </div>
                 ))}
               </div>
@@ -227,12 +235,23 @@ const hasAggregate = tripadvisorProfile.rating != null && tripadvisorProfile.rev
     flex-direction: column;
     gap: 0.6rem;
     min-height: 170px;
+    overflow: hidden;
   }
+  .ta-tour-link {
+    margin-top: auto;
+    align-self: flex-end;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #0D1B2E;
+    text-decoration: none;
+    border-bottom: 2px solid #00aa6c;
+  }
+  .ta-tour-link:hover { color: #00aa6c; }
   @media (max-width: 900px) {
     .ta-card { flex: 0 0 calc(50% - .5rem); }
   }
   @media (max-width: 640px) {
-    .ta-card { flex: 0 0 90vw; }
+    .ta-card { flex: 0 0 100%; }
   }
   .ta-card-top { display: flex; align-items: center; gap: 0.7rem; }
   .ta-avatar {

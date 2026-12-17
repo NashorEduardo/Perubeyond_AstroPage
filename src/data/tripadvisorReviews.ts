@@ -1,3 +1,5 @@
+import type { PlaceKey } from './reviewMedia';
+
 export interface TripadvisorReview {
   id: string;
   name: string;
@@ -7,6 +9,10 @@ export interface TripadvisorReview {
   avatar?: string;
   country?: string;
   lang?: 'es' | 'en' | 'pt';
+  /** Destino que menciona la reseña; si falta se deduce del texto (src/data/reviewMedia.ts) */
+  place?: PlaceKey;
+  /** Fotos reales subidas por el viajero (opcional), p. ej. '/images/resenas/valentina-1.webp' */
+  photos?: string[];
 }
 
 /**
@@ -63,6 +69,7 @@ export const tripadvisorReviews: TripadvisorReview[] = [
     rating: 5,
     date: '18 de julio de 2026',
     text: 'Mi viaje fue muy bonito. Conocí lugares nuevos, disfruté de la comida y pasé un buen momento con amigos.',
+    place: 'peruBeyond',
   },
   {
     id: 'ta-005',

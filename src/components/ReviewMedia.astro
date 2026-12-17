@@ -1,0 +1,169 @@
+---
+/**
+ * Cabecera con imagen para una tarjeta de reseña + fotos opcionales del
+ * viajero. Usado por Testimonials.astro (Google) y TripadvisorReviews.astro.
+ */
+import { reviewCopy, type Lang, type ReviewMedia as Media } from '../data/reviewMedia';
+
+interface Props {
+  media: Media;
+  lang: Lang;
+  name: string;
+  photos?: string[];
+  accent?: string;
+}
+const { media, lang, name, photos = [], accent = '#C9A227' } = Astro.props;
+const t = reviewCopy[lang];
+const travelerPhotos = photos.map((p) => encodeURI(p));
+---
+
+<div class="rvm" style={`--rvm-accent:${accent}`}>
+  <button type="button" class="rvm-hero" data-rvm-src={media.img} data-rvm-caption={media.label} aria-label={media.label}>
+    <img src={media.img} alt={media.label} loading="lazy" decoding="async" width="480" height="300" />
+    <span class="rvm-chip">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      {media.label}
+    </span>
+  </button>
+</div>
+
+{travelerPhotos.length > 0 && (
+  <div class="rvm-photos" aria-label={t.travelerPhotos}>
+    <span class="rvm-photos-label">{t.travelerPhotos}</span>
+    <div class="rvm-thumbs">
+      {travelerPhotos.slice(0, 4).map((src, i) => (
+        <button type="button" class="rvm-thumb" data-rvm-src={src} data-rvm-caption={`${t.photoOf} ${name}`}>
+          <img src={src} alt={`${t.photoOf} ${name} ${i + 1}`} loading="lazy" decoding="async" />
+          {i === 3 && travelerPhotos.length > 4 && <span class="rvm-more">+{travelerPhotos.length - 4}</span>}
+        </button>
+      ))}
+    </div>
+  </div>
+)}
+
+<style>
+  .rvm { margin: -1.1rem -1.2rem 0; }
+  .rvm-hero {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border: 0;
+    padding: 0;
+    cursor: zoom-in;
+    overflow: hidden;
+    border-radius: 12px 12px 0 0;
+    background: #e9ecef;
+  }
+  .rvm-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+  }
+  .rvm-hero:hover img { transform: scale(1.05); }
+  .rvm-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(13,27,46,.55) 0%, rgba(13,27,46,0) 45%);
+    pointer-events: none;
+  }
+  .rvm-chip {
+    position: absolute;
+    left: .7rem;
+    bottom: .65rem;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    max-width: calc(100% - 1.4rem);
+    padding: .28rem .65rem .28rem .5rem;
+    border-radius: 9999px;
+    background: rgba(255,255,255,.94);
+    color: #0D1B2E;
+    font-size: .72rem;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-shadow: 0 2px 8px rgba(0,0,0,.18);
+  }
+  .rvm-chip svg { width: 13px; height: 13px; fill: var(--rvm-accent); flex-shrink: 0; }
+
+  .rvm-photos { display: flex; flex-direction: column; gap: .35rem; }
+  .rvm-photos-label { font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #888; }
+  .rvm-thumbs { display: flex; gap: .4rem; }
+  .rvm-thumb {
+    position: relative;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: zoom-in;
+    background: #e9ecef;
+  }
+  .rvm-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .rvm-more {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(13,27,46,.6); color: #fff; font-weight: 700; font-size: .85rem;
+  }
+</style>
+
+<script is:inline define:vars={{ closeLabel: t.close }}>
+  (function () {
+    if (window.__pbReviewLightbox) return;
+    window.__pbReviewLightbox = true;
+
+    var box, img, cap;
+    function build() {
+      box = document.createElement('div');
+      box.className = 'rvm-lightbox';
+      box.setAttribute('role', 'dialog');
+      box.setAttribute('aria-modal', 'true');
+      box.innerHTML =
+        '<button type="button" class="rvm-lb-close" aria-label="' + closeLabel + '">&times;</button>' +
+        '<figure class="rvm-lb-fig"><img alt="" /><figcaption></figcaption></figure>';
+      img = box.querySelector('img');
+      cap = box.querySelector('figcaption');
+      box.addEventListener('click', function (e) {
+        if (e.target === box || e.target.classList.contains('rvm-lb-close')) close();
+      });
+      var css = document.createElement('style');
+      css.textContent =
+        '.rvm-lightbox{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:1.5rem;background:rgba(8,15,26,.88);backdrop-filter:blur(3px)}' +
+        '.rvm-lightbox.is-open{display:flex}' +
+        '.rvm-lb-fig{margin:0;max-width:min(1100px,100%);display:flex;flex-direction:column;align-items:center;gap:.75rem}' +
+        '.rvm-lb-fig img{max-width:100%;max-height:80vh;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.5);object-fit:contain}' +
+        '.rvm-lb-fig figcaption{color:#fff;font-weight:600;font-size:.95rem;text-align:center}' +
+        '.rvm-lb-close{position:absolute;top:1rem;right:1.25rem;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:2rem;line-height:1;cursor:pointer}' +
+        '.rvm-lb-close:hover{background:rgba(255,255,255,.3)}';
+      document.head.appendChild(css);
+      document.body.appendChild(box);
+    }
+    function open(src, caption) {
+      if (!box) build();
+      img.src = src;
+      img.alt = caption || '';
+      cap.textContent = caption || '';
+      box.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      box.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-rvm-src]');
+      if (!t) return;
+      e.preventDefault();
+      open(t.getAttribute('data-rvm-src'), t.getAttribute('data-rvm-caption'));
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && box && box.classList.contains('is-open')) close();
+    });
+  })();
+</script>

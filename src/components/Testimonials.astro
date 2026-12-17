@@ -4,18 +4,23 @@ interface Props {
   showPageLink?: boolean;
 }
 import { getGoogleReviews, GOOGLE_REVIEWS_URL, GOOGLE_WRITE_REVIEW_URL } from '../lib/googleReviews';
+import { reviewMedia, reviewCopy, type PlaceKey } from '../data/reviewMedia';
+import ReviewMedia from './ReviewMedia.astro';
 
 const { lang = 'es', showPageLink = true } = Astro.props;
 
 // Respaldo: reseñas publicadas en Google por viajeros de Peru Beyond.
 // Solo se usan si no hay GOOGLE_PLACES_API_KEY o si Google no responde.
-const fallbackReviews = [
+// `place`: foto del destino que menciona la reseña (ver src/data/reviewMedia.ts).
+// `photos`: fotos reales que subió el viajero (opcional, en public/images/resenas/).
+const fallbackReviews: { name: string; initials: string; color: string; text: string; photo: string | null; place?: PlaceKey; photos?: string[] }[] = [
   {
     name: 'Jhadira Ccahuana',
     initials: 'JC',
     color: '#8B7355',
     text: 'Para mi viaje a Sillustani, en Puno, elegí Peru Beyond y fue mi mejor decisión. Tienen un servicio excelente y transmiten mucha confianza con su trato cálido y amable.',
     photo: null,
+    place: 'sillustani',
   },
   {
     name: 'Tony MCh',
@@ -23,6 +28,7 @@ const fallbackReviews = [
     color: '#1A5276',
     text: '¡Excelente experiencia con Peru Beyond! Viajé con ellos por Cusco y fue una de las mejores decisiones que tomé. Desde el primer contacto todo estuvo muy bien organizado.',
     photo: null,
+    place: 'cusco',
   },
   {
     name: 'José PC',
@@ -30,6 +36,7 @@ const fallbackReviews = [
     color: '#2E7D6B',
     text: 'Tuve una excelente experiencia con Peru Beyond en mi viaje a Arequipa. La agencia organizó todo de forma muy profesional: visitamos la Plaza de Armas, el Mirador de Yanahuara y los principales atractivos de la ciudad.',
     photo: null,
+    place: 'arequipa',
   },
   {
     name: 'Milton Caceres Quispe',
@@ -37,6 +44,7 @@ const fallbackReviews = [
     color: '#C0392B',
     text: 'Mi experiencia con Peru Beyond en el tour a las Salineras de Maras fue excepcional. Cuidaron cada detalle, desde la reserva hasta el final de la actividad, con un servicio amable y claro. El guía conocía muy bien la zona.',
     photo: null,
+    place: 'maras',
   },
   {
     name: 'Williams Morocco Gutierrez',
@@ -44,6 +52,7 @@ const fallbackReviews = [
     color: '#6C3483',
     text: '¡Un viaje absolutamente inolvidable con Peru Beyond a las Salineras de Maras! El equipo manejó cada detalle del tour a la perfección, desde la reserva hasta el retorno, siempre con un trato cálido y claro.',
     photo: null,
+    place: 'maras',
   },
   {
     name: 'Maria Camila Pancca Huaman',
@@ -51,6 +60,7 @@ const fallbackReviews = [
     color: '#5B8A6F',
     text: 'Tuve una experiencia muy agradable con Peru Beyond en mi viaje a Cusco. El servicio fue puntual y con un alto nivel de profesionalismo. Visitamos lugares increíbles como Sacsayhuamán, Qorikancha y la encantadora Plaza de Armas.',
     photo: null,
+    place: 'cityTour',
   },
   {
     name: 'Jhoans Yampier Quispe Mamani',
@@ -58,6 +68,7 @@ const fallbackReviews = [
     color: '#A9762C',
     text: 'Peru Beyond me dio una experiencia de viaje maravillosa. Desde el inicio, el equipo me hizo sentir bienvenido y bien atendido. El personal fue muy amable, profesional y siempre dispuesto a ayudar.',
     photo: null,
+    place: 'peruBeyond',
   },
 ];
 
@@ -75,8 +86,11 @@ const reviews = live && live.reviews.length > 0
       text: r.text,
       photo: r.photo,
       rating: Math.round(r.rating) || 5,
+      media: reviewMedia(lang, r.text, undefined, i),
+      photos: [] as string[],
     }))
-  : fallbackReviews.map((r) => ({ ...r, time: '', rating: 5 }));
+  : fallbackReviews.map((r, i) => ({ ...r, time: '', rating: 5, media: reviewMedia(lang, r.text, r.place, i), photos: r.photos ?? [] }));
+const rv = reviewCopy[lang];
 
 const countLabel = {
   es: (n: number) => `${n} reseñas en Google`,
@@ -117,7 +131,7 @@ const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
           class="grev-write-btn"
           data-i18n="test.write"
         >
-          Escribe una reseña
+          {{ es: 'Escribe una reseña', en: 'Write a review', pt: 'Escreva uma avaliação' }[lang]}
         </a>
       </div>
 
@@ -131,6 +145,7 @@ const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
           <div class="grev-track" id="grevTrack">
             {reviews.map((r) => (
               <div class="grev-card">
+                <ReviewMedia media={r.media} lang={lang} name={r.name} photos={r.photos} accent="#4285F4" />
                 <div class="grev-card-top">
                   <div class="grev-avatar" style={`background:${r.color}`}>
                     {r.photo
@@ -160,9 +175,14 @@ const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
                 <p class="grev-text" data-full={r.text}>
                   {r.text.length > 130 ? r.text.slice(0, 130) + '…' : r.text}
                 </p>
-                {r.text.length > 130 && (
-                  <button class="grev-readmore" data-i18n="test.read_more">Leer más</button>
-                )}
+                <div class="grev-card-foot">
+                  {r.text.length > 130 ? (
+                    <button class="grev-readmore" data-i18n="test.read_more">{{ es: 'Leer más', en: 'Read more', pt: 'Ler mais' }[lang]}</button>
+                  ) : <span />}
+                  {r.media.tourHref && (
+                    <a href={r.media.tourHref} class="grev-tour-link">{rv.viewTour} <span aria-hidden="true">→</span></a>
+                  )}
+                </div>
               </div>
             ))}
           </div>
@@ -307,7 +327,24 @@ const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
   flex-direction: column;
   gap: .6rem;
   min-height: 200px;
+  overflow: hidden;
 }
+.grev-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: auto;
+}
+.grev-tour-link {
+  font-size: .78rem;
+  font-weight: 700;
+  color: #0D1B2E;
+  text-decoration: none;
+  border-bottom: 2px solid #C9A227;
+  white-space: nowrap;
+}
+.grev-tour-link:hover { color: #C9A227; }
 .grev-card-top {
   display: flex;
   align-items: center;
@@ -425,7 +462,8 @@ const ratingText = live?.rating != null ? live.rating.toFixed(1) : null;
     padding: 1.5rem 1rem;
   }
   .grev-left { width: 100%; }
-  .grev-card { flex: 0 0 90vw; }
+  .grev-carousel-wrap { width: 100%; }
+  .grev-card { flex: 0 0 100%; }
 }
 </style>
 

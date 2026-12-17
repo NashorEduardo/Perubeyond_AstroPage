@@ -158,6 +158,8 @@ export const ui = {
     'test.error':           'No se pudieron cargar las reseñas en este momento.',
     'test.see_all':         'Ver todas las reseñas en Google',
     'test.see_page':        'Ver página de testimonios',
+    'test.write':           'Escribe una reseña',
+    'test.read_more':       'Leer más',
     // ── Blog ─────────────────────────────────────────
     'blog.badge':           'Perú Beyond',
     'blog.title':           'Blog de Viajes',
@@ -370,6 +372,8 @@ export const ui = {
     'test.error':           'Reviews could not be loaded at this time.',
     'test.see_all':         'See all reviews on Google',
     'test.see_page':        'See testimonials page',
+    'test.write':           'Write a review',
+    'test.read_more':       'Read more',
     // ── Blog ─────────────────────────────────────────
     'blog.badge':           'Perú Beyond',
     'blog.title':           'Travel Blog',
@@ -582,6 +586,8 @@ export const ui = {
     'test.error':           'As avaliações não puderam ser carregadas no momento.',
     'test.see_all':         'Ver todas as avaliações no Google',
     'test.see_page':        'Ver página de depoimentos',
+    'test.write':           'Escreva uma avaliação',
+    'test.read_more':       'Ler mais',
     // ── Blog ─────────────────────────────────────────
     'blog.badge':           'Perú Beyond',
     'blog.title':           'Blog de Viagens',
