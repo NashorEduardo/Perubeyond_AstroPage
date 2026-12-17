@@ -37,6 +37,31 @@
     { "source": "/faq", "destination": "/es/faq/", "permanent": true },
     { "source": "/galeria", "destination": "/es/galeria/", "permanent": true },
     { "source": "/sobre-nosotros", "destination": "/es/sobre-nosotros/", "permanent": true },
-    { "source": "/terminos", "destination": "/es/terminos/", "permanent": true }
+    { "source": "/terminos", "destination": "/es/terminos/", "permanent": true },
+
+    { "source": "/:lang(es|en|pt)/tours/peru", "destination": "/:lang/tours/", "permanent": true },
+    { "source": "/:lang(es|en|pt)/tours/machupicchu", "destination": "/:lang/tours/machu-picchu/", "permanent": true },
+    { "source": "/laguna-humantay-el-tesoro-turquesa-del-cusco", "destination": "/es/blog/laguna-humantay-todo-lo-que-tienes-que-saber/", "permanent": true },
+    { "source": "/es/laguna-humantay-el-tesoro-turquesa-del-cusco", "destination": "/es/blog/laguna-humantay-todo-lo-que-tienes-que-saber/", "permanent": true },
+    { "source": "/maras-moray-salineras-cusco", "destination": "/es/blog/maras-moray-salineras/", "permanent": true },
+    { "source": "/pikillaqta-cusco", "destination": "/es/blog/pikillaqta/", "permanent": true },
+    { "source": "/machu-picchu-la-maravilla-del-mundo-inca", "destination": "/es/blog/machu-picchu/", "permanent": true },
+    { "source": "/descubre-el-valle-sagrado-ruinas-y-espiritu-inca/:path*", "destination": "/es/blog/valle-sagrado/", "permanent": true },
+    { "source": "/:lang(es)?/sacsayhuaman-cusco/:path*", "destination": "/es/blog/sacsayhuaman/", "permanent": true },
+    { "source": "/tour/tour-trekking-a-la-laguna-humantay-full-day", "destination": "/es/tours/cusco/trekking-laguna-humantay-full-day/", "permanent": true },
+    { "source": "/tour/cusco-super-valle-sagrado-con-chinchero-maras-moray-urubamba-ollantaytambo-y-pisac-full-day", "destination": "/es/tours/cusco/super-valle-sagrado/", "permanent": true },
+    { "source": "/tour/tour-valle-sur-cusco-tipon-pikillacta-y-andahuaylillas", "destination": "/es/tours/cusco/valle-sur-cusco-tour/", "permanent": true },
+    { "source": "/tour/cusco-maras-moray-y-centro-textil-en-chinchero-medio-dia/:path*", "destination": "/es/tours/cusco/maras-moray-salineras-tour/", "permanent": true },
+    { "source": "/tour/cusco-machu-picchu-montana-de-colores-4-dias-3-noches-2", "destination": "/es/tours/machupicchu/cusco-machu-picchu-montana-colores-4d-3n/", "permanent": true },
+    { "source": "/tour/cusco-valle-sagrado-machu-picchu-montana-de-colores-5-dias-4-noches", "destination": "/es/tours/machupicchu/cusco-valle-sagrado-machu-picchu-montana-colores-5d-4n/", "permanent": true },
+    { "source": "/tour/cusco-machu-picchu-laguna-humantay-y-montana-de-colores-6-dias-5-noches", "destination": "/es/tours/machupicchu/cusco-machu-picchu-montana-colores-6d-5n/", "permanent": true },
+    { "source": "/tour/cusco-machu-picchu-valle-sagrado-humantay-5-dias-4-noches-2", "destination": "/es/tours/machupicchu/cusco-valle-sagrado-machu-picchu-humantay-5d-4n/", "permanent": true },
+    { "source": "/tour/:path*", "destination": "/es/tours/", "permanent": true },
+    { "source": "/tour-type/:path*", "destination": "/es/tours/", "permanent": true },
+    { "source": "/tours-en-machu-picchu", "destination": "/es/tours/machu-picchu/", "permanent": true },
+    { "source": "/tours-en-peru-2", "destination": "/es/tours/", "permanent": true },
+    { "source": "/nosotros", "destination": "/es/sobre-nosotros/", "permanent": true },
+    { "source": "/nuestro-equipo", "destination": "/es/equipo/", "permanent": true },
+    { "source": "/tour-guide", "destination": "/es/equipo/", "permanent": true }
   ]
 }
