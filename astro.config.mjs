@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
+import indexNow from './scripts/indexnow.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -87,6 +88,8 @@ export default defineConfig({
         return item;
       },
     }),
+    // Va después de sitemap(): lee el sitemap ya generado y avisa a los buscadores.
+    indexNow({ site: SITE_URL }),
   ],
   site: SITE_URL,
   // Todas las URLs terminan en "/": una sola versión de cada página para Google.
