@@ -3,8 +3,8 @@
 // src/pages/[lang]/blog/[slug].astro (mismo contenido, sin cambios).
 export const blogPostsEs = {
   'sacsayhuaman': {
-    title: 'Sacsayhuamán, donde las piedras cuentan historias',
-    description: 'Sacsayhuamán: historia de la fortaleza inca de muros gigantes, qué ver, cómo llegar desde Cusco y su papel en la fiesta del Inti Raymi.',
+    title: 'Sacsayhuamán: historia, piedras gigantes y cómo visitarlo desde Cusco',
+    description: 'Sacsayhuamán, la fortaleza inca sobre Cusco con piedras de más de 100 toneladas: historia, qué ver, cómo llegar desde la ciudad y su papel en el Inti Raymi.',
     date: '27 de Agosto, 2025',
     readTime: '4 Min de lectura',
     views: '320',
@@ -348,8 +348,8 @@ export const blogPostsEs = {
   },
 
   'inti-raymi': {
-    title: 'Inti Raymi: La Fiesta del Sol en el Cusco',
-    description: 'Inti Raymi, la Fiesta del Sol en Cusco: historia, escenarios, cómo conseguir entradas y consejos para vivir el 24 de junio.',
+    title: 'Inti Raymi 2027: fecha, qué significa y cómo vivir la Fiesta del Sol en Cusco',
+    description: 'El Inti Raymi 2027 es el jueves 24 de junio en Cusco. Qué significa, en qué consiste la Fiesta del Sol, sus escenarios, entradas y consejos para vivirla.',
     date: '14 de Junio, 2026',
     readTime: '6 Min de lectura',
     views: '0',
@@ -402,7 +402,7 @@ export const blogPostsEs = {
         heading: '¿Cuándo se celebra el Inti Raymi?',
         paragraphs: [
           'La fiesta del Inti Raymi se celebra cada 24 de junio. Este día no solo representa la celebración al sol, sino que también es el Día del Cusco, y durante todo el mes se realizan múltiples presentaciones, especialmente en el día central, el 24 de junio, con la representación del Inti Raymi, donde cientos se preparan para mostrar su mejor presentación artística.',
-          'Este 2026, la celebración del Inti Raymi se realizará, al igual que cada año, el 24 de junio, con música, danzas típicas y una teatralización inolvidable.',
+          'En 2027, la celebración del Inti Raymi se realizará, como cada año, el 24 de junio (cae jueves), con música, danzas típicas y una teatralización inolvidable.',
         ],
         image: '/images/PeruBeyond/qoya-inti-raymi.webp',
         imageCaption: 'La Qoya, esposa del Inca, encabeza la procesión del Inti Raymi en la Plaza de Armas del Cusco.',
@@ -754,8 +754,8 @@ export const blogPostsEs = {
   },
 
   'mejor-epoca-machu-picchu': {
-    title: 'Mejor época para visitar Machu Picchu: guía mes a mes 2026',
-    description: '¿Cuándo ir a Machu Picchu? Clima mes a mes, temporada seca y de lluvias, afluencia y consejos para elegir la mejor fecha de tu visita.',
+    title: 'Mejor época para ir a Machu Picchu en 2027: guía mes a mes',
+    description: '¿Cuál es la mejor época para ir a Machu Picchu? Mayo y junio: cielo despejado, paisajes verdes y menos gente que en julio. Clima mes a mes y cuándo evitar.',
     date: '18 de Junio, 2026',
     readTime: '6 Min de lectura',
     views: '0',
@@ -831,8 +831,8 @@ export const blogPostsEs = {
   },
 
   'gastronomia-cusquena': {
-    title: 'Gastronomía cusqueña: 10 platos que no puedes perderte en Cusco',
-    description: 'Gastronomía cusqueña: 10 platos típicos que debes probar en Cusco, qué llevan y dónde encontrarlos, del chiri uchu al cuy al horno.',
+    title: 'Comida cusqueña: 10 platos típicos de Cusco que debes probar',
+    description: 'Comida típica cusqueña: cuy al horno, chiri uchu, adobo, rocoto relleno y más. Qué lleva cada plato, cuándo se come y dónde probarlo en Cusco.',
     date: '17 de Junio, 2026',
     readTime: '6 Min de lectura',
     views: '0',

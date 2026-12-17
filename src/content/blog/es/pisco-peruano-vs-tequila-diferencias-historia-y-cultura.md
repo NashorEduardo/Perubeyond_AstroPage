@@ -1,6 +1,6 @@
 ---
-title: "Pisco Peruano vs. Tequila: Diferencias, Historia y Cultura de Dos Bebidas Emblemáticas"
-description: "Pisco peruano vs tequila: compara materia prima (uva y agave azul), destilación, denominaciones de origen, tipos, cócteles, maridajes y la Ruta del Pisco."
+title: "Pisco vs Tequila: Diferencias, Sabor, Historia y Cuál Elegir"
+description: "Pisco vs tequila: uno nace de la uva y el otro del agave azul. Compara sabor, elaboración, tipos, cócteles (pisco sour vs margarita) y descubre cuál elegir."
 targetKeyword: "pisco peruano vs tequila"
 pubDate: "22 de Noviembre, 2026"
 date: "22 de Noviembre, 2026"

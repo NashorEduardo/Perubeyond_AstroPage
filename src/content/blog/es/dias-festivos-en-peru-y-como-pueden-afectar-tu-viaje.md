@@ -1,6 +1,6 @@
 ---
-title: "¿Cuáles son los Días Festivos en Perú y Cómo Pueden Afectar tu Viaje?"
-description: "Calendario de festivos en Perú 2026-2027: feriados nacionales, fiestas del Cusco y cómo afectan entradas a Machu Picchu, trenes, hoteles y precios. Planifica."
+title: "Feriados en Perú 2027: Cuántos Hay, Calendario y Cómo Afectan tu Viaje"
+description: "¿Cuántos feriados hay en Perú? 16 feriados nacionales. Calendario 2026-2027, fiestas del Cusco y cómo afectan Machu Picchu, trenes, hoteles y precios."
 targetKeyword: "festivos en Perú"
 pubDate: "22 de Noviembre, 2026"
 date: "22 de Noviembre, 2026"
