@@ -3,6 +3,7 @@
 export const blogPostsPt = {
   'sacsayhuaman': {
     title: 'Sacsayhuamán, onde as pedras contam histórias',
+    description: 'Sacsayhuamán: história da fortaleza inca de muros gigantes, o que ver, como chegar de Cusco e seu papel na festa do Inti Raymi.',
     date: '27 de agosto de 2025',
     readTime: '4 Min de leitura',
     views: '320',
@@ -73,6 +74,7 @@ export const blogPostsPt = {
 
   'machu-picchu': {
     title: 'Machu Picchu: A Maravilha do Mundo Inca',
+    description: 'Guia para visitar Machu Picchu: como chegar de Cusco, circuitos, melhor horário e dicas práticas para aproveitar a maravilha inca sem imprevistos.',
     date: '10 de outubro de 2025',
     readTime: '5 Min de leitura',
     views: '301',
@@ -145,6 +147,7 @@ export const blogPostsPt = {
 
   'valle-sagrado': {
     title: 'Descubra o Vale Sagrado: Ruínas e Espírito Inca',
+    description: 'Vale Sagrado dos Incas: Pisac, Ollantaytambo, Chinchero, Moray e Maras. O que ver, como percorrê-lo e dicas para a sua visita saindo de Cusco.',
     date: '11 de setembro de 2025',
     readTime: '4 Min de leitura',
     views: '294',
@@ -211,6 +214,7 @@ export const blogPostsPt = {
 
   'maras-moray-salineras': {
     title: 'Maras, Moray e as Salineras: três joias que revelam a sabedoria do Vale Sagrado',
+    description: 'Maras, Moray e as salinas: o que ver nesta rota do Vale Sagrado, ingressos, horários e como visitar em meio dia saindo de Cusco.',
     date: '14 de abril de 2026',
     readTime: '4 Min de leitura',
     views: '160',
@@ -271,6 +275,7 @@ export const blogPostsPt = {
 
   'pikillaqta': {
     title: 'Pikillaqta, o sítio que revela o Cusco anterior aos Incas',
+    description: 'Pikillaqta, a cidade da cultura Wari no Vale Sul de Cusco: história, o que ver, como chegar e como combinar com Tipón e Andahuaylillas.',
     date: '14 de abril de 2026',
     readTime: '4 Min de leitura',
     views: '122',
@@ -343,6 +348,7 @@ export const blogPostsPt = {
 
   'inti-raymi': {
     title: 'Inti Raymi: A Festa do Sol em Cusco',
+    description: 'Inti Raymi, a Festa do Sol em Cusco: história, cenários, como conseguir ingressos e dicas para viver o 24 de junho.',
     date: '14 de junho de 2026',
     readTime: '6 Min de leitura',
     views: '0',
@@ -426,6 +432,7 @@ export const blogPostsPt = {
 
   'corpus-christi-cusqueno': {
     title: 'Corpus Christi Cusquenho: A Festa dos Santos que Veste Cusco de Ouro',
+    description: 'Corpus Christi em Cusco: história, procissão dos santos, data, pratos típicos como o chiriuchu e dicas para viver essa grande festa.',
     date: '7 de junho de 2026',
     readTime: '5 Min de leitura',
     views: '0',
@@ -499,6 +506,7 @@ export const blogPostsPt = {
 
   'mal-de-altura-cusco': {
     title: 'Mal de altitude em Cusco: como se preparar e preveni-lo em 2026',
+    description: 'Mal de altitude em Cusco: sintomas, como prevenir, aclimatação, chá de coca e o que fazer se ele aparecer. Dicas para aproveitar a viagem.',
     date: '21 de junho de 2026',
     readTime: '6 Min de leitura',
     views: '0',
@@ -582,6 +590,7 @@ export const blogPostsPt = {
 
   'camino-inca-vs-salkantay': {
     title: 'Caminho Inca vs Salkantay Trek: qual escolher em 2026',
+    description: 'Trilha Inca ou Salkantay: comparamos distância, dificuldade, altitude, permissões e paisagens para ajudar você a escolher o melhor trekking.',
     date: '20 de junho de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -667,6 +676,7 @@ export const blogPostsPt = {
 
   'que-hacer-en-cusco-3-dias': {
     title: 'O que fazer em Cusco em 3 dias: roteiro completo 2026',
+    description: 'Roteiro de 3 dias em Cusco: city tour, Vale Sagrado e Machu Picchu, com dicas de aclimatação e como organizar cada dia.',
     date: '19 de junho de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -744,6 +754,7 @@ export const blogPostsPt = {
 
   'mejor-epoca-machu-picchu': {
     title: 'Melhor época para visitar Machu Picchu: guia mês a mês 2026',
+    description: 'Quando ir a Machu Picchu? Clima mês a mês, estação seca e chuvosa, movimento e dicas para escolher a melhor data da sua visita.',
     date: '18 de junho de 2026',
     readTime: '6 Min de leitura',
     views: '0',
@@ -820,6 +831,7 @@ export const blogPostsPt = {
 
   'gastronomia-cusquena': {
     title: 'Gastronomia cusquenha: 10 pratos que você não pode perder em Cusco',
+    description: 'Gastronomia cusquenha: 10 pratos típicos que você deve provar em Cusco, o que levam e onde encontrá-los, do chiri uchu ao cuy assado.',
     date: '17 de junho de 2026',
     readTime: '6 Min de leitura',
     views: '0',
@@ -911,6 +923,7 @@ export const blogPostsPt = {
   },
   'choquequirao-trek': {
     title: 'Choquequirao Trek: guia completo da "irmã" perdida de Machu Picchu',
+    description: 'Trekking a Choquequirao, a "irmã" de Machu Picchu: rota, dias, dificuldade, melhor época e o que levar para esta aventura em Cusco.',
     date: '24 de outubro de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -987,6 +1000,7 @@ export const blogPostsPt = {
   },
   'machu-picchu-con-ninos': {
     title: 'Visitar Machu Picchu com crianças: dicas para viajar em família',
+    description: 'Dicas para visitar Machu Picchu com crianças: melhor circuito, altitude, descontos, o que levar e como organizar uma viagem em família sem estresse.',
     date: '14 de novembro de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -1061,6 +1075,7 @@ export const blogPostsPt = {
 
   'errores-visitar-machu-picchu': {
     title: '10 erros que você deve evitar ao planejar sua visita a Machu Picchu',
+    description: 'Os 10 erros mais comuns ao visitar Machu Picchu: ingressos, horários de trem, documentos, altitude e bagagem. Saiba como evitá-los antes da viagem.',
     date: '14 de novembro de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -1133,6 +1148,7 @@ export const blogPostsPt = {
 
   'que-hacer-en-cusco-5-dias': {
     title: 'Cusco em 5 dias: roteiro para conhecer Machu Picchu e outros atrativos',
+    description: 'Roteiro de 5 dias em Cusco: Machu Picchu, Vale Sagrado, Montanha Colorida e mais, numa ordem pensada para uma boa aclimatação.',
     date: '14 de novembro de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -1203,6 +1219,7 @@ export const blogPostsPt = {
 
   'moray-cusco': {
     title: 'Moray, Cusco: história e segredos de seus misteriosos terraços circulares',
+    description: 'Moray, o laboratório agrícola inca: história dos terraços circulares, como chegar de Cusco e como combinar com as Salinas de Maras.',
     date: '14 de novembro de 2026',
     readTime: '7 Min de leitura',
     views: '0',
@@ -1275,6 +1292,7 @@ export const blogPostsPt = {
 
   'vinicunca-vs-palcoyo': {
     title: 'Vinicunca vs. Palcoyo: qual Montanha de Cores é melhor visitar?',
+    description: 'Vinicunca ou Palcoyo: comparamos altitude, dificuldade, distância, movimento e paisagem para você escolher a montanha colorida ideal.',
     date: '14 de novembro de 2026',
     readTime: '7 Min de leitura',
     views: '0',

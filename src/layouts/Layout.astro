@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { ui } from '../i18n/ui';
+import { fitMeta } from '../lib/seo';
 
 export interface Props {
   title?: string;
@@ -24,7 +25,9 @@ const {
   nofollow = false,
 } = Astro.props;
 
-const robotsContent = `${noindex ? 'noindex' : 'index'}, ${nofollow ? 'nofollow' : 'follow'}`;
+// Meta descripción ajustada al largo que Google muestra completo.
+const metaDescription = fitMeta(description);
+const robotsContent =`${noindex ? 'noindex' : 'index'}, ${nofollow ? 'nofollow' : 'follow'}`;
 
 const siteBase = Astro.site ?? new URL('https://www.perubeyond.com');
 const canonicalURL = new URL(Astro.url.pathname, siteBase);
@@ -54,20 +57,20 @@ const htmlLang = lang === 'pt' ? 'pt-BR' : lang;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <meta name="robots" content={robotsContent} />
     <link rel="canonical" href={canonicalURL} />
     <title>{title}</title>
     <!-- Open Graph -->
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:image" content={ogImageAbs} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Peru Beyond" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={ogImageAbs} />
     <!-- Google Tag Manager -->
     <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-NLNTJVJZ"></script>
