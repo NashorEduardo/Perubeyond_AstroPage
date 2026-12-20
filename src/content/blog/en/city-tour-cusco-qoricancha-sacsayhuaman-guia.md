@@ -103,7 +103,7 @@ The tour continues along the road that climbs north of the city, with three more
   <div class="bp-step"><strong>Tambomachay · The "Inca baths"</strong><span>Finely built water fountains and channels that still work today. A site dedicated to the worship of water.</span></div>
 </div>
 
-> **📌 Key Fact:** The four archaeological sites on the tour (Sacsayhuamán, Q'enqo, Puka Pukara and Tambomachay) are visited with the Cusco Tourist Ticket. The Qoricancha has a separate entrance fee. Neither is included in the tour price.
+> **📌 Key Fact:** The four archaeological sites on the tour (Sacsayhuamán, Q'enqo, Puka Pukara and Tambomachay) are visited with the Cusco Tourist Ticket. The Qoricancha has a separate entrance fee. Neither is included in the tour price. Check prices and circuits in our [Cusco Tourist Ticket guide](/en/blog/boleto-turistico-del-cusco-guia-completa/).
 
 <div class="blog-img-grid">
   <figure>

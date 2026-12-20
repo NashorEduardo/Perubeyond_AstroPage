@@ -134,6 +134,8 @@ Para planejar sua viagem com facilidade, confira esta visão geral do clima, do 
 
 ## 3. Estação Seca vs. Estação Chuvosa nos Andes
 
+> **💡 Dica Peru Beyond:** Vai viajar entre novembro e março? Leia nosso guia sobre [Cusco na estação chuvosa: o que esperar](/pt/blog/cusco-en-temporada-de-lluvias-que-esperar/).
+
 ### Estação Seca (Maio a Outubro) — A Favorita dos Viajantes
 - **Pontos Positivos:** Céu limpo e zero probabilidade de chuva estragar suas fotos em Machu Picchu ou na Montanha Colorida.
 - **Pontos Negativos:** Alta temporada com cidades e trens mais cheios; exige comprar ingressos com 3 a 5 meses de antecedência.

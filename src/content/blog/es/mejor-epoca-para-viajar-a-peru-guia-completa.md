@@ -145,6 +145,8 @@ Para entender el clima en Perú, primero hay que distinguir sus tres grandes reg
 
 ## 3. Temporada Seca vs. Temporada de Lluvias en Cusco y Machu Picchu
 
+> **💡 Tip Peru Beyond:** ¿Viajas entre noviembre y marzo? Lee nuestra guía de [Cusco en temporada de lluvias: qué esperar](/es/blog/cusco-en-temporada-de-lluvias-que-esperar/).
+
 Si tu viaje tiene como objetivo central visitar **Machu Picchu, el Valle Sagrado y la Montaña de 7 Colores**, debes considerar detalladamente estas dos grandes etapas del año:
 
 ### Temporada Seca (Mayo a Octubre) — El Favorito de los Trekkers

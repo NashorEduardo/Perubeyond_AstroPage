@@ -128,6 +128,11 @@ export const featuredSlug = 'paquetes-a-peru-desde-mexico-que-revisar-antes-de-r
 
 // Orden de aparición en el listado (debajo del destacado).
 const gridOrder = [
+  'boleto-turistico-del-cusco-guia-completa',
+  'cusco-en-temporada-de-lluvias-que-esperar',
+  'paracas-y-huacachina-guia-completa',
+  'lago-titicaca-uros-y-sillustani-guia',
+  'que-hacer-en-lima-en-1-o-2-dias',
   'itinerario-7-dias-en-peru',
   'machu-picchu-en-1-dia-o-2-dias-que-conviene',
   'huayna-picchu-o-montana-machu-picchu',

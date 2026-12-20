@@ -139,6 +139,8 @@ To help you choose the best timing for your adventure, here is an executive over
 
 ## 3. Dry Season vs. Rainy Season in Cusco & Machu Picchu
 
+> **💡 Peru Beyond Tip:** Traveling between November and March? Read our guide to [Cusco in the rainy season: what to expect](/en/blog/cusco-en-temporada-de-lluvias-que-esperar/).
+
 ### Dry Season (May to October) — The Hiker's Paradise
 - **Advantages:** Pristine skies with minimal risk of rain interrupting photography. Perfect for multi-day treks like the Classic Inca Trail, Salkantay Trek, and Huayna Picchu climb.
 - **Drawbacks:** Heightened tourist crowds; requires booking circuit tickets, trains, and boutique hotels 3 to 5 months in advance.

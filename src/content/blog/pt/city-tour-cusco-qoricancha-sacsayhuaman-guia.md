@@ -103,7 +103,7 @@ O passeio continua pela estrada que sobe ao norte da cidade, com mais três para
   <div class="bp-step"><strong>Tambomachay · Os "banhos do Inca"</strong><span>Fontes e canais de água finamente construídos que continuam funcionando hoje. Um lugar dedicado ao culto da água.</span></div>
 </div>
 
-> **📌 Dado-Chave:** Os quatro sítios arqueológicos do passeio (Sacsayhuamán, Q'enqo, Puka Pukara e Tambomachay) são visitados com o Boleto Turístico de Cusco. O Qoricancha tem ingresso à parte. Nenhum dos dois está incluído no preço do passeio.
+> **📌 Dado-Chave:** Os quatro sítios arqueológicos do passeio (Sacsayhuamán, Q'enqo, Puka Pukara e Tambomachay) são visitados com o Boleto Turístico de Cusco. O Qoricancha tem ingresso à parte. Nenhum dos dois está incluído no preço do passeio. Confira preços e circuitos no nosso [guia do Boleto Turístico de Cusco](/pt/blog/boleto-turistico-del-cusco-guia-completa/).
 
 <div class="blog-img-grid">
   <figure>
