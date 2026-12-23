@@ -1,29 +1,146 @@
 ---
-const campaigns = [
-  {
-    icon: 'bi-tree-fill',
-    tag: 'Campañas de Reforestación con especies nativas',
-    title: 'Raíces que vuelven al suelo',
-    text: 'Los Andes son un ecosistema vivo que las comunidades andinas han cuidado durante siglos, hoy amenazado por la deforestación y el cambio climático. En Peru Beyond creemos que viajar tiene consecuencias — y que esas consecuencias pueden ser buenas. Junto a comunidades campesinas del entorno de Cusco, plantamos especies nativas como queuñas, alisos y queñoales: árboles que protegen las fuentes de agua, fijan el suelo de las laderas y devuelven refugio a la fauna silvestre.',
-    highlight: 'Viajando con nosotros colaboras con 2 árboles plantados en comunidades altoandinas.',
-    images: [
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/6/6a/Suttoc_Paccha_Private_Conservation_Area_%28PCA%29_01.jpg', alt: 'Bosque de queuñas nativas en Cusco' },
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/5/5a/Suttoc_Paccha_Private_Conservation_Area_%28PCA%29_02.jpg', alt: 'Bosque andino nativo en Cusco' },
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/c/cb/Suttoc_pacchac_%28PCA%29_15.jpg', alt: 'Sendero entre queuñales en los Andes' },
+// Sección "Responsabilidad social" del index (id="proyectos-sociales").
+// Fotos reales de la campaña de reforestación de Peru Beyond (junio 2026).
+type Lang = 'es' | 'en' | 'pt';
+interface Props { lang?: Lang }
+const { lang = 'es' } = Astro.props;
+
+const DIR = '/images/ResponsabilidadSocial';
+const WA = 'https://wa.me/51943491959';
+
+// [archivo, alt es, alt en, alt pt]
+const photos: [string, string, string, string][] = [
+  ['01-reforestacion-cusco-comunidad-y-viajeros', 'Comuneros, viajeros y equipo de Peru Beyond en la campaña de reforestación', 'Community members, travelers and the Peru Beyond team at the reforestation campaign', 'Comuneiros, viajantes e equipe Peru Beyond na campanha de reflorestamento'],
+  ['03-comuneros-plantando-arbol-nativo', 'Comuneros con ponchos tradicionales plantando un árbol nativo', 'Community members in traditional ponchos planting a native tree', 'Comuneiros com ponchos tradicionais plantando uma árvore nativa'],
+  ['05-viajero-regando-arbol-nativo', 'Viajero regando un árbol nativo recién plantado', 'Traveler watering a freshly planted native tree', 'Viajante regando uma árvore nativa recém-plantada'],
+  ['16-ninos-comunidad-andina', 'Niños de la comunidad andina con su vestimenta tradicional', 'Children of the Andean community in traditional dress', 'Crianças da comunidade andina com roupas tradicionais'],
+  ['14-foto-grupal-campana-reforestacion', 'Foto grupal al cierre de la campaña de reforestación', 'Group photo at the end of the reforestation campaign', 'Foto do grupo no encerramento da campanha de reflorestamento'],
+  ['06-viajeros-plantando-arboles-cusco', 'Viajeros plantando árboles en el valle', 'Travelers planting trees in the valley', 'Viajantes plantando árvores no vale'],
+  ['04-comuneros-con-plantones-nativos', 'Comuneros junto a los plantones nativos', 'Community members with native saplings', 'Comuneiros com mudas nativas'],
+  ['07-viajera-plantando-arbol-andes', 'Viajera plantando un árbol con vista a los Andes', 'Traveler planting a tree with views of the Andes', 'Viajante plantando uma árvore com vista para os Andes'],
+  ['11-equipo-peru-beyond-bandera', 'Equipo de Peru Beyond con su bandera durante la plantación', 'Peru Beyond team with its flag during the planting', 'Equipe Peru Beyond com sua bandeira durante o plantio'],
+  ['08-comunero-plantando-arbol-valle', 'Comunero plantando un árbol en el valle', 'Community member planting a tree in the valley', 'Comuneiro plantando uma árvore no vale'],
+  ['13-comuneros-plantando-juntos', 'Comuneros plantando juntos', 'Community members planting together', 'Comuneiros plantando juntos'],
+  ['09-jovenes-cavando-hoyo-plantacion', 'Jóvenes de la comunidad cavando para plantar', 'Young community members digging to plant', 'Jovens da comunidade cavando para plantar'],
+  ['12-comuneros-bandera-peru-beyond', 'Comuneros con la bandera de Peru Beyond', 'Community members with the Peru Beyond flag', 'Comuneiros com a bandeira da Peru Beyond'],
+  ['15-arbol-nativo-recien-plantado', 'Árbol nativo recién plantado', 'Freshly planted native tree', 'Árvore nativa recém-plantada'],
+  ['17-compartir-comunidad-andina', 'Compartir de alimentos con la comunidad', 'Sharing a meal with the community', 'Partilha de alimentos com a comunidade'],
+  ['18-viajeros-campana-reforestacion', 'Viajeros felices tras la campaña', 'Happy travelers after the campaign', 'Viajantes felizes após a campanha'],
+  ['02-comuneros-y-viajeros-valle-andino', 'Comuneros y viajeros reunidos en el valle andino', 'Community members and travelers gathered in the Andean valley', 'Comuneiros e viajantes reunidos no vale andino'],
+  ['10-comuneros-valle-reforestacion', 'Comuneros en la zona reforestada del valle', 'Community members in the reforested area of the valley', 'Comuneiros na área reflorestada do vale'],
+  ['19-valle-campana-reforestacion', 'Valle andino donde se realizó la campaña', 'Andean valley where the campaign took place', 'Vale andino onde a campanha foi realizada'],
+];
+const li = { es: 1, en: 2, pt: 3 }[lang];
+const gallery = photos.map(([f, ...alts]) => ({
+  thumb: `${DIR}/thumbs/${f}.webp`,
+  full: `${DIR}/${f}.webp`,
+  alt: alts[li - 1],
+}));
+const mosaic = gallery.slice(0, 5);
+const strip = gallery.slice(5);
+
+const copy = {
+  es: {
+    badge: 'Responsabilidad social',
+    title: 'Viajar con propósito: tu viaje deja huella en los Andes',
+    lead: 'En Peru Beyond creemos que el turismo debe devolver algo a la tierra y a la gente que lo hace posible. Por eso organizamos campañas junto a comunidades campesinas de Cusco, y nuestros viajeros participan con nosotros.',
+    chip: 'Última campaña · junio 2026',
+    tag: 'Reforestación con especies nativas',
+    h3: 'Raíces que vuelven al suelo',
+    text: 'Los Andes son un ecosistema vivo que las comunidades han cuidado durante siglos, hoy amenazado por la deforestación y el cambio climático. Junto a comuneros del entorno de Cusco plantamos especies nativas como queuñas y alisos: árboles que protegen las fuentes de agua, fijan el suelo de las laderas y devuelven refugio a la fauna.',
+    bullets: [
+      'Plantamos mano a mano con las familias de la comunidad',
+      'Usamos solo especies nativas de los Andes',
+      'Viajeros y equipo de Peru Beyond participan en la jornada',
+      'Cerramos cada campaña con un compartir comunitario',
     ],
-  },
-  {
-    icon: 'bi-heart-pulse-fill',
-    tag: 'Campañas de salud para comunidades',
-    title: 'Salud que llega donde más se necesita',
-    text: 'En las comunidades altoandinas de Cusco, la distancia al centro de salud más cercano puede significar horas de camino. Para los niños y adolescentes que crecen por encima de los 3,500 metros, esa distancia se traduce en diagnósticos que llegan tarde o simplemente no llegan. Peru Beyond lleva campañas médicas directamente a estas comunidades: controles de crecimiento, atención odontológica, tamizaje visual y orientación nutricional, sin costo y sin que nadie tenga que bajar a la ciudad para ser atendido.',
-    highlight: 'Porque un viaje que no deja nada es solo turismo. El nuestro deja salud.',
-    images: [
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/1/17/Quechua_Children%2C_Cuzco_%286974675076%29.jpg', alt: 'Niños de comunidades altoandinas de Cusco' },
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/Quechua_children_in_traditional_dress_Andes_Peru.jpg', alt: 'Niños quechua de los Andes peruanos' },
-      { src: 'https://upload.wikimedia.org/wikipedia/commons/3/3f/Ni%C3%B1os_del_Cuzco.JPG', alt: 'Niños del Cusco' },
+    stats: [
+      ['2', 'árboles plantados por cada viajero'],
+      ['100%', 'especies nativas andinas'],
+      ['Cusco', 'comunidades altoandinas'],
     ],
+    gallery: 'Así fue nuestra última campaña',
+    galleryHint: 'Toca una foto para verla en grande',
+    healthTag: 'Campañas de salud para comunidades',
+    healthTitle: 'Salud que llega donde más se necesita',
+    healthText: 'En las comunidades altoandinas, el centro de salud más cercano puede estar a horas de camino. Llevamos campañas médicas a niños y adolescentes: controles de crecimiento, atención odontológica, tamizaje visual y orientación nutricional, sin costo.',
+    healthHighlight: 'Un viaje que no deja nada es solo turismo. El nuestro deja salud.',
+    ctaTitle: 'Tu próximo viaje puede plantar 2 árboles',
+    ctaText: 'Reserva cualquiera de nuestros tours y formarás parte de la próxima campaña. ¿Quieres participar en persona? Escríbenos.',
+    ctaTours: 'Ver tours',
+    ctaWa: 'Quiero participar',
+    waMsg: 'Hola Peru Beyond, quiero participar en su próxima campaña de reforestación.',
+    close: 'Cerrar', prev: 'Anterior', next: 'Siguiente',
   },
+  en: {
+    badge: 'Social responsibility',
+    title: 'Travel with purpose: your trip leaves a mark in the Andes',
+    lead: 'At Peru Beyond we believe tourism should give back to the land and the people who make it possible. That is why we run campaigns alongside farming communities in Cusco, and our travelers take part with us.',
+    chip: 'Latest campaign · June 2026',
+    tag: 'Reforestation with native species',
+    h3: 'Roots returning to the soil',
+    text: 'The Andes are a living ecosystem that local communities have cared for over centuries, now threatened by deforestation and climate change. Together with community members around Cusco we plant native species such as queuña and alder: trees that protect water sources, hold hillside soil in place and give shelter back to wildlife.',
+    bullets: [
+      'We plant hand in hand with local families',
+      'We only use native Andean species',
+      'Travelers and the Peru Beyond team join the day',
+      'Every campaign ends with a community meal',
+    ],
+    stats: [
+      ['2', 'trees planted for every traveler'],
+      ['100%', 'native Andean species'],
+      ['Cusco', 'high-Andean communities'],
+    ],
+    gallery: 'Our latest campaign in pictures',
+    galleryHint: 'Tap a photo to view it full size',
+    healthTag: 'Health campaigns for communities',
+    healthTitle: 'Healthcare where it is needed most',
+    healthText: 'In high-Andean communities, the nearest health center can be hours away on foot. We bring medical campaigns to children and teenagers: growth check-ups, dental care, vision screening and nutritional guidance, free of charge.',
+    healthHighlight: 'A trip that leaves nothing behind is just tourism. Ours leaves health.',
+    ctaTitle: 'Your next trip can plant 2 trees',
+    ctaText: 'Book any of our tours and you will be part of the next campaign. Want to join in person? Message us.',
+    ctaTours: 'See tours',
+    ctaWa: 'I want to join',
+    waMsg: 'Hi Peru Beyond, I would like to join your next reforestation campaign.',
+    close: 'Close', prev: 'Previous', next: 'Next',
+  },
+  pt: {
+    badge: 'Responsabilidade social',
+    title: 'Viajar com propósito: sua viagem deixa marca nos Andes',
+    lead: 'Na Peru Beyond acreditamos que o turismo deve retribuir à terra e às pessoas que o tornam possível. Por isso organizamos campanhas junto a comunidades camponesas de Cusco, e nossos viajantes participam conosco.',
+    chip: 'Última campanha · junho 2026',
+    tag: 'Reflorestamento com espécies nativas',
+    h3: 'Raízes que voltam ao solo',
+    text: 'Os Andes são um ecossistema vivo que as comunidades cuidam há séculos, hoje ameaçado pelo desmatamento e pelas mudanças climáticas. Junto com comuneiros dos arredores de Cusco plantamos espécies nativas como queuñas e amieiros: árvores que protegem as fontes de água, fixam o solo das encostas e devolvem abrigo à fauna.',
+    bullets: [
+      'Plantamos lado a lado com as famílias da comunidade',
+      'Usamos apenas espécies nativas dos Andes',
+      'Viajantes e equipe Peru Beyond participam da jornada',
+      'Cada campanha termina com uma confraternização comunitária',
+    ],
+    stats: [
+      ['2', 'árvores plantadas por viajante'],
+      ['100%', 'espécies nativas andinas'],
+      ['Cusco', 'comunidades altoandinas'],
+    ],
+    gallery: 'Assim foi nossa última campanha',
+    galleryHint: 'Toque em uma foto para ampliá-la',
+    healthTag: 'Campanhas de saúde para comunidades',
+    healthTitle: 'Saúde que chega onde mais se precisa',
+    healthText: 'Nas comunidades altoandinas, o posto de saúde mais próximo pode estar a horas de caminhada. Levamos campanhas médicas a crianças e adolescentes: controle de crescimento, atendimento odontológico, triagem visual e orientação nutricional, sem custo.',
+    healthHighlight: 'Uma viagem que não deixa nada é só turismo. A nossa deixa saúde.',
+    ctaTitle: 'Sua próxima viagem pode plantar 2 árvores',
+    ctaText: 'Reserve qualquer um dos nossos passeios e você fará parte da próxima campanha. Quer participar pessoalmente? Fale conosco.',
+    ctaTours: 'Ver passeios',
+    ctaWa: 'Quero participar',
+    waMsg: 'Olá Peru Beyond, quero participar da próxima campanha de reflorestamento.',
+    close: 'Fechar', prev: 'Anterior', next: 'Próxima',
+  },
+}[lang];
+
+const healthImgs = [
+  { src: 'https://upload.wikimedia.org/wikipedia/commons/1/17/Quechua_Children%2C_Cuzco_%286974675076%29.jpg', alt: copy.healthTag },
+  { src: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/Quechua_children_in_traditional_dress_Andes_Peru.jpg', alt: copy.healthTag },
 ];
 ---
 <section id="proyectos-sociales" class="section cusco-slider-bg">
@@ -31,52 +148,154 @@ const campaigns = [
   <span class="deco-line-bottom"></span>
   <span class="deco-circle"></span>
   <div class="container-pb" style="position:relative;z-index:1;">
-    <div class="text-center mb-12">
-      <span class="script-title" data-i18n="social.badge">Proyectos sociales</span>
-      <h2 class="text-3xl md:text-4xl font-bold mt-2" style="color:#0d1b2e;" data-i18n="social.title">Al viajar con nosotros, contribuyes así</h2>
+    <div class="sr-head">
+      <span class="script-title">{copy.badge}</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2" style="color:#0d1b2e;">{copy.title}</h2>
+      <p class="sr-lead">{copy.lead}</p>
     </div>
-    <div class="grid md:grid-cols-2 gap-10">
-      {campaigns.map((c) => (
-        <div class="social-card">
-          <div class="social-card__gallery">
-            {c.images.map((img, i) => (
-              <img
-                src={img.src}
-                alt={img.alt}
-                loading="lazy"
-                class={`social-card__img ${i === 0 ? 'social-card__img--main' : ''}`}
-              />
-            ))}
-          </div>
-          <div class="social-card__body">
-            <div class="social-card__icon"><i class={`bi ${c.icon}`}></i></div>
-            <p class="social-card__tag">{c.tag}</p>
-            <h3 class="social-card__title">{c.title}</h3>
-            <p class="social-card__text">{c.text}</p>
-            <p class="social-card__highlight">{c.highlight}</p>
-          </div>
+
+    <!-- Reforestación: proyecto destacado -->
+    <article class="sr-feature">
+      <div class="sr-mosaic">
+        {mosaic.map((img, i) => (
+          <button type="button" class={`sr-tile sr-tile--${i}`} data-sr-index={i} aria-label={img.alt}>
+            <img src={img.thumb} alt={img.alt} loading="lazy" decoding="async" />
+          </button>
+        ))}
+        <span class="sr-chip"><i class="bi bi-calendar2-check"></i> {copy.chip}</span>
+      </div>
+      <div class="sr-body">
+        <p class="sr-tag"><i class="bi bi-tree-fill"></i> {copy.tag}</p>
+        <h3 class="sr-title">{copy.h3}</h3>
+        <p class="sr-text">{copy.text}</p>
+        <ul class="sr-list">
+          {copy.bullets.map((b) => <li><i class="bi bi-check-circle-fill"></i>{b}</li>)}
+        </ul>
+        <div class="sr-stats">
+          {copy.stats.map(([n, l]) => (
+            <div class="sr-stat"><strong>{n}</strong><span>{l}</span></div>
+          ))}
         </div>
-      ))}
+      </div>
+    </article>
+
+    <!-- Galería de la campaña -->
+    <div class="sr-gallery">
+      <div class="sr-gallery__head">
+        <h3>{copy.gallery}</h3>
+        <div class="sr-gallery__nav">
+          <span class="sr-hint">{copy.galleryHint}</span>
+          <button type="button" class="sr-arrow" data-sr-scroll="-1" aria-label={copy.prev}><i class="bi bi-chevron-left"></i></button>
+          <button type="button" class="sr-arrow" data-sr-scroll="1" aria-label={copy.next}><i class="bi bi-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="sr-strip" id="sr-strip">
+        {strip.map((img, i) => (
+          <button type="button" class="sr-strip__item" data-sr-index={i + mosaic.length} aria-label={img.alt}>
+            <img src={img.thumb} alt={img.alt} loading="lazy" decoding="async" />
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <!-- Salud -->
+    <article class="sr-health">
+      <div class="sr-health__imgs">
+        {healthImgs.map((img) => <img src={img.src} alt={img.alt} loading="lazy" decoding="async" />)}
+      </div>
+      <div class="sr-health__body">
+        <p class="sr-tag sr-tag--red"><i class="bi bi-heart-pulse-fill"></i> {copy.healthTag}</p>
+        <h3 class="sr-title">{copy.healthTitle}</h3>
+        <p class="sr-text">{copy.healthText}</p>
+        <p class="sr-highlight">{copy.healthHighlight}</p>
+      </div>
+    </article>
+
+    <!-- CTA -->
+    <div class="sr-cta">
+      <img src={`${DIR}/thumbs/14-foto-grupal-campana-reforestacion.webp`} alt="" aria-hidden="true" loading="lazy" class="sr-cta__bg" />
+      <div class="sr-cta__inner">
+        <div>
+          <h3>{copy.ctaTitle}</h3>
+          <p>{copy.ctaText}</p>
+        </div>
+        <div class="sr-cta__btns">
+          <a href={`/${lang}/tours/`} class="sr-btn sr-btn--gold">{copy.ctaTours} <i class="bi bi-arrow-right"></i></a>
+          <a href={`${WA}?text=${encodeURIComponent(copy.waMsg)}`} target="_blank" rel="noopener" class="sr-btn sr-btn--wa"><i class="bi bi-whatsapp"></i> {copy.ctaWa}</a>
+        </div>
+      </div>
     </div>
   </div>
+
+  <!-- Lightbox -->
+  <div class="sr-lb" id="sr-lb" hidden role="dialog" aria-modal="true">
+    <button type="button" class="sr-lb__close" data-sr-close aria-label={copy.close}><i class="bi bi-x-lg"></i></button>
+    <button type="button" class="sr-lb__nav sr-lb__nav--prev" data-sr-step="-1" aria-label={copy.prev}><i class="bi bi-chevron-left"></i></button>
+    <figure class="sr-lb__fig">
+      <img id="sr-lb-img" src="" alt="" />
+      <figcaption id="sr-lb-cap"></figcaption>
+    </figure>
+    <button type="button" class="sr-lb__nav sr-lb__nav--next" data-sr-step="1" aria-label={copy.next}><i class="bi bi-chevron-right"></i></button>
+  </div>
+  <script type="application/json" id="sr-data" set:html={JSON.stringify(gallery.map((g) => [g.full, g.alt]))}></script>
 </section>
+
+<script>
+  function initSocial() {
+    const root = document.getElementById('proyectos-sociales');
+    const dataEl = document.getElementById('sr-data');
+    if (!root || !dataEl || root.dataset.ready) return;
+    root.dataset.ready = '1';
+    const items: [string, string][] = JSON.parse(dataEl.textContent || '[]');
+    const lb = document.getElementById('sr-lb') as HTMLElement;
+    const img = document.getElementById('sr-lb-img') as HTMLImageElement;
+    const cap = document.getElementById('sr-lb-cap') as HTMLElement;
+    let idx = 0;
+    const show = (i: number) => {
+      idx = (i + items.length) % items.length;
+      img.src = items[idx][0];
+      img.alt = items[idx][1];
+      cap.textContent = `${items[idx][1]} · ${idx + 1}/${items.length}`;
+    };
+    const open = (i: number) => { show(i); lb.hidden = false; document.body.style.overflow = 'hidden'; };
+    const close = () => { lb.hidden = true; document.body.style.overflow = ''; };
+
+    root.querySelectorAll<HTMLElement>('[data-sr-index]').forEach((b) =>
+      b.addEventListener('click', () => open(Number(b.dataset.srIndex))));
+    root.querySelectorAll<HTMLElement>('[data-sr-step]').forEach((b) =>
+      b.addEventListener('click', (e) => { e.stopPropagation(); show(idx + Number(b.dataset.srStep)); }));
+    root.querySelector('[data-sr-close]')?.addEventListener('click', close);
+    lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowRight') show(idx + 1);
+      if (e.key === 'ArrowLeft') show(idx - 1);
+    });
+    let x0 = 0;
+    lb.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
+    });
+
+    const strip = document.getElementById('sr-strip');
+    root.querySelectorAll<HTMLElement>('[data-sr-scroll]').forEach((b) =>
+      b.addEventListener('click', () => strip?.scrollBy({ left: Number(b.dataset.srScroll) * strip.clientWidth * 0.8, behavior: 'smooth' })));
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSocial);
+  else initSocial();
+</script>
 
 <style>
   /* ── Fondo claro elegante ── */
   .cusco-slider-bg {
     position: relative;
     overflow: hidden;
-
-    /* Base crema cálida */
     background-color: #fdf9f1;
-
-    /* Patrón de puntos dorados */
-    background-image:
-      radial-gradient(circle, rgba(201,168,76,0.18) 1.5px, transparent 1.5px);
+    background-image: radial-gradient(circle, rgba(201,168,76,0.18) 1.5px, transparent 1.5px);
     background-size: 26px 26px;
   }
-
-  /* Degradados que suavizan los bordes del patrón */
   .cusco-slider-bg::before {
     content: '';
     position: absolute;
@@ -90,131 +309,215 @@ const campaigns = [
     pointer-events: none;
     z-index: 0;
   }
-
-  /* Círculo decorativo — esquina superior derecha */
   .cusco-slider-bg::after {
     content: '';
     position: absolute;
-    top: -140px;
-    right: -140px;
-    width: 480px;
-    height: 480px;
+    top: -140px; right: -140px;
+    width: 480px; height: 480px;
     border-radius: 50%;
     border: 1px solid rgba(201,168,76,0.14);
-    box-shadow:
-      0 0 0 44px  rgba(201,168,76,0.05),
-      0 0 0 90px  rgba(201,168,76,0.03),
-      0 0 0 138px rgba(201,168,76,0.015);
+    box-shadow: 0 0 0 44px rgba(201,168,76,0.05), 0 0 0 90px rgba(201,168,76,0.03), 0 0 0 138px rgba(201,168,76,0.015);
     pointer-events: none;
     z-index: 0;
   }
-
-  /* Círculo decorativo — esquina inferior izquierda (via span) */
   .cusco-slider-bg .deco-circle {
     position: absolute;
-    bottom: -120px;
-    left: -120px;
-    width: 400px;
-    height: 400px;
+    bottom: -120px; left: -120px;
+    width: 400px; height: 400px;
     border-radius: 50%;
     border: 1px solid rgba(201,168,76,0.12);
-    box-shadow:
-      0 0 0 38px rgba(201,168,76,0.04),
-      0 0 0 78px rgba(201,168,76,0.02);
+    box-shadow: 0 0 0 38px rgba(201,168,76,0.04), 0 0 0 78px rgba(201,168,76,0.02);
     pointer-events: none;
     z-index: 0;
   }
-
-  /* Línea decorativa dorada superior */
-  .cusco-slider-bg .deco-line-top {
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 2px;
-    background: linear-gradient(to right, transparent 0%, rgba(201,168,76,0.5) 30%, rgba(246,208,106,0.7) 50%, rgba(201,168,76,0.5) 70%, transparent 100%);
-    z-index: 1;
-  }
-
-  /* Línea decorativa dorada inferior */
+  .cusco-slider-bg .deco-line-top,
   .cusco-slider-bg .deco-line-bottom {
     position: absolute;
-    bottom: 0; left: 0; right: 0;
+    left: 0; right: 0;
     height: 2px;
     background: linear-gradient(to right, transparent 0%, rgba(201,168,76,0.5) 30%, rgba(246,208,106,0.7) 50%, rgba(201,168,76,0.5) 70%, transparent 100%);
     z-index: 1;
   }
+  .cusco-slider-bg .deco-line-top { top: 0; }
+  .cusco-slider-bg .deco-line-bottom { bottom: 0; }
 
-  /* ── Tarjetas de proyectos sociales ── */
-  .social-card {
-    background: #fff;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 1px solid #ece7de;
-  }
-  .social-card__gallery {
+  /* ── Encabezado ── */
+  .sr-head { text-align: center; max-width: 760px; margin: 0 auto 3rem; }
+  .sr-lead { color: #5b6472; font-size: 1.02rem; line-height: 1.75; margin-top: 1rem; }
+
+  /* ── Proyecto destacado ── */
+  .sr-feature {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 1.15fr 1fr;
+    background: #fff;
+    border: 1px solid #ece7de;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px -28px rgba(13,27,46,0.35);
+  }
+  .sr-mosaic {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 4px;
-    aspect-ratio: 16 / 9;
+    min-height: 460px;
   }
-  .social-card__img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+  .sr-tile, .sr-strip__item {
+    padding: 0; border: 0; cursor: zoom-in; overflow: hidden; background: #e9e4da; display: block;
   }
-  .social-card__img--main {
-    grid-row: 1 / 3;
+  .sr-tile img, .sr-strip__item img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform .6s ease;
   }
-  .social-card__body {
-    padding: 1.75rem;
+  .sr-tile:hover img, .sr-strip__item:hover img { transform: scale(1.06); }
+  .sr-tile--0 { grid-row: 1 / 3; }
+  .sr-tile--0 img { object-position: 50% 72%; }
+  .sr-tile--1 { grid-column: 2; grid-row: 1; }
+  .sr-tile--2 { grid-column: 3; grid-row: 1; }
+  .sr-tile--3 { grid-column: 2; grid-row: 2; }
+  .sr-tile--4 { grid-column: 3; grid-row: 2; }
+  .sr-chip {
+    position: absolute; left: 14px; top: 14px;
+    background: rgba(13,27,46,0.82); color: #fff;
+    font-size: .75rem; font-weight: 700; letter-spacing: .02em;
+    padding: .45rem .8rem; border-radius: 999px;
+    backdrop-filter: blur(6px);
+    display: inline-flex; align-items: center; gap: .4rem;
+    pointer-events: none;
   }
-  .social-card__icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: rgba(231,76,60,0.1);
-    color: #e74c3c;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.1rem;
-    margin-bottom: 0.85rem;
+  .sr-body { padding: 2.25rem 2.25rem 2rem; display: flex; flex-direction: column; }
+  .sr-tag {
+    display: inline-flex; align-items: center; gap: .45rem;
+    font-size: .74rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em;
+    color: #2f7d4f; margin-bottom: .5rem;
   }
-  .social-card__tag {
-    font-size: 0.72rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: #c9a84c;
-    margin-bottom: 0.35rem;
+  .sr-tag--red { color: #e74c3c; }
+  .sr-title {
+    font-family: 'Raleway', sans-serif; font-size: 1.6rem; font-weight: 800;
+    color: #0d1b2e; margin-bottom: .85rem; line-height: 1.2;
   }
-  .social-card__title {
-    font-family: 'Raleway', sans-serif;
-    font-size: 1.4rem;
-    font-weight: 800;
-    color: #0d1b2e;
-    margin-bottom: 0.85rem;
+  .sr-text { color: #5b6472; font-size: .95rem; line-height: 1.75; margin-bottom: 1.1rem; }
+  .sr-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: .55rem; }
+  .sr-list li { display: flex; gap: .6rem; align-items: flex-start; color: #0d1b2e; font-size: .92rem; font-weight: 600; }
+  .sr-list i { color: #2f7d4f; margin-top: .15rem; }
+  .sr-stats {
+    margin-top: auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem;
   }
-  .social-card__text {
-    color: #6b7280;
-    font-size: 0.92rem;
-    line-height: 1.7;
-    margin-bottom: 1.1rem;
+  .sr-stat {
+    background: linear-gradient(160deg, #f3faf5, #fdf9f1);
+    border: 1px solid #e3efe6; border-radius: 14px;
+    padding: .9rem .75rem; text-align: center;
   }
-  .social-card__highlight {
-    font-weight: 700;
-    color: #0d1b2e;
-    font-size: 0.9rem;
-    line-height: 1.5;
-    border-left: 3px solid #e74c3c;
-    padding: 0.6rem 0.9rem;
-    background: rgba(231,76,60,0.06);
-    border-radius: 0 8px 8px 0;
+  .sr-stat strong { display: block; font-family: 'Raleway', sans-serif; font-size: 1.5rem; font-weight: 800; color: #2f7d4f; line-height: 1.1; }
+  .sr-stat span { display: block; font-size: .74rem; color: #5b6472; margin-top: .3rem; line-height: 1.35; }
+
+  /* ── Galería ── */
+  .sr-gallery { margin-top: 3rem; }
+  .sr-gallery__head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+  .sr-gallery__head h3 { font-family: 'Raleway', sans-serif; font-size: 1.3rem; font-weight: 800; color: #0d1b2e; }
+  .sr-gallery__nav { display: flex; align-items: center; gap: .5rem; }
+  .sr-hint { font-size: .8rem; color: #8a8f98; margin-right: .5rem; }
+  .sr-arrow {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid #e2dccf; background: #fff; color: #0d1b2e;
+    display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  .sr-arrow:hover { background: #0d1b2e; color: #fff; }
+  .sr-strip {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 240px;
+    gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding-bottom: .5rem; scrollbar-width: thin;
+  }
+  .sr-strip__item { height: 300px; border-radius: 14px; scroll-snap-align: start; }
+
+  /* ── Salud ── */
+  .sr-health {
+    margin-top: 3rem;
+    display: grid; grid-template-columns: 1fr 1.3fr;
+    background: #fff; border: 1px solid #ece7de; border-radius: 20px; overflow: hidden;
+  }
+  .sr-health__imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; min-height: 280px; }
+  .sr-health__imgs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sr-health__body { padding: 2rem 2.25rem; }
+  .sr-highlight {
+    font-weight: 700; color: #0d1b2e; font-size: .9rem; line-height: 1.5;
+    border-left: 3px solid #e74c3c; padding: .6rem .9rem;
+    background: rgba(231,76,60,0.06); border-radius: 0 8px 8px 0;
   }
 
+  /* ── CTA ── */
+  .sr-cta { position: relative; margin-top: 3rem; border-radius: 20px; overflow: hidden; background: #0d1b2e; }
+  .sr-cta__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; }
+  .sr-cta__inner {
+    position: relative; display: flex; align-items: center; justify-content: space-between;
+    gap: 1.5rem; padding: 2.25rem 2.5rem; color: #fff;
+    background: linear-gradient(90deg, rgba(13,27,46,0.92) 0%, rgba(13,27,46,0.55) 100%);
+  }
+  .sr-cta h3 { font-family: 'Raleway', sans-serif; font-size: 1.6rem; font-weight: 800; margin-bottom: .4rem; color: #fff; }
+  .sr-cta p { color: rgba(255,255,255,0.85); max-width: 560px; font-size: .95rem; line-height: 1.6; }
+  .sr-cta__btns { display: flex; gap: .75rem; flex-shrink: 0; flex-wrap: wrap; }
+  .sr-btn {
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .8rem 1.3rem; border-radius: 999px; font-weight: 700; font-size: .92rem;
+    text-decoration: none; transition: transform .2s, box-shadow .2s;
+  }
+  .sr-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(0,0,0,.5); }
+  .sr-btn--gold { background: #c9a84c; color: #0d1b2e; }
+  .sr-btn--wa { background: #25d366; color: #fff; }
+
+  /* ── Lightbox ── */
+  .sr-lb {
+    position: fixed; inset: 0; z-index: 9999;
+    background: rgba(6,12,22,0.94);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .sr-lb[hidden] { display: none; }
+  .sr-lb__fig { margin: 0; max-width: min(92vw, 1400px); text-align: center; }
+  .sr-lb__fig img { max-width: 100%; max-height: 82vh; border-radius: 10px; display: block; margin: 0 auto; }
+  .sr-lb__fig figcaption { color: rgba(255,255,255,0.85); font-size: .9rem; margin-top: .75rem; padding: 0 1rem; }
+  .sr-lb__close, .sr-lb__nav {
+    position: absolute; border: 0; cursor: pointer;
+    width: 48px; height: 48px; border-radius: 50%;
+    background: rgba(255,255,255,0.12); color: #fff; font-size: 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .sr-lb__close:hover, .sr-lb__nav:hover { background: rgba(255,255,255,0.25); }
+  .sr-lb__close { top: 18px; right: 18px; }
+  .sr-lb__nav--prev { left: 18px; top: 50%; transform: translateY(-50%); }
+  .sr-lb__nav--next { right: 18px; top: 50%; transform: translateY(-50%); }
+
+  /* ── Responsive ── */
+  @media (max-width: 1024px) {
+    .sr-feature { grid-template-columns: 1fr; }
+    .sr-mosaic { min-height: 380px; }
+  }
+  @media (max-width: 768px) {
+    .sr-health { grid-template-columns: 1fr; }
+    .sr-cta__inner { flex-direction: column; align-items: flex-start; padding: 1.75rem; }
+    .sr-hint { display: none; }
+  }
   @media (max-width: 640px) {
-    .social-card__body { padding: 1.25rem; }
-    .social-card__title { font-size: 1.2rem; }
+    .sr-head { margin-bottom: 2rem; }
+    .sr-mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 130px 130px; min-height: 0; }
+    .sr-tile--0 { grid-column: 1 / 3; grid-row: 1; }
+    .sr-tile--1 { grid-column: 1; grid-row: 2; }
+    .sr-tile--2 { grid-column: 2; grid-row: 2; }
+    .sr-tile--3 { grid-column: 1; grid-row: 3; }
+    .sr-tile--4 { grid-column: 2; grid-row: 3; }
+    .sr-body { padding: 1.5rem 1.25rem; }
+    .sr-title { font-size: 1.3rem; }
+    .sr-stats { gap: .5rem; }
+    .sr-stat { padding: .75rem .4rem; }
+    .sr-stat strong { font-size: 1.2rem; }
+    .sr-strip { grid-auto-columns: 72%; }
+    .sr-strip__item { height: 260px; }
+    .sr-health__body { padding: 1.5rem 1.25rem; }
+    .sr-cta h3 { font-size: 1.3rem; }
+    .sr-lb__nav { width: 40px; height: 40px; }
+    .sr-lb__nav--prev { left: 6px; }
+    .sr-lb__nav--next { right: 6px; }
   }
 </style>
