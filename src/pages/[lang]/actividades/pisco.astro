@@ -14,35 +14,209 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const highlights = [
-  'Historia del Pisco Sour: origen en Lima, años 1920',
-  'Ingredientes clave: pisco, limón, clara de huevo y almíbar',
-  'Demostración profesional por bartender experto',
-  'Prepara tu propio cóctel: sencillo, doble o "Catedral"',
-  'Degustación de variedades de piscos peruanos',
-  'Sesión de preguntas y respuestas al final',
-];
-
-const otherActivities = [
-  {
-    name: 'Clásicos de la Gastronomía Peruana',
-    desc: 'Taller gastronómico · 2 horas · Cusco',
-    img: '/images/Actividades/Platillo_01.webp',
-    alt: imageAlts.andeanPlate[lang],
-    href: `/${lang}/actividades/gastronomia`,
-    icon: 'bi-stars',
-    color: 'bg-amber-500',
+const copy = {
+  es: {
+    badge: 'Coctelería Artesanal',
+    h1Start: 'Making Sour +',
+    h1Gold: 'Pisco Tasting',
+    heroSub: 'Descubre la historia y los secretos del cóctel más emblemático del Perú. Prepara tu propio Pisco Sour y degusta variedades de piscos artesanales en Cusco.',
+    statHours: 'Horas',
+    statOrigin: 'Origen',
+    statLoc: 'Ubicación',
+    home: 'Inicio',
+    activities: 'Actividades',
+    current: 'Making Sour',
+    secTitle: 'Making Sour + Pisco Tasting',
+    secSub: 'Coctelería artesanal · 2–3 horas · Cusco',
+    p1: 'En la clase "Making Sour", los participantes comenzarán con una cálida bienvenida en Cusco. Nuestro experto bartender introducirá la historia del Pisco Sour, destacando su origen en Lima en los años 1920 y cómo se ha convertido en el cóctel bandera del Perú.',
+    p2: 'Conocerás los componentes esenciales del Pisco Sour: pisco peruano, jugo de limón fresco, clara de huevo y almíbar. Tendrás la oportunidad de preparar tu propio cóctel eligiendo entre sencillo, doble o "Catedral", cerrando con una degustación guiada de variedades de piscos peruanos.',
+    includesTitle: 'Incluye',
+    highlights: [
+      'Historia del Pisco Sour: origen en Lima, años 1920',
+      'Ingredientes clave: pisco, limón, clara de huevo y almíbar',
+      'Demostración profesional por bartender experto',
+      'Prepara tu propio cóctel: sencillo, doble o "Catedral"',
+      'Degustación de variedades de piscos peruanos',
+      'Sesión de preguntas y respuestas al final',
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duración', val: '2 a 3 horas' },
+      { icon: 'bi-geo-alt', label: 'Ubicación', val: 'Cusco, Perú' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequeños y privados' },
+      { icon: 'bi-translate', label: 'Idioma', val: 'Español / Inglés' },
+    ],
+    bookCta: 'Reservar experiencia',
+    waText: 'Hola, me interesa la actividad: Making Sour + Pisco Tasting',
+    ingredientsTitle: 'Ingredientes del Pisco Sour',
+    ingredients: [
+      { icon: 'bi-droplet', color: 'bg-yellow-50 text-yellow-600', name: 'Pisco', desc: 'Uva quebranta o italia' },
+      { icon: 'bi-circle', color: 'bg-green-50 text-green-600', name: 'Limón', desc: 'Jugo fresco recién exprimido' },
+      { icon: 'bi-egg', color: 'bg-white text-gray-500', name: 'Clara de huevo', desc: 'Para la espuma sedosa' },
+      { icon: 'bi-cup-hot', color: 'bg-amber-50 text-amber-600', name: 'Jarabe de goma', desc: 'Equilibrio dulce perfecto' },
+    ],
+    otherTitle: 'Otras experiencias',
+    other: [
+      {
+        name: 'Clásicos de la Gastronomía Peruana',
+        desc: 'Taller gastronómico · 2 horas · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Pintado de Toritos de Pucará',
+        desc: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: '¿Listo para vivir el Perú?',
+    ctaTitle: 'Diseñamos tu experiencia a medida',
+    ctaSub: 'Nuestro equipo te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.',
+    ctaWaText: 'Hola, quiero información sobre la clase de Pisco Sour en Cusco',
+    ctaWaBtn: 'WhatsApp directo',
+    ctaContactBtn: 'Consultar ahora',
   },
-  {
-    name: 'Pintado de Toritos de Pucará',
-    desc: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
-    img: '/images/Actividades/Toritos_01.webp',
-    alt: imageAlts.toritos01[lang],
-    href: `/${lang}/actividades/toritos`,
-    icon: 'bi-palette',
-    color: 'bg-red-500',
+  en: {
+    badge: 'Craft Mixology Class',
+    h1Start: 'Making Sour +',
+    h1Gold: 'Pisco Tasting',
+    heroSub: 'Uncover the story and craft behind Peru’s signature cocktail. Shake your own Pisco Sour and taste artisanal Peruvian pisco varieties in Cusco.',
+    statHours: 'Hours',
+    statOrigin: 'Origin',
+    statLoc: 'Location',
+    home: 'Home',
+    activities: 'Cultural Workshops',
+    current: 'Pisco Sour Class',
+    secTitle: 'Making Sour + Artisanal Pisco Tasting',
+    secSub: 'Craft mixology workshop · 2–3 hours · Cusco',
+    p1: 'In our "Making Sour" class in Cusco, you begin with a warm welcome from our resident bartender, who shares the fascinating history of the Pisco Sour — from its creation in 1920s Lima to becoming Peru’s cultural flagship drink.',
+    p2: 'You will master the four essential pillars of an authentic Pisco Sour — Peruvian grape pisco, freshly squeezed key lime juice, egg white foam, and simple syrup — shake your own classic, double, or "Catedral" cocktail, and enjoy a guided tasting flight of Peruvian piscos.',
+    includesTitle: 'What is included',
+    highlights: [
+      'History of the Pisco Sour from 1920s Lima to modern Peru',
+      'Core ingredients breakdown: Quebranta pisco, key lime, egg white & syrup',
+      'Live demonstration by an expert Cusco mixologist',
+      'Hands-on preparation: classic, double, or "Catedral" pour',
+      'Guided tasting flight of single-varietal Peruvian piscos',
+      'Interactive tasting notes & Q&A session',
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duration', val: '2 to 3 hours' },
+      { icon: 'bi-geo-alt', label: 'Location', val: 'Cusco, Peru' },
+      { icon: 'bi-people', label: 'Group size', val: 'Small & private groups' },
+      { icon: 'bi-translate', label: 'Languages', val: 'English / Spanish' },
+    ],
+    bookCta: 'Book mixology class',
+    waText: 'Hi Peru Beyond, I am interested in the Making Sour + Pisco Tasting class in Cusco',
+    ingredientsTitle: 'Anatomy of an Authentic Pisco Sour',
+    ingredients: [
+      { icon: 'bi-droplet', color: 'bg-yellow-50 text-yellow-600', name: 'Peruvian Pisco', desc: 'Quebranta or Italia grapes' },
+      { icon: 'bi-circle', color: 'bg-green-50 text-green-600', name: 'Key Lime', desc: 'Freshly squeezed citrus' },
+      { icon: 'bi-egg', color: 'bg-white text-gray-500', name: 'Egg White', desc: 'Silky signature foam' },
+      { icon: 'bi-cup-hot', color: 'bg-amber-50 text-amber-600', name: 'Simple Syrup', desc: 'Balanced sweetness & bitters' },
+    ],
+    otherTitle: 'More cultural workshops in Cusco',
+    other: [
+      {
+        name: 'Peruvian Gastronomy Classics',
+        desc: 'Hands-on cooking class · 2 hours · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Torito de Pucará Painting Workshop',
+        desc: 'Andean ceramic art · 1.5–2 hours · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: 'Ready to toast in Cusco?',
+    ctaTitle: 'Add a Pisco tasting to your Cusco itinerary',
+    ctaSub: 'Perfect for your first afternoon acclimatizing in Cusco. Contact our local team to reserve your spot.',
+    ctaWaText: 'Hi Peru Beyond, I would like information about the Pisco Sour workshop in Cusco',
+    ctaWaBtn: 'Chat on WhatsApp',
+    ctaContactBtn: 'Inquire now',
   },
-];
+  pt: {
+    badge: 'Coquetelaria Artesanal',
+    h1Start: 'Making Sour +',
+    h1Gold: 'Pisco Tasting',
+    heroSub: 'Descubra a história e os segredos do coquetel mais famoso do Peru. Prepare seu próprio Pisco Sour e deguste piscos artesanais em Cusco.',
+    statHours: 'Horas',
+    statOrigin: 'Origem',
+    statLoc: 'Localização',
+    home: 'Início',
+    activities: 'Atividades',
+    current: 'Making Sour',
+    secTitle: 'Making Sour + Degustação de Piscos',
+    secSub: 'Coquetelaria artesanal · 2–3 horas · Cusco',
+    p1: 'Na aula "Making Sour" em Cusco, você será recebido pelo nosso bartender especialista, que apresentará a história do Pisco Sour — desde sua origem em Lima nos anos 1920 até virar símbolo nacional do Peru.',
+    p2: 'Aprenda a combinar pisco peruano, suco de limão fresco, clara de ovo e xarope na medida certa, prepare seu próprio coquetel (simples, duplo ou "Catedral") e finalize com uma degustação guiada de diferentes variedades de pisco.',
+    includesTitle: 'O que inclui',
+    highlights: [
+      'História do Pisco Sour: origem em Lima nos anos 1920',
+      'Ingredientes essenciais: pisco, limão, clara de ovo e xarope',
+      'Demonstração ao vivo com bartender especialista',
+      'Prepare seu próprio coquetel: simples, duplo ou "Catedral"',
+      'Degustação guiada de variedades de piscos peruanos',
+      'Sessão de perguntas e dicas de harmonização',
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duração', val: '2 a 3 horas' },
+      { icon: 'bi-geo-alt', label: 'Localização', val: 'Cusco, Peru' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequenos e privados' },
+      { icon: 'bi-translate', label: 'Idiomas', val: 'Espanhol / Inglês' },
+    ],
+    bookCta: 'Reservar experiência',
+    waText: 'Olá Peru Beyond, tenho interesse na aula Making Sour + Pisco Tasting em Cusco',
+    ingredientsTitle: 'Ingredientes do Pisco Sour',
+    ingredients: [
+      { icon: 'bi-droplet', color: 'bg-yellow-50 text-yellow-600', name: 'Pisco Peruano', desc: 'Uva quebranta ou italia' },
+      { icon: 'bi-circle', color: 'bg-green-50 text-green-600', name: 'Limão', desc: 'Suco natural espremido na hora' },
+      { icon: 'bi-egg', color: 'bg-white text-gray-500', name: 'Clara de ovo', desc: 'Para a espuma cremosa' },
+      { icon: 'bi-cup-hot', color: 'bg-amber-50 text-amber-600', name: 'Xarope', desc: 'Equilíbrio ideal de doçura' },
+    ],
+    otherTitle: 'Outras experiências em Cusco',
+    other: [
+      {
+        name: 'Clássicos da Gastronomia Peruana',
+        desc: 'Oficina gastronômica · 2 horas · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Pintura de Toritos de Pucará',
+        desc: 'Arte & Cultura andina · 1,5–2 horas · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: 'Pronto para viver o Peru?',
+    ctaTitle: 'Montamos sua experiência sob medida',
+    ctaSub: 'Nossa equipe orienta gratuitamente para encaixar a degustação de Pisco Sour no seu roteiro em Cusco.',
+    ctaWaText: 'Olá Peru Beyond, gostaria de informações sobre a aula de Pisco Sour em Cusco',
+    ctaWaBtn: 'WhatsApp direto',
+    ctaContactBtn: 'Consultar agora',
+  },
+}[lang];
 ---
 
 <Layout
@@ -60,45 +234,45 @@ const otherActivities = [
       <div class="hero-overlay"></div>
       <div class="relative z-10 max-w-3xl">
         <span class="inline-block text-[11px] font-bold tracking-[0.2em] uppercase text-gold mb-4 bg-gold/10 border border-gold/30 px-4 py-1.5 rounded-full">
-          Coctelería Artesanal
+          {copy.badge}
         </span>
         <h1 class="act-hero-title">
-          Making Sour + <span class="text-gold">Pisco Tasting</span>
+          {copy.h1Start} <span class="text-gold">{copy.h1Gold}</span>
         </h1>
         <p class="act-hero-sub">
-          Descubre la historia y los secretos del cóctel más emblemático del Perú. Prepara tu propio Pisco Sour y degusta variedades de piscos artesanales.
+          {copy.heroSub}
         </p>
 
         <!-- Stats -->
         <div class="flex items-center justify-center gap-8 mt-8">
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">2-3</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Horas</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statHours}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">1920</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Origen</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statOrigin}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">Cusco</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Ubicación</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statLoc}</span>
           </div>
         </div>
 
         <!-- Breadcrumb -->
         <nav class="flex items-center justify-center gap-2 text-xs text-white/40 mt-8">
-          <a href={`/${lang}`} class="hover:text-white transition-colors flex items-center gap-1">
+          <a href={`/${lang}/`} class="hover:text-white transition-colors flex items-center gap-1">
             <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
               <path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h4v-4h2v4h4a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .707-1.707l-7-7z"/>
             </svg>
-            Inicio
+            {copy.home}
           </a>
           <span class="text-white/20">›</span>
-          <a href={`/${lang}/actividades`} class="hover:text-white transition-colors">Actividades</a>
+          <a href={`/${lang}/actividades/`} class="hover:text-white transition-colors">{copy.activities}</a>
           <span class="text-white/20">›</span>
-          <span class="text-white/70">Making Sour</span>
+          <span class="text-white/70">{copy.current}</span>
         </nav>
       </div>
     </section>
@@ -107,33 +281,26 @@ const otherActivities = [
     <div class="act-content-bg">
       <div class="max-w-6xl mx-auto px-4 md:px-8 py-16 space-y-20">
 
-        <!-- Layout principal -->
         <section>
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-gold flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-cup-straw text-navy text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Making Sour + Pisco Tasting</h2>
-              <p class="act-section-sub">Coctelería artesanal · 2–3 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.secTitle}</h2>
+              <p class="act-section-sub">{copy.secSub}</p>
             </div>
           </div>
 
           <div class="grid lg:grid-cols-2 gap-12 items-start">
 
-            <!-- Texto -->
             <div class="order-2 lg:order-1">
-              <p class="act-desc mb-4">
-                En la clase "Making Sour", los participantes comenzarán con una cálida bienvenida en nuestra ubicación designada. Nuestro experto bartender introducirá la historia del Pisco Sour, destacando su origen en Cusco los años 1920 y cómo se ha convertido en uno de los cócteles más emblemáticos de Perú.
-              </p>
-              <p class="act-desc mb-6">
-                Se explicará a los asistentes los componentes clave del Pisco Sour: pisco, jugo de limón, clara de huevo y almíbar de azúcar. Los participantes tendrán la oportunidad de preparar su propio cóctel eligiendo entre sencillo, doble o "Catedral", y posteriormente compartirán impresiones con el grupo. La actividad cierra con degustación de variedades de piscos peruanos.
-              </p>
+              <p class="act-desc mb-4">{copy.p1}</p>
+              <p class="act-desc mb-6">{copy.p2}</p>
 
-              <!-- Highlights -->
-              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Incluye</p>
+              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">{copy.includesTitle}</p>
               <ul class="space-y-3 mb-8">
-                {highlights.map(item => (
+                {copy.highlights.map(item => (
                   <li class="flex items-start gap-3">
                     <span class="flex-shrink-0 w-5 h-5 rounded-full bg-gold/20 flex items-center justify-center mt-0.5">
                       <i class="bi bi-check text-gold text-xs font-bold"></i>
@@ -143,42 +310,27 @@ const otherActivities = [
                 ))}
               </ul>
 
-              <!-- Info rápida -->
               <div class="grid grid-cols-2 gap-3 mb-8">
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-clock text-yellow-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Duración</span>
-                  <span class="text-gray-500 text-xs">2 a 3 horas</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-geo-alt text-yellow-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Ubicación</span>
-                  <span class="text-gray-500 text-xs">Cusco, Perú</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-people text-yellow-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Grupos</span>
-                  <span class="text-gray-500 text-xs">Pequeños y privados</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-translate text-yellow-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Idioma</span>
-                  <span class="text-gray-500 text-xs">Español / Inglés</span>
-                </div>
+                {copy.info.map((item) => (
+                  <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                    <i class={`bi ${item.icon} text-yellow-500 text-lg mb-1 block`}></i>
+                    <span class="text-navy font-bold text-sm block">{item.label}</span>
+                    <span class="text-gray-500 text-xs">{item.val}</span>
+                  </div>
+                ))}
               </div>
 
               <a
-                href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Making Sour + Pisco Tasting')}`}
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.waText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="act-main-cta"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                Reservar experiencia
+                {copy.bookCta}
               </a>
             </div>
 
-            <!-- Imagen -->
             <div class="order-1 lg:order-2">
               <img
                 src="/images/Actividades/Pisco.webp"
@@ -190,17 +342,12 @@ const otherActivities = [
           </div>
         </section>
 
-        <!-- Cómo prepararlo -->
+        <!-- Ingredientes -->
         <section>
           <div class="act-divider mb-14"></div>
-          <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Ingredientes del Pisco Sour</p>
+          <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">{copy.ingredientsTitle}</p>
           <div class="grid sm:grid-cols-4 gap-4">
-            {[
-              { icon: 'bi-droplet', color: 'bg-yellow-50 text-yellow-600', name: 'Pisco', desc: 'Uva quebranta o italia' },
-              { icon: 'bi-circle', color: 'bg-green-50 text-green-600', name: 'Limón', desc: 'Jugo fresco natural' },
-              { icon: 'bi-egg', color: 'bg-white text-gray-500', name: 'Clara de huevo', desc: 'Para la espuma' },
-              { icon: 'bi-cup-hot', color: 'bg-amber-50 text-amber-600', name: 'Almíbar', desc: 'Azúcar derretida' },
-            ].map(item => (
+            {copy.ingredients.map(item => (
               <div class="dish-card text-center items-center">
                 <div class={`dish-icon ${item.color} mx-auto`}>
                   <i class={`bi ${item.icon} text-xl`}></i>
@@ -215,9 +362,9 @@ const otherActivities = [
         <!-- Otras actividades -->
         <section>
           <div class="act-divider mb-14"></div>
-          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Otras experiencias</h2>
+          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">{copy.otherTitle}</h2>
           <div class="grid sm:grid-cols-2 gap-5">
-            {otherActivities.map(act => (
+            {copy.other.map(act => (
               <a href={act.href} class="group relative overflow-hidden rounded-2xl h-52 block">
                 <img src={act.img} alt={act.alt} class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -238,26 +385,26 @@ const otherActivities = [
           <img src="/images/Actividades/Pisco.webp" alt={imageAlts.piscoTasting[lang]} class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" />
           <div class="absolute inset-0 bg-navy/80"></div>
           <div class="relative z-10 text-center py-16 px-6">
-            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">¿Listo para vivir el Perú?</span>
-            <h2 class="cta-banner-title">Diseñamos tu experiencia a medida</h2>
+            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">{copy.ctaKicker}</span>
+            <h2 class="cta-banner-title">{copy.ctaTitle}</h2>
             <p class="cta-banner-sub">
-              Nuestro equipo te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.
+              {copy.ctaSub}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
               <a
-                href="https://wa.me/51943491959?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20clase%20de%20Pisco%20Sour"
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.ctaWaText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                WhatsApp directo
+                {copy.ctaWaBtn}
               </a>
               <a
-                href={`/${lang}/contacto`}
+                href={`/${lang}/contacto/`}
                 class="inline-flex items-center gap-2 bg-gold hover:bg-yellow-400 text-navy font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
-                Consultar ahora
+                {copy.ctaContactBtn}
                 <i class="bi bi-arrow-right"></i>
               </a>
             </div>

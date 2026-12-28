@@ -194,9 +194,9 @@ const waLabels = {
 
       <!-- Breadcrumb -->
       <nav class="text-white/60 text-xs uppercase tracking-widest mb-5 flex items-center gap-2 hero-fade" style="animation-delay: 0.1s">
-        <a href={`/${lang}`} class="hover:text-gold transition-colors">{t['tour.home']}</a>
+        <a href={`/${lang}/`} class="hover:text-gold transition-colors">{t['tour.home']}</a>
         <span class="text-white/30">›</span>
-        <a href={`/${lang}/tours`} class="hover:text-gold transition-colors">{t['tour.tours']}</a>
+        <a href={`/${lang}/tours/`} class="hover:text-gold transition-colors">{t['tour.tours']}</a>
         <span class="text-white/30">›</span>
         <span class="text-gold">{title}</span>
       </nav>
@@ -943,7 +943,7 @@ const waLabels = {
               <span class="text-white text-3xl font-light">+</span>
               <span class="text-white text-sm font-bold uppercase tracking-wider">{t['tour.see_more']}</span>
               {gallery.length > 4 && (
-                <span class="text-white/70 text-xs">{gallery.length - 4} fotos más</span>
+                <span class="text-white/70 text-xs">{gallery.length - 4} {lang === 'en' ? 'more photos' : lang === 'pt' ? 'mais fotos' : 'fotos más'}</span>
               )}
             </div>
           </div>
@@ -968,7 +968,7 @@ const waLabels = {
                   <path d="M8 5v14l11-7z"/>
                 </svg>
               </div>
-              <span class="text-white text-sm font-bold uppercase tracking-wider">Ver Video</span>
+              <span class="text-white text-sm font-bold uppercase tracking-wider">{lang === 'en' ? 'Watch Video' : lang === 'pt' ? 'Ver Vídeo' : 'Ver Video'}</span>
             </div>
           </div>
         )}
@@ -991,7 +991,7 @@ const waLabels = {
           <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-4" data-i18n="social.tour_title">{t['social.tour_title']}</h2>
           <p class="text-gray-400 text-sm leading-relaxed mb-6" data-i18n="social.tour_desc">{t['social.tour_desc']}</p>
           <a
-            href={`/${lang}/equipo`}
+            href={`/${lang}/equipo/`}
             class="inline-flex items-center gap-2 bg-gold hover:bg-amber-400 text-navy font-bold text-sm px-6 py-3 rounded-xl transition-all"
             data-i18n="social.tour_cta"
           >

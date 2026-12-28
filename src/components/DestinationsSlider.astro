@@ -1,27 +1,35 @@
 ---
 import { imageAlts } from '../i18n/imageAlts';
+import { ui } from '../i18n/ui';
 
 interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 
-const lang = Astro.url.pathname.split('/')[1];
-const currentLang = ['es', 'en', 'pt'].includes(lang) ? (lang as 'es' | 'en' | 'pt') : 'es';
+const pathLang = Astro.url.pathname.split('/')[1];
+const currentLang = Astro.props.lang ?? (['es', 'en', 'pt'].includes(pathLang) ? (pathLang as 'es' | 'en' | 'pt') : 'es');
+const t = ui[currentLang] ?? ui.es;
+
+const cityNames = {
+  es: ['Tours en Cusco', 'Tours en Lima', 'Tours en Arequipa', 'Tours en Ica', 'Tours en Puno'],
+  en: ['Cusco Tours', 'Lima Tours', 'Arequipa Tours', 'Ica Tours', 'Puno Tours'],
+  pt: ['Passeios em Cusco', 'Passeios em Lima', 'Passeios em Arequipa', 'Passeios em Ica', 'Passeios em Puno'],
+}[currentLang];
 
 const destinos = [
-  { name: 'Tours en Cusco', tours: 26, image: '/images/Cuzco/cusco.webp', href: `/${currentLang}/tours/cusco`, alt: imageAlts.destinationCusco[currentLang] },
-  { name: 'Tours en Lima', tours: 10, image: '/images/Lima/lima.webp', href: `/${currentLang}/tours`, alt: imageAlts.miraflores[currentLang] },
-  { name: 'Tours en Arequipa', tours: 7, image: '/images/Montaña_de_7_colores/DSC03311.webp', href: `/${currentLang}/tours`, alt: imageAlts.destinationArequipa[currentLang] },
-  { name: 'Tours en Ica', tours: 7, image: '/images/Huacachina/ica.webp', href: `/${currentLang}/tours`, alt: imageAlts.huacachinaOasis[currentLang] },
-  { name: 'Tours en Puno', tours: 2, image: '/images/Isla_de_los_uros/FT%201.webp', href: `/${currentLang}/tours`, alt: imageAlts.destinationPuno[currentLang] },
+  { name: cityNames[0], tours: 26, image: '/images/Cuzco/cusco.webp', href: `/${currentLang}/tours/cusco/`, alt: imageAlts.destinationCusco[currentLang] },
+  { name: cityNames[1], tours: 10, image: '/images/Lima/lima.webp', href: `/${currentLang}/tours/`, alt: imageAlts.miraflores[currentLang] },
+  { name: cityNames[2], tours: 7, image: '/images/Montaña_de_7_colores/DSC03311.webp', href: `/${currentLang}/tours/`, alt: imageAlts.destinationArequipa[currentLang] },
+  { name: cityNames[3], tours: 7, image: '/images/Huacachina/ica.webp', href: `/${currentLang}/tours/`, alt: imageAlts.huacachinaOasis[currentLang] },
+  { name: cityNames[4], tours: 2, image: '/images/Isla_de_los_uros/FT%201.webp', href: `/${currentLang}/tours/`, alt: imageAlts.destinationPuno[currentLang] },
 ];
 ---
 <section class="section destinations-section">
   <div class="container-pb">
     <div class="text-center mb-12">
-      <span class="script-title" style="color: #f6d06a;" data-i18n="dest.badge">Destinos</span>
-      <h2 class="text-3xl md:text-4xl font-bold mt-2" style="color: #ffffff;" data-i18n="dest.title">Estos destinos te esperan… Más de lo que imaginas</h2>
-      <p class="text-sm mt-3 max-w-xl mx-auto" style="color: rgba(255,255,255,0.55);" data-i18n="dest.desc">Explora los mejores destinos de Perú: Cusco, Lima, Arequipa y Puno. Cultura, historia y paisajes únicos te esperan en cada rincón. ¡Descúbrelos todos!</p>
+      <span class="script-title" style="color: #f6d06a;" data-i18n="dest.badge">{t['dest.badge']}</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2" style="color: #ffffff;" data-i18n="dest.title">{t['dest.title']}</h2>
+      <p class="text-sm mt-3 max-w-xl mx-auto" style="color: rgba(255,255,255,0.55);" data-i18n="dest.desc">{t['dest.desc']}</p>
     </div>
     <div class="swiper destinos-swiper">
       <div class="swiper-wrapper">

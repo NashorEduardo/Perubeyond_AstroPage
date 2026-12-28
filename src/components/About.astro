@@ -1,10 +1,33 @@
 ---
 import { imageAlts } from '../i18n/imageAlts';
+import { ui } from '../i18n/ui';
 
 interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 const { lang = 'es' } = Astro.props;
+const t = ui[lang] ?? ui.es;
+
+const igCopy = {
+  es: {
+    loc: 'Huacachina, Ica — Perú',
+    likes: '248 Me gusta',
+    caption: 'El oasis escondido de Huacachina 🌊🏜️ Una de las maravillas naturales más impresionantes del Perú. ¿Te atreves a deslizarte por sus dunas?',
+    more: 'Ver más en Instagram →',
+  },
+  en: {
+    loc: 'Huacachina, Ica — Peru',
+    likes: '248 likes',
+    caption: 'The hidden oasis of Huacachina 🌊🏜️ One of Peru\'s most breathtaking natural wonders. Dare to sandboard down its giant dunes?',
+    more: 'See more on Instagram →',
+  },
+  pt: {
+    loc: 'Huacachina, Ica — Peru',
+    likes: '248 curtidas',
+    caption: 'O oásis escondido de Huacachina 🌊🏜️ Uma das maravilhas naturais mais impressionantes do Peru. Você se atreve a deslizar pelas suas dunas?',
+    more: 'Ver mais no Instagram →',
+  },
+}[lang];
 
 const certLogos = [
   { src: '/images/PeruBeyond/gercetur.webp', alt: 'Gercetur' },
@@ -31,7 +54,7 @@ const certLogos = [
             </div>
             <div class="ig-user">
               <span class="ig-username">perubeyond</span>
-              <span class="ig-location">Huacachina, Ica — Perú</span>
+              <span class="ig-location">{igCopy.loc}</span>
             </div>
             <svg class="ig-dots" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
               <circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/>
@@ -59,26 +82,26 @@ const certLogos = [
 
           <!-- Info -->
           <div class="ig-info">
-            <p class="ig-likes">248 Me gusta</p>
+            <p class="ig-likes">{igCopy.likes}</p>
             <p class="ig-caption">
               <span class="ig-username">perubeyond</span>
-              El oasis escondido de Huacachina 🌊🏜️ Una de las maravillas naturales más impresionantes del Perú. ¿Te atreves a deslizarte por sus dunas?
+              {igCopy.caption}
             </p>
             <a
               href="https://www.instagram.com/perubeyond/"
               target="_blank"
               rel="noopener noreferrer"
               class="ig-ver-mas"
-            >Ver más en Instagram →</a>
+            >{igCopy.more}</a>
           </div>
         </div>
       </div>
 
       <!-- Columna derecha -->
       <div>
-        <span class="script-title" data-i18n="about.badge">Sobre Nosotros</span>
-        <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4" style="font-family:'Raleway',sans-serif;" data-i18n="about.title">Tu Puerta de Entrada a un Perú Auténtico y Exclusivo</h2>
-        <p class="text-gray-600 mb-6" data-i18n="about.desc">En Peru Beyond, creamos rutas únicas y significativas que van mucho más allá de lo convencional. Nos especializamos en conectar a viajeros exigentes con la esencia viva de los Andes, la Amazonía y nuestras costas, permitiéndoles descubrir el Perú desde una perspectiva auténtica, profunda y memorable. Cada experiencia es cuidadosamente diseñada para integrar cultura, naturaleza y confort, combinando tradiciones ancestrales con paisajes extraordinarios y servicios de alta calidad. Nuestro compromiso es ofrecer un servicio personalizado, cuidando cada detalle de tu aventura para que vivas un viaje exclusivo, inspirador y lleno de momentos inolvidables.</p>
+        <span class="script-title" data-i18n="about.badge">{t['about.badge']}</span>
+        <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4" style="font-family:'Raleway',sans-serif;" data-i18n="about.title">{t['about.title']}</h2>
+        <p class="text-gray-600 mb-6" data-i18n="about.desc">{t['about.desc']}</p>
 
         <a
           href="https://www.tripadvisor.com.pe/Attraction_Review-g294314-d33404487-Reviews-Peru_Beyond-Cusco_Cusco_Region.html"
@@ -95,7 +118,7 @@ const certLogos = [
           />
           <div>
             <div class="flex text-[#34E0A1] text-lg">★★★★✬</div>
-            <span class="text-xs text-gray-600" data-i18n="about.reviews">4.9 · 30 reseñas en TripAdvisor</span>
+            <span class="text-xs text-gray-600" data-i18n="about.reviews">{t['about.reviews']}</span>
           </div>
         </a>
       </div>

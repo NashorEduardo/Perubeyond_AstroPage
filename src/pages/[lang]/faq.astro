@@ -14,35 +14,215 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const faqSections = [
-  {
-    category: 'General',
-    items: [
-      { q: '¿Cómo Puedo Reservar Un Viaje En Su Página Web?', a: '' },
-      { q: '¿Qué Métodos De Pago Aceptan?', a: '' },
-      { q: '¿Puedo Hacer Cambios En Mi Reserva Después De Realizarla?', a: '' },
-      { q: '¿Cuál Es Su Política De Cancelación?', a: '' },
-      { q: '¿Ofrecen Descuentos Para Reservas De Grupos?', a: '' },
+const copy = {
+  es: {
+    h1First: 'Preguntas',
+    h1Gold: 'Frecuentes',
+    heroSub: 'Todo lo que necesitas saber antes de reservar tu aventura por Cusco, Machu Picchu y el Perú.',
+    home: 'Inicio',
+    collageKicker: 'Destinos que te esperan',
+    collageTitle: 'El Perú que vamos a mostrarte',
+    supportKicker: 'Soporte',
+    supportTitle1: '¿Tienes alguna',
+    supportTitle2: 'duda sobre tu viaje?',
+    supportDesc: 'Aquí encontrarás respuestas claras sobre reservas, pagos, entradas a Machu Picchu y aclimatación. Si necesitas asesoría personalizada, escríbenos.',
+    waBtn: 'Escríbenos al WhatsApp',
+    directContact: 'Contacto Directo',
+    sections: [
+      {
+        category: 'Reservas y Pagos',
+        items: [
+          {
+            q: '¿Cómo puedo reservar un viaje en su página web?',
+            a: 'Puedes reservar directamente desde la ficha de cada tour mediante WhatsApp (+51 943 491 959), el botón de pago seguro WeTravel o nuestro formulario de consulta. Nuestro equipo en Cusco confirma disponibilidad en menos de 24 a 48 horas y emite tu voucher oficial una vez recibido el depósito.',
+          },
+          {
+            q: '¿Qué métodos de pago aceptan?',
+            a: 'Aceptamos tarjetas de crédito y débito Visa y Mastercard, pagos online seguros vía WeTravel, transferencias bancarias nacionales e internacionales, Western Union, MoneyGram y pagos en efectivo en nuestra oficina de Cusco (Calle Zetas 109).',
+          },
+          {
+            q: '¿Cuál es el proceso y calendario de pagos?',
+            a: 'Para confirmar tu reserva y asegurar boletos oficiales (Machu Picchu, trenes y hoteles) solicitamos un depósito mínimo del 30% del valor total del programa. El saldo restante se abona antes del inicio de los servicios según el cronograma acordado con tu asesor.',
+          },
+          {
+            q: '¿Existen cargos adicionales o sobrecargos?',
+            a: 'Nuestras tarifas muestran claramente todo lo incluido y no incluido en cada tour. Los turistas extranjeros no residentes están exonerados del 18% de IGV en paquetes y hospedaje presentando su pasaporte y sello de ingreso vigente. Las comisiones por transferencia internacional o pasarela de tarjeta corren por cuenta del cliente y se informan con transparencia antes del pago.',
+          },
+          {
+            q: '¿Ofrecen tarifas especiales o tours privados para grupos y familias?',
+            a: 'Sí. Diseñamos salidas privadas para parejas, familias con niños y grupos de amigos o empresas, además de descuentos escalonados según el número de viajeros.',
+          },
+        ],
+      },
+      {
+        category: 'Cambios, Cancelaciones y Consejos de Viaje',
+        items: [
+          {
+            q: '¿Puedo hacer cambios de fecha en mi reserva después de realizarla?',
+            a: 'Sí, evaluamos reprogramaciones sujetas a disponibilidad y a las políticas de cada proveedor externo. Ten en cuenta que las entradas estatales a Machu Picchu y Camino Inca tienen fecha y circuito fijos establecidos por el Ministerio de Cultura, mientras que los boletos de tren admiten cambios hasta 48 horas antes con el recargo administrativo del operador ferroviario.',
+          },
+          {
+            q: '¿Cuál es su política de cancelación?',
+            a: 'Para paquetes generales: cancelaciones con más de 70 días de anticipación tienen una penalidad del 25%; entre 70 y 45 días previos, 50%; y dentro de los 45 días previos o No Show, 100%. Puedes revisar todos los detalles en nuestra página de Política de Reservas y Cancelación.',
+          },
+          {
+            q: '¿Puedo transferir mi reserva a otra persona?',
+            a: 'Los servicios terrestres locales pueden evaluarse caso por caso, pero los boletos oficiales de Machu Picchu, Camino Inca, trenes (PeruRail / Inca Rail) y vuelos son estrictamente personales e intransferibles por normativa gubernamental.',
+          },
+          {
+            q: '¿Con cuánta anticipación debo reservar Machu Picchu?',
+            a: 'Recomendamos reservar entre 2 y 4 meses antes para asegurar el Circuito 2 (ruta clásica), especialmente en temporada alta (mayo a septiembre y fiestas). Para Camino Inca Clásico se recomienda reservar con 5 a 6 meses de anticipación.',
+          },
+          {
+            q: '¿Cuántos días necesito para aclimatarme a la altura de Cusco?',
+            a: 'Cusco se encuentra a 3,399 m s. n. m. Recomendamos pasar los primeros 1 a 2 días haciendo actividades suaves (City Tour o Valle Sagrado, que está a menor altitud) antes de realizar caminatas exigentes como Laguna Humantay (4,200 m) o Montaña de 7 Colores (5,036 m).',
+          },
+        ],
+      },
     ],
   },
-  {
-    category: 'Consejos de Viaje',
-    items: [
-      { q: '¿Cuál Es El Proceso Y Calendario De Pagos?', a: '' },
-      { q: '¿Existen Cargos Adicionales O Sobrecargos?', a: '' },
-      { q: '¿Puedo Transferir Mi Reserva A Otra Persona?', a: '' },
-      { q: '¿Puedo Solicitar Un Tour Privado Para Mi Grupo?', a: '' },
-      { q: '¿Ofrecen Tarifas Especiales Para Grupos?', a: '' },
+  en: {
+    h1First: 'Frequently Asked',
+    h1Gold: 'Questions',
+    heroSub: 'Everything you need to know before booking your Cusco, Machu Picchu, and Peru adventure.',
+    home: 'Home',
+    collageKicker: 'Destinations waiting for you',
+    collageTitle: 'The Peru we will show you',
+    supportKicker: 'Traveler Support',
+    supportTitle1: 'Have questions',
+    supportTitle2: 'about your Peru trip?',
+    supportDesc: 'Find clear answers on bookings, deposits, Machu Picchu entry circuits, and altitude acclimatization. Need tailored advice? Message our Cusco team.',
+    waBtn: 'Chat on WhatsApp',
+    directContact: 'Direct Contact',
+    sections: [
+      {
+        category: 'Bookings & Payments',
+        items: [
+          {
+            q: 'How do I book a tour on your website?',
+            a: 'You can book from any tour page via WhatsApp (+51 943 491 959), our secure WeTravel checkout button, or the inquiry form. Our Cusco specialists confirm ticket and hotel availability within 24–48 hours and issue your official voucher once your deposit is received.',
+          },
+          {
+            q: 'What payment methods do you accept?',
+            a: 'We accept Visa and Mastercard credit/debit cards, secure online payments via WeTravel, international and domestic bank transfers, Western Union, MoneyGram, and cash payments at our Cusco office (Calle Zetas 109).',
+          },
+          {
+            q: 'What is the deposit and payment schedule?',
+            a: 'A minimum deposit of 30% of the total package price is required to confirm your reservation and secure official Machu Picchu tickets, trains, and hotels. The remaining balance is due prior to the start of your tour according to the schedule confirmed by your travel advisor.',
+          },
+          {
+            q: 'Are there any hidden fees or extra taxes?',
+            a: 'Every tour page clearly lists all inclusions and exclusions. Non-resident foreign tourists are exempt from Peru’s 18% VAT (IGV) on hotel/tour packages upon presenting a valid passport and entry stamp. International wire or card processing fees are covered by the traveler and disclosed upfront before payment.',
+          },
+          {
+            q: 'Do you offer private tours or group discounts?',
+            a: 'Yes! Almost every itinerary can be operated privately for couples, families with children, or groups of friends, and we offer tiered discounts for larger groups.',
+          },
+        ],
+      },
+      {
+        category: 'Changes, Cancellations & Travel Tips',
+        items: [
+          {
+            q: 'Can I change my travel dates after booking?',
+            a: 'Date changes are evaluated based on availability and third-party provider rules. Please note that government-issued Machu Picchu and Inca Trail permits are locked to a specific date and entry time, while PeruRail / Inca Rail train tickets allow modifications up to 48 hours prior subject to operator fees.',
+          },
+          {
+            q: 'What is your cancellation policy?',
+            a: 'For standard tour packages: cancellations more than 70 days prior incur a 25% penalty; 70 to 45 days prior incur a 50% penalty; and within 45 days or No Show incur a 100% penalty. See our Booking & Cancellation Policy page for full details.',
+          },
+          {
+            q: 'Can I transfer my booking to another person?',
+            a: 'Official Machu Picchu permits, Inca Trail permits, train tickets, and domestic flights are strictly personal and non-transferable under Peruvian Ministry of Culture regulations.',
+          },
+          {
+            q: 'How far in advance should I book Machu Picchu?',
+            a: 'We recommend booking 2 to 4 months ahead to secure Circuit 2 (the classic panoramic route), especially during peak dry season (May–September). For the Classic Inca Trail, book 5 to 6 months in advance.',
+          },
+          {
+            q: 'How many days do I need to acclimatize to Cusco’s altitude?',
+            a: 'Cusco sits at 3,399 m (11,150 ft). Spend your first 1–2 days taking it easy or exploring the lower-altitude Sacred Valley (2,870 m) before tackling high-altitude treks like Humantay Lake (4,200 m) or Rainbow Mountain (5,036 m).',
+          },
+        ],
+      },
     ],
   },
-];
+  pt: {
+    h1First: 'Perguntas',
+    h1Gold: 'Frequentes',
+    heroSub: 'Tudo o que você precisa saber antes de reservar sua viagem para Cusco, Machu Picchu e o Peru.',
+    home: 'Início',
+    collageKicker: 'Destinos que esperam por você',
+    collageTitle: 'O Peru que vamos mostrar a você',
+    supportKicker: 'Suporte',
+    supportTitle1: 'Tem alguma dúvida',
+    supportTitle2: 'sobre sua viagem?',
+    supportDesc: 'Confira respostas claras sobre reservas, pagamentos, ingressos para Machu Picchu e aclimatação em Cusco. Se precisar de ajuda personalizada, fale conosco.',
+    waBtn: 'Fale pelo WhatsApp',
+    directContact: 'Contato Direto',
+    sections: [
+      {
+        category: 'Reservas e Pagamentos',
+        items: [
+          {
+            q: 'Como posso reservar uma viagem pelo site?',
+            a: 'Você pode reservar diretamente na página de cada passeio pelo WhatsApp (+51 943 491 959), pelo botão seguro WeTravel ou pelo formulário de consulta. Nossa equipe em Cusco confirma a disponibilidade em até 24–48 horas e emite seu voucher oficial após o pagamento do sinal.',
+          },
+          {
+            q: 'Quais formas de pagamento vocês aceitam?',
+            a: 'Aceitamos cartões de crédito e débito Visa e Mastercard, pagamento online via WeTravel, transferências bancárias internacionais, Western Union, MoneyGram e pagamento em espécie em nosso escritório em Cusco (Calle Zetas 109).',
+          },
+          {
+            q: 'Como funciona o sinal e o pagamento do saldo?',
+            a: 'Para confirmar sua reserva e emitir ingressos oficiais (Machu Picchu, trens e hotéis), solicitamos um sinal mínimo de 30% do valor total do pacote. O saldo restante é pago antes do início dos serviços conforme combinado com seu consultor.',
+          },
+          {
+            q: 'Existem taxas extras ou impostos adicionais?',
+            a: 'Todas as nossas páginas detalham claramente o que está incluído e não incluído. Turistas estrangeiros não residentes no Peru são isentos do imposto IGV (18%) em pacotes com hospedagem mediante apresentação de passaporte ou RG Mercosul válido com carimbo de entrada. Taxas bancárias ou de cartão internacional são informadas antes do pagamento.',
+          },
+          {
+            q: 'Vocês oferecem passeios privados ou descontos para grupos?',
+            a: 'Sim! Operamos saídas privadas para casais, famílias com crianças e grupos de amigos, além de tarifas especiais para grupos.',
+          },
+        ],
+      },
+      {
+        category: 'Alterações, Cancelamentos e Dicas de Viagem',
+        items: [
+          {
+            q: 'Posso alterar a data da minha reserva depois de confirmada?',
+            a: 'Avaliamos reagendamentos conforme a disponibilidade e as regras de cada fornecedor. Lembre-se de que os ingressos oficiais de Machu Picchu e Trilha Inca possuem data e horário fixos definidos pelo Ministério da Cultura do Peru, enquanto passagens de trem permitem alterações até 48 horas antes mediante taxa da ferrovia.',
+          },
+          {
+            q: 'Qual é a política de cancelamento?',
+            a: 'Para pacotes gerais: cancelamentos com mais de 70 dias de antecedência têm retenção de 25%; entre 70 e 45 dias, 50%; e dentro de 45 dias ou não comparecimento (No Show), 100%. Consulte todos os detalhes na página Política de Reservas e Cancelamento.',
+          },
+          {
+            q: 'Posso transferir minha reserva para outra pessoa?',
+            a: 'Ingressos oficiais de Machu Picchu, Trilha Inca, trens (PeruRail / Inca Rail) e voos são estritamente pessoais e intransferíveis por regulamentação oficial.',
+          },
+          {
+            q: 'Com quanta antecedência devo reservar Machu Picchu?',
+            a: 'Recomendamos reservar de 2 a 4 meses antes para garantir o Circuito 2 (rota clássica), especialmente na alta temporada (maio a setembro). Para a Trilha Inca Clássica, reserve com 5 a 6 meses de antecedência.',
+          },
+          {
+            q: 'Quantos dias preciso para me aclimatar à altitude de Cusco?',
+            a: 'Cusco está a 3.399 m de altitude. Recomendamos reservar os primeiros 1 a 2 dias para passeios leves (City Tour ou Vale Sagrado, que fica em altitude menor) antes de fazer trilhas intensas como Laguna Humantay (4.200 m) ou Montanha de 7 Cores (5.036 m).',
+          },
+        ],
+      },
+    ],
+  },
+}[lang];
+
+const allFaqItems = copy.sections.flatMap((s) => s.items);
 
 const collageImages = [
-  { src: '/images/Machupicchu/IMG_7709.webp',                    alt: 'Machu Picchu'       },
-  { src: '/images/Cuzco/cusco.webp',                             alt: 'Plaza de Cusco'     },
-  { src: '/images/Montaña_de_7_colores/DSC02961.webp',           alt: 'Montaña de Colores' },
-  { src: '/images/Laguna_Humantay/DSC04361.webp',                alt: 'Laguna Humantay'    },
-  { src: '/images/Huacachina/ica.webp',                           alt: 'Huacachina, Ica'    },
+  { src: '/images/Machupicchu/IMG_7709.webp', alt: 'Machu Picchu' },
+  { src: '/images/Cuzco/cusco.webp', alt: 'Cusco' },
+  { src: '/images/Montaña_de_7_colores/DSC02961.webp', alt: lang === 'en' ? 'Rainbow Mountain' : lang === 'pt' ? 'Montanha de 7 Cores' : 'Montaña de Colores' },
+  { src: '/images/Laguna_Humantay/DSC04361.webp', alt: lang === 'en' ? 'Humantay Lake' : 'Laguna Humantay' },
+  { src: '/images/Huacachina/ica.webp', alt: 'Huacachina, Ica' },
 ];
 ---
 
@@ -51,6 +231,20 @@ const collageImages = [
   description={pageMeta.faq[lang].description}
   lang={lang}
 >
+  <!-- Schema.org: FAQPage -->
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": allFaqItems.map((item) => ({
+      "@type": "Question",
+      "name": item.q,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.a,
+      },
+    })),
+  })} />
+
   <Header lang={lang} />
 
   <main class="bg-white">
@@ -69,11 +263,11 @@ const collageImages = [
       <div class="relative z-10">
         <p class="script-title text-white/75 mb-3 text-lg">Peru Beyond</p>
         <h1 class="faq-hero-title">
-          Preguntas <span class="text-gold">Frecuentes</span>
+          {copy.h1First} <span class="text-gold">{copy.h1Gold}</span>
         </h1>
-        <p class="faq-hero-sub">Todo lo que necesitas saber antes de tu aventura peruana.</p>
+        <p class="faq-hero-sub">{copy.heroSub}</p>
         <nav class="flex items-center justify-center gap-2 text-xs text-white/50 mt-5">
-          <a href={`/${lang}`} class="hover:text-white transition-colors">Inicio</a>
+          <a href={`/${lang}/`} class="hover:text-white transition-colors">{copy.home}</a>
           <span class="text-white/30">›</span>
           <span class="text-white/80">FAQ</span>
         </nav>
@@ -85,34 +279,28 @@ const collageImages = [
       <div class="max-w-5xl mx-auto">
 
         <div class="text-center mb-10">
-          <span class="script-title block mb-2">Destinos que te esperan</span>
-          <h2 class="text-2xl md:text-3xl font-bold text-navy">El Perú que vamos a mostrarte</h2>
+          <span class="script-title block mb-2">{copy.collageKicker}</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-navy">{copy.collageTitle}</h2>
           <div class="w-10 h-px bg-amber-400 mx-auto mt-4"></div>
         </div>
 
-        <!-- Mosaico bento (5 imágenes) -->
         <div class="collage-grid">
-          <!-- 1: Grande izquierda — Machu Picchu -->
           <div class="collage-tall overflow-hidden collage-img-wrap">
             <img src={collageImages[0].src} alt={collageImages[0].alt} class="collage-img" loading="lazy" decoding="async" />
             <div class="collage-label">{collageImages[0].alt}</div>
           </div>
-          <!-- 2: Centro arriba — Cusco -->
           <div class="overflow-hidden collage-img-wrap">
             <img src={collageImages[1].src} alt={collageImages[1].alt} class="collage-img" loading="lazy" decoding="async" />
             <div class="collage-label">{collageImages[1].alt}</div>
           </div>
-          <!-- 3: Derecha arriba — Montaña Colores -->
           <div class="overflow-hidden collage-img-wrap">
             <img src={collageImages[2].src} alt={collageImages[2].alt} class="collage-img" loading="lazy" decoding="async" />
             <div class="collage-label">{collageImages[2].alt}</div>
           </div>
-          <!-- 4: Centro abajo — Humantay -->
           <div class="overflow-hidden collage-img-wrap">
             <img src={collageImages[3].src} alt={collageImages[3].alt} class="collage-img" loading="lazy" decoding="async" />
             <div class="collage-label">{collageImages[3].alt}</div>
           </div>
-          <!-- 5: Derecha abajo — Huacachina -->
           <div class="overflow-hidden collage-img-wrap">
             <img src={collageImages[4].src} alt={collageImages[4].alt} class="collage-img" loading="lazy" decoding="async" />
             <div class="collage-label">{collageImages[4].alt}</div>
@@ -128,15 +316,14 @@ const collageImages = [
 
         <div class="grid md:grid-cols-[1fr_2fr] gap-16 items-start">
 
-          <!-- Columna izquierda: descripción sticky -->
           <div class="md:sticky md:top-28">
-            <span class="script-title block mb-3">Soporte</span>
+            <span class="script-title block mb-3">{copy.supportKicker}</span>
             <h2 class="text-2xl md:text-3xl font-bold text-navy leading-tight mb-4">
-              ¿Tienes alguna<br/>duda sobre tu viaje?
+              {copy.supportTitle1}<br/>{copy.supportTitle2}
             </h2>
             <div class="w-8 h-px bg-amber-400 mb-5"></div>
             <p class="text-gray-400 text-sm leading-relaxed mb-8">
-              Aquí encontrarás respuestas a las preguntas más comunes. Si no encuentras lo que buscas, nuestro equipo está disponible para ayudarte.
+              {copy.supportDesc}
             </p>
             <a
               href="https://wa.me/51943491959"
@@ -145,12 +332,11 @@ const collageImages = [
               class="inline-flex items-center gap-3 bg-gray-900 hover:bg-amber-500 text-white text-sm font-semibold px-6 py-3 rounded-full transition-all duration-300"
             >
               <i class="bi bi-whatsapp text-base"></i>
-              Escríbenos al WhatsApp
+              {copy.waBtn}
             </a>
 
-            <!-- Tarjeta de contacto -->
             <div class="mt-8 p-5 rounded-2xl border border-amber-100 bg-amber-50">
-              <p class="text-xs font-bold text-amber-600 uppercase tracking-widest mb-3">Contacto Directo</p>
+              <p class="text-xs font-bold text-amber-600 uppercase tracking-widest mb-3">{copy.directContact}</p>
               <div class="flex items-center gap-3 mb-2">
                 <i class="bi bi-telephone text-amber-500"></i>
                 <a href="tel:+51943491959" class="text-sm text-gray-700 hover:text-amber-600 transition-colors">+51 943 491 959</a>
@@ -162,11 +348,9 @@ const collageImages = [
             </div>
           </div>
 
-          <!-- Columna derecha: acordeón -->
           <div>
-            {faqSections.map((section, si) => (
+            {copy.sections.map((section, si) => (
               <div class={si > 0 ? 'mt-12' : ''}>
-                <!-- Encabezado de categoría -->
                 <div class="flex items-center gap-3 mb-5">
                   <div class="w-1 h-6 rounded-full" style="background-color: #c9a84c;"></div>
                   <h2 class="text-lg font-bold text-navy tracking-wide">{section.category}</h2>
@@ -177,7 +361,7 @@ const collageImages = [
                     <div class="faq-item">
                       <button
                         class="faq-trigger w-full flex items-center justify-between py-4 text-left gap-4"
-                        aria-expanded="false"
+                        aria-expanded={si === 0 && ii === 0 ? 'true' : 'false'}
                       >
                         <span class="flex items-center gap-3 text-sm font-semibold text-gray-800">
                           <span class="faq-num">{String(ii + 1).padStart(2, '0')}</span>
@@ -187,11 +371,8 @@ const collageImages = [
                           <i class="bi bi-plus text-lg"></i>
                         </span>
                       </button>
-                      <div class="faq-answer hidden pb-5 pl-9 pr-4">
-                        {item.a
-                          ? <p class="text-gray-500 text-sm leading-relaxed">{item.a}</p>
-                          : <p class="text-gray-400 text-sm italic">Respuesta próximamente...</p>
-                        }
+                      <div class={`faq-answer ${si === 0 && ii === 0 ? '' : 'hidden'} pb-5 pl-9 pr-4`}>
+                        <p class="text-gray-500 text-sm leading-relaxed">{item.a}</p>
                       </div>
                     </div>
                   ))}
@@ -210,7 +391,6 @@ const collageImages = [
 </Layout>
 
 <style>
-  /* ── Hero ── */
   .faq-hero-title {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: clamp(2.5rem, 6vw, 4rem);
@@ -222,11 +402,10 @@ const collageImages = [
   .faq-hero-sub {
     font-size: 1rem;
     color: rgba(255,255,255,0.72);
-    max-width: 420px;
+    max-width: 460px;
     margin: 0 auto;
   }
 
-  /* ── Collage ── */
   .collage-grid {
     display: grid;
     grid-template-columns: 2fr 2fr 2fr;
@@ -265,7 +444,6 @@ const collageImages = [
     text-transform: uppercase;
   }
 
-  /* ── FAQ Acordeón ── */
   .faq-trigger {
     transition: color 0.2s;
   }

@@ -174,10 +174,8 @@ const gridOrder = [
   'valle-sagrado',
   'machu-picchu',
   'sacsayhuaman',
-  'laguna-humantay',
   'maras-moray-salineras',
   'pikillaqta',
-  'vinicunca-7-colores',
 ];
 
 // Imagen de tarjeta distinta de la imagen hero del artículo.
@@ -218,7 +216,7 @@ export function getBlogList(lang: BlogLang): BlogListItem[] {
     const post = posts[slug];
     return {
       slug,
-      href: `/${lang}/blog/${slug}`,
+      href: `/${lang}/blog/${slug}/`,
       title: post.title,
       date: post.date,
       excerpt: buildExcerpt(post),

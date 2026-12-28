@@ -81,7 +81,7 @@ function getTourLocation(id: string): string {
       </div>
 
       <a
-        href={`/${lang}/tours`}
+        href={`/${lang}/tours/`}
         class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#c9a84c] hover:text-navy hover:gap-3 transition-all duration-200 self-start md:self-end"
       >
         <span>{copy.viewAll}</span>
@@ -101,7 +101,7 @@ function getTourLocation(id: string): string {
           price={tour.data.price}
           description={tour.data.description ?? ''}
           location={getTourLocation(tour.id)}
-          href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+          href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
         />
       ))}
     </div>

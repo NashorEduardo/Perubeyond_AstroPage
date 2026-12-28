@@ -20,15 +20,28 @@ const {
 
 const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
 
+function ensureTrailingSlash(rawHref: string): string {
+  if (!rawHref) return rawHref;
+  const [pathPart, hashPart] = rawHref.split('#');
+  if (pathPart.endsWith('/')) return rawHref;
+  const lastSeg = pathPart.slice(pathPart.lastIndexOf('/') + 1);
+  if (lastSeg.includes('.')) return rawHref;
+  return `${pathPart}/${hashPart !== undefined ? `#${hashPart}` : ''}`;
+}
+
+const normalizedItems = items.map((item) => ({
+  ...item,
+  href: item.href ? ensureTrailingSlash(item.href) : undefined,
+}));
+
 // Construir JSON-LD Schema.org BreadcrumbList para Google y otros motores de búsqueda
 const schemaData = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
-  itemListElement: items.map((item, index) => {
-    const isCurrent = index === items.length - 1;
+  itemListElement: normalizedItems.map((item, index) => {
     const resolvedUrl = item.href
       ? (item.href.startsWith('http') ? item.href : `${siteOrigin}${item.href}`)
-      : `${siteOrigin}${Astro.url.pathname}`;
+      : `${siteOrigin}${ensureTrailingSlash(Astro.url.pathname)}`;
 
     return {
       '@type': 'ListItem',
@@ -68,8 +81,8 @@ const variantStyles = {
 <!-- Render visual accesible de migas de pan -->
 <nav aria-label="Breadcrumb" class={`breadcrumb-nav ${variantStyles.nav} ${className}`}>
   <ol class={`flex items-center flex-wrap gap-2 list-none p-0 m-0 ${variant === 'cover' || className.includes('justify-center') ? 'justify-center' : ''}`}>
-    {items.map((item, index) => {
-      const isLast = index === items.length - 1;
+    {normalizedItems.map((item, index) => {
+      const isLast = index === normalizedItems.length - 1;
       return (
         <li class="inline-flex items-center gap-2">
           {index > 0 && (

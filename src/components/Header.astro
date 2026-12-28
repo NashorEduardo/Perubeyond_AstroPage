@@ -1,14 +1,34 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import { imageAlts } from '../i18n/imageAlts';
+import { ui } from '../i18n/ui';
+import { getCollection } from 'astro:content';
 
 interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 const { lang = 'es' } = Astro.props;
+const t = ui[lang] ?? ui.es;
 
-// Prefija con /{lang} cualquier href/h interno (que empiece con "/" y no sea un asset)
-// dentro de una estructura de datos anidada (arrays/objetos), en el lugar.
+// Mapa de títulos y duraciones reales traducidas desde Content Collections
+const allTours = await getCollection('tours');
+const tourTitleMap = new Map<string, { title: string; duration: string }>();
+for (const entry of allTours) {
+  tourTitleMap.set(entry.id, {
+    title: entry.data.title,
+    duration: entry.data.duration,
+  });
+}
+const localizedTourTitle = (relPath: string, fallback: string) => {
+  const clean = relPath.replace(/^\/tours\//, '').replace(/\/$/, '');
+  return tourTitleMap.get(`${lang}/${clean}`)?.title ?? fallback;
+};
+const localizedTourDuration = (relPath: string, fallback: string) => {
+  const clean = relPath.replace(/^\/tours\//, '').replace(/\/$/, '');
+  return tourTitleMap.get(`${lang}/${clean}`)?.duration ?? fallback;
+};
+
+// Prefija con /{lang} y asegura barra final "/" en cualquier href/h interno
 function localizeLinks(node: unknown, lang: string): void {
   if (Array.isArray(node)) {
     node.forEach((item) => localizeLinks(item, lang));
@@ -17,7 +37,8 @@ function localizeLinks(node: unknown, lang: string): void {
     for (const key of Object.keys(obj)) {
       const val = obj[key];
       if ((key === 'href' || key === 'h') && typeof val === 'string' && val.startsWith('/') && !val.startsWith('/images')) {
-        obj[key] = val === '/' ? `/${lang}` : `/${lang}${val}`;
+        const withPrefix = val === '/' ? `/${lang}/` : `/${lang}${val}`;
+        obj[key] = withPrefix.endsWith('/') ? withPrefix : `${withPrefix}/`;
       } else if (val && typeof val === 'object') {
         localizeLinks(val, lang);
       }
@@ -55,23 +76,122 @@ interface MegaBrandItem {
 }
 type MenuItem = MegaPeruItem | MegaMachuItem | MegaCuscoItem | MegaBrandItem | MegaActivitiesItem;
 
+const hc = {
+  es: {
+    activitiesNav: 'ACTIVIDADES',
+    actBadge: 'Cultura & Gastronomía',
+    actTitle: 'Actividades Culturales',
+    actDesc: 'Experiencias auténticas que conectan con el alma del Perú',
+    actSeeAllArrow: 'VER TODAS →',
+    actSeeAll: 'VER TODAS',
+    actFooter: 'Todas las actividades disponibles en Cusco, Perú',
+    gastroLabel: 'GASTRONOMÍA',
+    gastroCount: '1 taller',
+    gastroName: 'Clásicos de la Gastronomía Peruana',
+    gastroDur: '2 horas',
+    piscoLabel: 'COCTELERÍA',
+    piscoCount: '1 clase',
+    piscoName: 'Making Sour + Pisco Tasting',
+    piscoDur: '2–3 horas',
+    artLabel: 'ARTE & CULTURA',
+    artCount: '1 taller',
+    artName: 'Pintado de Toritos de Pucará',
+    artDur: '1.5–2 horas',
+    machuFeatTitle: 'La Maravilla del Mundo',
+    machuFeatDesc: 'Machu Picchu es el destino más icónico de Sudamérica. Descúbrelo con nuestros guías expertos y vive una experiencia que cambiará tu perspectiva del mundo.',
+    cuscoCat1: 'Aventura en las Cumbres',
+    cuscoCat2: 'Cultura Viva & Historia',
+    cuscoCat3: 'Maravillas y Paisajes',
+    brandTagline: 'Explorando el Perú auténtico desde Cusco.',
+    openMenu: 'Abrir menú',
+    closeMenu: 'Cerrar menú',
+    mainNav: 'Menú principal',
+    mobileNav: 'Menú móvil',
+  },
+  en: {
+    activitiesNav: 'ACTIVITIES',
+    actBadge: 'Culture & Gastronomy',
+    actTitle: 'Cultural Activities',
+    actDesc: 'Authentic experiences that connect with the soul of Peru',
+    actSeeAllArrow: 'VIEW ALL →',
+    actSeeAll: 'VIEW ALL',
+    actFooter: 'All activities available in Cusco, Peru',
+    gastroLabel: 'GASTRONOMY',
+    gastroCount: '1 workshop',
+    gastroName: 'Classic Peruvian Cuisine Workshop',
+    gastroDur: '2 hours',
+    piscoLabel: 'MIXOLOGY',
+    piscoCount: '1 class',
+    piscoName: 'Pisco Sour Making & Tasting',
+    piscoDur: '2–3 hours',
+    artLabel: 'ART & CULTURE',
+    artCount: '1 workshop',
+    artName: 'Torito de Pucará Painting Workshop',
+    artDur: '1.5–2 hours',
+    machuFeatTitle: 'Wonder of the World',
+    machuFeatDesc: 'Machu Picchu is South America\'s most iconic destination. Discover it with our expert local guides and live a life-changing experience.',
+    cuscoCat1: 'Andean Peak Adventures',
+    cuscoCat2: 'Living Culture & History',
+    cuscoCat3: 'Wonders & Landscapes',
+    brandTagline: 'Exploring authentic Peru from Cusco.',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    mainNav: 'Main menu',
+    mobileNav: 'Mobile menu',
+  },
+  pt: {
+    activitiesNav: 'ATIVIDADES',
+    actBadge: 'Cultura & Gastronomia',
+    actTitle: 'Atividades Culturais',
+    actDesc: 'Experiências autênticas que conectam com a alma do Peru',
+    actSeeAllArrow: 'VER TODAS →',
+    actSeeAll: 'VER TODAS',
+    actFooter: 'Todas as atividades disponíveis em Cusco, Peru',
+    gastroLabel: 'GASTRONOMIA',
+    gastroCount: '1 oficina',
+    gastroName: 'Clássicos da Gastronomia Peruana',
+    gastroDur: '2 horas',
+    piscoLabel: 'COQUETELARIA',
+    piscoCount: '1 aula',
+    piscoName: 'Making Sour + Degustação de Pisco',
+    piscoDur: '2–3 horas',
+    artLabel: 'ARTE & CULTURA',
+    artCount: '1 oficina',
+    artName: 'Pintura de Toritos de Pucará',
+    artDur: '1.5–2 horas',
+    machuFeatTitle: 'A Maravilha do Mundo',
+    machuFeatDesc: 'Machu Picchu é o destino mais icônico da América do Sul. Descubra-o com nossos guias especializados e viva uma experiência inesquecível.',
+    cuscoCat1: 'Aventura nos Picos Andinos',
+    cuscoCat2: 'Cultura Viva & História',
+    cuscoCat3: 'Maravilhas e Paisagens',
+    brandTagline: 'Explorando o Peru autêntico a partir de Cusco.',
+    openMenu: 'Abrir menu',
+    closeMenu: 'Fechar menu',
+    mainNav: 'Menu principal',
+    mobileNav: 'Menu móvel',
+  },
+}[lang];
+
 const menu: MenuItem[] = [
   {
-    label: 'TOURS PERÚ',
+    label: t['nav.tours_peru'],
     navKey: 'nav.tours_peru',
     href: '/tours',
     type: 'mega-peru',
     details: {
-      title: "Paquetes & Destinos",
-      desc: "Experiencias diseñadas para quienes buscan vivir el Perú auténtico — desde la selva amazónica hasta las cumbres andinas.",
+      title: t['mega.peru.title'],
+      desc: t['mega.peru.desc'],
       links: [
-        { n: "Lima – Paracas – Cusco – Machu Picchu 6 días / 5 noches", h: "/tours/peru/tour-lima-paracas-cusco-machu-picchu-6-dias" },
-        { n: "Lima – Paracas – Huacachina – Machu Picchu – Cusco – 7días / 6 noches", h: "/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias" },
-        { n: "Lima - Huacachina - Valle Sagrado - Machu Picchu - 7 días / 6 noches", h: "/tours/peru/tour-lima-huacachina-valle-sagrado-machu-picchu-7-dias"},
-        { n: "Lima - Paracas - Machu Picchu - Montaña Arcoíris - 8 días / 7 noches",  h: "/tours/peru/tour-lima-paracas-machu-picchu-montana-arcoiris-8-dias" },
-        { n: "Lima - Paracas - Machu Picchu - Montaña Arcoíris - 9 días / 8 noches",  h: "/tours/peru/tour-lima-paracas-machu-picchu-montana-arcoiris-9-dias" },
-        { n: "Lima - Huacachina - Machu Picchu - Montaña Arcoíris - 10 días / 9 noches",  h: "/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias" },
-      ],
+        '/tours/peru/tour-lima-paracas-cusco-machu-picchu-6-dias',
+        '/tours/peru/tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias',
+        '/tours/peru/tour-lima-huacachina-valle-sagrado-machu-picchu-7-dias',
+        '/tours/peru/tour-lima-paracas-machu-picchu-montana-arcoiris-8-dias',
+        '/tours/peru/tour-lima-paracas-machu-picchu-montana-arcoiris-9-dias',
+        '/tours/peru/tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias',
+      ].map((h) => ({
+        n: `${localizedTourTitle(h, h)} — ${localizedTourDuration(h, '')}`,
+        h,
+      })),
       images: [
         { src: "/images/Cuzco/cusco.webp",          label: "CUSCO" },
         { src: "/images/Machupicchu/IMG_7709.webp",  label: "MACHUPICCHU" },
@@ -81,64 +201,68 @@ const menu: MenuItem[] = [
     },
   },
   {
-    label: 'MACHUPICCHU',
+    label: t['nav.machupicchu'],
     navKey: 'nav.machupicchu',
     href: '/tours/machu-picchu',
     type: 'mega-machu',
     details: {
       featured: {
-        title: "La Maravilla del Mundo",
-        desc: "Machu Picchu es el destino más icónico de Sudamérica. Descúbrelo con nuestros guías expertos y vive una experiencia que cambiará tu perspectiva del mundo.",
+        title: hc.machuFeatTitle,
+        desc: hc.machuFeatDesc,
         img: "/images/Machupicchu/IMG_7711.webp",
         href: "/tours/machu-picchu",
       },
       tours: [
-        { name: "Cusco, Machu Picchu, Maras y Moray",                     duration: "3D / 2N", img: "/images/Maras/F1.webp",                          href: "/tours/machupicchu/cusco-machu-picchu-maras-moray-3d-2n" },
-        { name: "Cusco y Machu Picchu",                                    duration: "3D / 2N", img: "/images/Machupicchu/IMG_7709.webp",               href: "/tours/machupicchu/cusco-machu-picchu-3d-2n" },
-        { name: "Cusco, Valle Sagrado y Machu Picchu",                     duration: "4D / 3N", img: "/images/ValleSagrado/ollantaytambo.webp",         href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n" },
-        { name: "Cusco, Machu Picchu y Montaña de Colores",               duration: "4D / 3N", img: "/images/Montaña_de_7_colores/DSC02961.webp",      href: "/tours/machupicchu/cusco-machu-picchu-montana-colores-4d-3n" },
-        { name: "Cusco, Machu Picchu y Laguna Humantay",                   duration: "4D / 3N", img: "/images/Laguna_Humantay/DSC04361.webp",           href: "/tours/machupicchu/cusco-machu-picchu-humantay-4d-3n" },
-        { name: "Cusco, Valle Sagrado, Machu Picchu y Montaña de Colores", duration: "5D / 4N", img: "/images/Montaña_de_7_colores/DSC02974.webp",      href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-montana-colores-5d-4n" },
-        { name: "Cusco, Valle Sagrado, Machu Picchu y Laguna Humantay",    duration: "5D / 4N", img: "/images/Laguna_Humantay/DSC04368.webp",           href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-humantay-5d-4n" },
-        { name: "Cusco, Machu Picchu, Humantay y Montaña de Colores",     duration: "5D / 4N", img: "/images/Machupicchu/FT%208.webp",                 href: "/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n" },
-        { name: "Cusco, Machu Picchu y Montaña de Colores",               duration: "6D / 5N", img: "/images/Montaña_de_7_colores/DSC03001.webp",      href: "/tours/machupicchu/cusco-machu-picchu-montana-colores-6d-5n" },
-        { name: "Cusco, Machu Picchu, Maras Moray y Montaña de Colores",  duration: "7D / 6N", img: "/images/Maras/F2.webp",                           href: "/tours/machupicchu/cusco-machu-picchu-maras-moray-montana-colores-7d-6n" },
-      ],
+        { duration: "3D / 2N", img: "/images/Maras/F1.webp",                          href: "/tours/machupicchu/cusco-machu-picchu-maras-moray-3d-2n" },
+        { duration: "3D / 2N", img: "/images/Machupicchu/IMG_7709.webp",               href: "/tours/machupicchu/cusco-machu-picchu-3d-2n" },
+        { duration: "4D / 3N", img: "/images/ValleSagrado/ollantaytambo.webp",         href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-4d-3n" },
+        { duration: "4D / 3N", img: "/images/Montaña_de_7_colores/DSC02961.webp",      href: "/tours/machupicchu/cusco-machu-picchu-montana-colores-4d-3n" },
+        { duration: "4D / 3N", img: "/images/Laguna_Humantay/DSC04361.webp",           href: "/tours/machupicchu/cusco-machu-picchu-humantay-4d-3n" },
+        { duration: "5D / 4N", img: "/images/Montaña_de_7_colores/DSC02974.webp",      href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-montana-colores-5d-4n" },
+        { duration: "5D / 4N", img: "/images/Laguna_Humantay/DSC04368.webp",           href: "/tours/machupicchu/cusco-valle-sagrado-machu-picchu-humantay-5d-4n" },
+        { duration: "5D / 4N", img: "/images/Machupicchu/FT%208.webp",                 href: "/tours/machupicchu/cusco-machu-picchu-humantay-montana-colores-5d-4n" },
+        { duration: "6D / 5N", img: "/images/Montaña_de_7_colores/DSC03001.webp",      href: "/tours/machupicchu/cusco-machu-picchu-montana-colores-6d-5n" },
+        { duration: "7D / 6N", img: "/images/Maras/F2.webp",                           href: "/tours/machupicchu/cusco-machu-picchu-maras-moray-montana-colores-7d-6n" },
+      ].map((item) => ({
+        ...item,
+        name: localizedTourTitle(item.href, item.href),
+        duration: localizedTourDuration(item.href, item.duration),
+      })),
     },
   },
   {
-    label: 'TOUR CUSCO',
+    label: t['nav.tour_cusco'],
     navKey: 'nav.tour_cusco',
     href: '/tours/cusco',
     type: 'mega-cusco',
     details: {
       categories: [
         {
-          title: "Aventura en las Cumbres",
+          title: hc.cuscoCat1,
           img: "/images/ValleSagrado/ollantaytambo-3.webp",
           tours: [
-            { name: "Montaña de 7 Colores", href: "/tours/cusco/trekking-montana-7-colores" },
-            { name: "Montaña Palcoyo",      href: "/tours/cusco/trekking-palcoyo" },
-            { name: "Laguna Humantay",      href: "/tours/cusco/trekking-laguna-humantay-full-day" },
+            { name: localizedTourTitle("/tours/cusco/trekking-montana-7-colores", "Rainbow Mountain"), href: "/tours/cusco/trekking-montana-7-colores" },
+            { name: localizedTourTitle("/tours/cusco/trekking-palcoyo", "Palcoyo Mountain"),      href: "/tours/cusco/trekking-palcoyo" },
+            { name: localizedTourTitle("/tours/cusco/trekking-laguna-humantay-full-day", "Humantay Lake"),      href: "/tours/cusco/trekking-laguna-humantay-full-day" },
           ],
         },
         {
-          title: "Cultura Viva & Historia",
+          title: hc.cuscoCat2,
           img: "/images/ValleSagrado/moray.webp",
           tours: [
-            { name: "City Tour + 4 Ruinas", href: "/tours/cusco/city-tour-cusco-qoricancha-4-ruinas" },
-            { name: "Super Valle Sagrado",  href: "/tours/cusco/valle-sagrado-full-day-almuerzo-buffet" },
-            { name: "Tour Valle Sur     ",  href: "/tours/cusco/valle-sur-cusco-tour" },
-            { name: "Tour 7 Lagunas",       href: "/tours/cusco/trekking-7-lagunas-ausangate" },
+            { name: localizedTourTitle("/tours/cusco/city-tour-cusco-qoricancha-4-ruinas", "City Tour Cusco"), href: "/tours/cusco/city-tour-cusco-qoricancha-4-ruinas" },
+            { name: localizedTourTitle("/tours/cusco/valle-sagrado-full-day-almuerzo-buffet", "Sacred Valley"),  href: "/tours/cusco/valle-sagrado-full-day-almuerzo-buffet" },
+            { name: localizedTourTitle("/tours/cusco/valle-sur-cusco-tour", "South Valley"),  href: "/tours/cusco/valle-sur-cusco-tour" },
+            { name: localizedTourTitle("/tours/cusco/trekking-7-lagunas-ausangate", "7 Lakes Ausangate"),       href: "/tours/cusco/trekking-7-lagunas-ausangate" },
           ],
         },
         {
-          title: "Maravillas y Paisajes",
+          title: hc.cuscoCat3,
           img: "/images/Machupicchu/IMG_7709.webp",
           tours: [
-            { name: "Machu Picchu Full Day", href: "/tours/cusco/machu-picchu-full-day-tour" },
-            { name: "Maras & Moray",         href: "/tours/cusco/maras-moray-salineras-tour" },
-            { name: "Valle Sagrado Clásico", href: "/tours/cusco/super-valle-sagrado" },
+            { name: localizedTourTitle("/tours/cusco/machu-picchu-full-day-tour", "Machu Picchu Full Day"), href: "/tours/cusco/machu-picchu-full-day-tour" },
+            { name: localizedTourTitle("/tours/cusco/maras-moray-salineras-tour", "Maras & Moray"),         href: "/tours/cusco/maras-moray-salineras-tour" },
+            { name: localizedTourTitle("/tours/cusco/super-valle-sagrado", "Super Sacred Valley"), href: "/tours/cusco/super-valle-sagrado" },
           ],
         },
       ],
@@ -146,45 +270,45 @@ const menu: MenuItem[] = [
   },
 
   {
-    label: 'ACTIVIDADES',
+    label: hc.activitiesNav,
     navKey: 'nav.actividades',
     href: '/actividades',
     type: 'mega-activities',
     details: {
-      badge: 'Cultura & Gastronomía',
-      title: 'Actividades Culturales',
-      desc: 'Experiencias auténticas que conectan con el alma del Perú',
+      badge: hc.actBadge,
+      title: hc.actTitle,
+      desc: hc.actDesc,
       totalActivities: '3',
       destinations: 'Cusco',
       categories: [
         {
-          label: 'GASTRONOMÍA',
+          label: hc.gastroLabel,
           icon: 'bi-egg-fried',
           img: '/images/Actividades/Platillo_01.webp',
           href: '/actividades/gastronomia',
-          count: '1 taller',
+          count: hc.gastroCount,
           activities: [
-            { name: 'Clásicos de la Gastronomía Peruana', difficulty: 'SUAVE', price: '2 horas', href: '/actividades/gastronomia' },
+            { name: hc.gastroName, difficulty: 'SUAVE', price: hc.gastroDur, href: '/actividades/gastronomia' },
           ],
         },
         {
-          label: 'COCTELERÍA',
+          label: hc.piscoLabel,
           icon: 'bi-cup-straw',
           img: '/images/Actividades/Pisco.webp',
           href: '/actividades/pisco',
-          count: '1 clase',
+          count: hc.piscoCount,
           activities: [
-            { name: 'Making Sour + Pisco Tasting', difficulty: 'SUAVE', price: '2–3 horas', href: '/actividades/pisco' },
+            { name: hc.piscoName, difficulty: 'SUAVE', price: hc.piscoDur, href: '/actividades/pisco' },
           ],
         },
         {
-          label: 'ARTE & CULTURA',
+          label: hc.artLabel,
           icon: 'bi-palette',
           img: '/images/Actividades/Toritos_01.webp',
           href: '/actividades/toritos',
-          count: '1 taller',
+          count: hc.artCount,
           activities: [
-            { name: 'Pintado de Toritos de Pucará', difficulty: 'SUAVE', price: '1.5–2 horas', href: '/actividades/toritos' },
+            { name: hc.artName, difficulty: 'SUAVE', price: hc.artDur, href: '/actividades/toritos' },
           ],
         },
       ],
@@ -192,18 +316,18 @@ const menu: MenuItem[] = [
   },
 
   {
-    label: 'PERÚ BEYOND',
+    label: t['nav.peru_beyond'],
     navKey: 'nav.peru_beyond',
     href: '/sobre-nosotros',
     type: 'mega-brand',
     details: {
       links: [
-        { n: "Sobre Nosotros", h: "/sobre-nosotros", icon: "bi-people-fill",      i18n: "brand.about"   },
-        { n: "Nuestro Equipo", h: "/equipo",          icon: "bi-person-badge-fill", i18n: "brand.team"    },
-        { n: "Testimonios",    h: "/testimonios",     icon: "bi-star-fill",         i18n: "brand.testimonials" },
-        { n: "Blog de Viajes", h: "/blog",             icon: "bi-journal-richtext",  i18n: "brand.blog"    },
-        { n: "Galería",        h: "/galeria",          icon: "bi-images",            i18n: "brand.gallery" },
-        { n: "Contacto",       h: "/contacto",         icon: "bi-envelope-fill",     i18n: "brand.contact" },
+        { n: t['brand.about'],        h: "/sobre-nosotros", icon: "bi-people-fill",       i18n: "brand.about"   },
+        { n: t['brand.team'],         h: "/equipo",         icon: "bi-person-badge-fill", i18n: "brand.team"    },
+        { n: t['brand.testimonials'], h: "/testimonios",    icon: "bi-star-fill",         i18n: "brand.testimonials" },
+        { n: t['brand.blog'],         h: "/blog",           icon: "bi-journal-richtext",  i18n: "brand.blog"    },
+        { n: t['brand.gallery'],      h: "/galeria",        icon: "bi-images",            i18n: "brand.gallery" },
+        { n: t['brand.contact'],      h: "/contacto",       icon: "bi-envelope-fill",     i18n: "brand.contact" },
       ],
       contact: {
         phone: "+51 943 491 959",
@@ -211,7 +335,7 @@ const menu: MenuItem[] = [
         whatsapp: "51943491959",
       },
       image: "/images/Machupicchu/IMG_7726.webp",
-      tagline: "Explorando el Perú auténtico desde Cusco.",
+      tagline: hc.brandTagline,
     },
   },
 ];
@@ -222,7 +346,7 @@ localizeLinks(menu, lang);
   <div class="w-full max-w-[1560px] mx-auto px-5 xl:px-8 2xl:px-10 flex items-center justify-between py-6 relative">
 
     <!-- Logo -->
-    <a href={`/${lang}`} class="flex items-center flex-shrink-0">
+    <a href={`/${lang}/`} class="flex items-center flex-shrink-0">
       <img id="header-logo"
            src="/images/PeruBeyond/Logo.webp"
            alt="Peru Beyond"
@@ -233,7 +357,7 @@ localizeLinks(menu, lang);
     </a>
 
     <!-- Nav Desktop -->
-    <nav class="hidden lg:flex items-center h-full" aria-label="Menú principal">
+    <nav class="hidden lg:flex items-center h-full" aria-label={hc.mainNav}>
       {menu.map(m => (
         <div class="group h-full flex items-center relative">
           <a href={m.href}
@@ -277,7 +401,7 @@ localizeLinks(menu, lang);
                     {/* Contenido de texto alineado abajo */}
                     <div class="absolute inset-0 flex flex-col justify-end p-7 z-10">
                       <span class="text-gold text-[10px] font-bold uppercase tracking-widest mb-2 block" data-i18n="mega.peru.badge">
-                        Paquetes Perú
+                        {t['mega.peru.badge']}
                       </span>
                       
                       <p class="text-white text-xl font-extrabold mb-2 leading-tight" data-i18n="mega.peru.title">
@@ -288,8 +412,8 @@ localizeLinks(menu, lang);
                         {m.details.desc}
                       </p>
 
-                      <a href={`/${lang}/tours`} class="inline-flex items-center gap-2 text-gold text-xs font-bold hover:gap-4 transition-all">
-                        <span data-i18n="mega.peru.discover">Descubrir</span>
+                      <a href={`/${lang}/tours/`} class="inline-flex items-center gap-2 text-gold text-xs font-bold hover:gap-4 transition-all">
+                        <span data-i18n="mega.machu.discover">{t['mega.machu.discover']}</span>
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -297,15 +421,15 @@ localizeLinks(menu, lang);
 
                   <div class="col-span-3 p-7 flex flex-col bg-white">
                     <p class="text-gray-400 text-xs uppercase tracking-widest font-semibold mb-5" data-i18n="mega.peru.featured">
-                      Destinos destacados
+                      {t['mega.peru.featured']}
                     </p>
 
                     <div class="overflow-y-auto max-h-[340px] space-y-2 pr-2 scrollbar-thin scrollbar-thumb-gray-200 scrollbar-track-transparent hover:scrollbar-thumb-gray-300">
                       {m.details.links.map((link, index) => {
                         const text = link.n || "";
-                        const match = text.match(/(.+?)(\d+\s*días?[\s\/]*\d+\s*noches?.*)$/i);
-                        const name = match ? match[1].trim().replace(/[-–]\s*$/, "") : text;
-                        const duration = match ? match[2].trim() : "";
+                        const sepParts = text.split(' — ');
+                        const name = sepParts[0]?.trim() || text;
+                        const duration = sepParts[1]?.trim() || "";
                         
                         const thumbnailImg = m.details.images && m.details.images.length > 0 
                           ? m.details.images[index % m.details.images.length].src 
@@ -346,10 +470,10 @@ localizeLinks(menu, lang);
 
                     <div class="mt-4 pt-4 border-t border-gray-100">
                       <a
-                        href={`/${lang}/tours`}
+                        href={`/${lang}/tours/`}
                         class="flex items-center justify-between text-sm text-gray-500 hover:text-gold transition-colors font-medium group"
                       >
-                        <span data-i18n="mega.peru.cta">Ver todos los paquetes a Perú</span>
+                        <span data-i18n="mega.peru.cta">{t['mega.peru.cta']}</span>
                         <i class="bi bi-arrow-right transition-transform group-hover:translate-x-1"></i>
                       </a>
                     </div>
@@ -379,16 +503,16 @@ localizeLinks(menu, lang);
                     <p class="text-white text-xl font-extrabold leading-tight">{m.details.title}</p>
                     <p class="text-white/55 text-xs mt-0.5">{m.details.desc}</p>
                   </div>
-                  <a href={`/${lang}/actividades`}
+                  <a href={`/${lang}/actividades/`}
                      class="bg-gold/15 border border-gold/40 text-gold text-xs font-bold px-4 py-2 rounded-full hover:bg-gold hover:text-navy transition-all whitespace-nowrap">
-                    VER TODAS →
+                    {hc.actSeeAllArrow}
                   </a>
                 </div>
 
                 <!-- 3 image cards -->
                 <div class="grid grid-cols-3 gap-0">
                   {m.details.categories.map((cat, i) => (
-                    <a href={cat.href || `/${lang}/actividades`}
+                    <a href={cat.href || `/${lang}/actividades/`}
                        class={`relative h-[250px] overflow-hidden group/card cursor-pointer ${i < 2 ? 'border-r border-white/20' : ''}`}>
                       {cat.img && (
                         <img src={cat.img}
@@ -418,11 +542,11 @@ localizeLinks(menu, lang);
                 <div class="px-8 py-3.5 border-t border-gray-100 bg-gray-50 flex items-center justify-between">
                   <span class="text-gray-400 text-xs flex items-center gap-1.5">
                     <i class="bi bi-geo-alt text-gold text-sm"></i>
-                    Todas las actividades disponibles en Cusco, Perú
+                    {hc.actFooter}
                   </span>
-                  <a href={`/${lang}/actividades`}
+                  <a href={`/${lang}/actividades/`}
                      class="text-gold text-xs font-bold flex items-center gap-1 hover:gap-2.5 transition-all">
-                    VER TODAS <i class="bi bi-arrow-right"></i>
+                    {hc.actSeeAll} <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
 
@@ -438,15 +562,15 @@ localizeLinks(menu, lang);
                 <div class="px-8 pt-7 pb-5 flex items-end justify-between border-b border-gray-100">
                   <div>
                     <span class="text-gold text-[10px] font-bold uppercase tracking-widest block mb-1" data-i18n="mega.cusco.badge">
-                      Destinos
+                      {t['mega.cusco.badge']}
                     </span>
                     <p class="text-navy text-xl font-extrabold leading-tight" data-i18n="mega.cusco.title">
-                      Explora Cusco
+                      {t['mega.cusco.title']}
                     </p>
                   </div>
-                  <a href={`/${lang}/tours/cusco`}
+                  <a href={`/${lang}/tours/cusco/`}
                     class="text-gray-400 hover:text-gold text-xs font-semibold flex items-center gap-1.5 transition-colors">
-                    <span data-i18n="mega.cusco.see_all">Ver todos</span>
+                    <span data-i18n="mega.cusco.see_all">{t['mega.cusco.see_all']}</span>
                     <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
@@ -506,19 +630,19 @@ localizeLinks(menu, lang);
                          loading="lazy" />
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
                     <div class="absolute inset-0 flex flex-col justify-end p-7">
-                      <span class="text-gold text-[10px] font-bold uppercase tracking-widest mb-2" data-i18n="mega.machu.badge">Maravilla del Mundo</span>
+                      <span class="text-gold text-[10px] font-bold uppercase tracking-widest mb-2" data-i18n="mega.machu.badge">{t['mega.machu.badge']}</span>
                       <p class="text-white text-xl font-extrabold mb-2 leading-tight">{m.details.featured.title}</p>
                       <p class="text-white/70 text-xs leading-relaxed mb-4">{m.details.featured.desc}</p>
                       <a href={m.details.featured.href}
                          class="inline-flex items-center gap-2 text-gold text-xs font-bold hover:gap-4 transition-all">
-                        <span data-i18n="mega.machu.discover">Descubrir</span>
+                        <span data-i18n="mega.machu.discover">{t['mega.machu.discover']}</span>
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
                   <div class="col-span-3 p-7 flex flex-col">
                     <p class="text-gray-400 text-xs uppercase tracking-widest font-semibold mb-5" data-i18n="mega.machu.packages">
-                      Paquetes disponibles
+                      {t['mega.machu.packages']}
                     </p>
 
                     <div class="overflow-y-auto max-h-[340px] space-y-2 pr-2
@@ -547,9 +671,9 @@ localizeLinks(menu, lang);
                     </div>
 
                     <div class="mt-4 pt-4 border-t border-gray-100">
-                      <a href={`/${lang}/tours/machu-picchu`}
+                      <a href={`/${lang}/tours/machu-picchu/`}
                         class="flex items-center justify-between text-sm text-gray-500 hover:text-gold transition-colors font-medium">
-                        <span data-i18n="mega.machu.see_all">Ver todos los tours a Machu Picchu</span>
+                        <span data-i18n="mega.machu.see_all">{t['mega.machu.see_all']}</span>
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
@@ -565,7 +689,7 @@ localizeLinks(menu, lang);
               <div class="w-[580px] bg-white rounded-[28px] shadow-2xl border border-gray-100 overflow-hidden">
                 <div class="grid grid-cols-2 gap-0">
                   <div class="p-7">
-                    <span class="text-gold text-[10px] font-bold uppercase tracking-widest mb-4 block" data-i18n="mega.brand.badge">La empresa</span>
+                    <span class="text-gold text-[10px] font-bold uppercase tracking-widest mb-4 block" data-i18n="mega.brand.badge">{t['mega.brand.badge']}</span>
                     <ul class="space-y-1 mb-8">
                       {m.details.links.map(link => (
                         <li>
@@ -593,7 +717,7 @@ localizeLinks(menu, lang);
                       <a href={`https://wa.me/${m.details.contact.whatsapp}`} target="_blank" rel="noopener noreferrer"
                          class="flex items-center gap-2 text-xs text-gray-500 hover:text-green-500 transition-colors">
                         <i class="bi bi-whatsapp text-green-500"></i>
-                        <span data-i18n="cta.whatsapp">WhatsApp directo</span>
+                        <span data-i18n="cta.whatsapp">{t['cta.whatsapp']}</span>
                       </a>
                     </div>
                   </div>
@@ -626,9 +750,9 @@ localizeLinks(menu, lang);
         </span>
         <span class="hidden lg:inline text-sm">+51 943 491 959</span>
       </a>
-      <a href={`/${lang}/contacto`}
+      <a href={`/${lang}/contacto/`}
          class="hidden lg:inline-flex items-center gap-2 bg-gold hover:bg-yellow-400 text-navy font-bold text-xs px-5 py-2.5 rounded-full transition-all shadow-lg shadow-gold/20 hover:shadow-gold/40 hover:-translate-y-0.5 uppercase tracking-wider">
-        <span data-i18n="cta.reserve">Reservar</span>
+        <span data-i18n="cta.reserve">{t['cta.reserve']}</span>
       </a>
 
       <!-- Selector de idioma -->
@@ -636,7 +760,7 @@ localizeLinks(menu, lang);
 
       <button id="mobile-menu-btn"
               class="header-burger lg:hidden text-2xl text-white transition-colors duration-300 focus:outline-none p-2"
-              aria-label="Abrir menú"
+              aria-label={hc.openMenu}
               aria-expanded="false"
               aria-controls="mobile-menu">
         <i class="bi bi-list" aria-hidden="true"></i>
@@ -654,12 +778,12 @@ localizeLinks(menu, lang);
   <div class="flex justify-between items-center px-8 py-6 border-b border-white/10">
     <img src="/images/PeruBeyond/Logo.webp"
          alt="Peru Beyond" width="120" loading="lazy" decoding="async" class="brightness-0 invert" />
-    <button id="close-menu-btn" class="text-white text-3xl p-1" aria-label="Cerrar menú">
+    <button id="close-menu-btn" class="text-white text-3xl p-1" aria-label={hc.closeMenu}>
       <i class="bi bi-x" aria-hidden="true"></i>
     </button>
   </div>
 
-  <nav class="flex-1 px-6 py-6 space-y-1" aria-label="Menú móvil">
+  <nav class="flex-1 px-6 py-6 space-y-1" aria-label={hc.mobileNav}>
     {menu.map((m, i) => (
       <div class="mobile-item border-b border-white/10">
         <button
@@ -688,7 +812,7 @@ localizeLinks(menu, lang);
               </div>
             ))}
             {m.type === 'mega-activities' && m.details.categories.map((cat: ActivityCategory) => (
-              <a href={cat.href || `/${lang}/actividades`} class="flex items-center gap-3 text-white/60 hover:text-gold text-sm py-2 pl-2 transition-colors">
+              <a href={cat.href || `/${lang}/actividades/`} class="flex items-center gap-3 text-white/60 hover:text-gold text-sm py-2 pl-2 transition-colors">
                 <i class={`bi ${cat.icon} text-xs text-gold`}></i>
                 <span class="flex-1">{cat.activities[0]?.name}</span>
                 <span class="text-xs text-white/30">{cat.activities[0]?.price}</span>
@@ -707,14 +831,14 @@ localizeLinks(menu, lang);
   </nav>
 
   <div class="px-8 py-6 border-t border-white/10 space-y-3">
-    <p class="text-gold font-bold uppercase text-[10px] tracking-widest" data-i18n="cta.contact_us">Contáctanos</p>
+    <p class="text-gold font-bold uppercase text-[10px] tracking-widest" data-i18n="cta.contact_us">{t['cta.contact_us']}</p>
     <a href="tel:+51943491959" class="flex items-center gap-2 text-white font-bold text-lg">
       <i class="bi bi-telephone-fill text-gold text-sm"></i> +51 943 491 959
     </a>
-    <a href="https://wa.me/51943491959" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"
+    <a href="https://wa.me/51943491959" target="_blank" rel="noopener noreferrer" aria-label={t['cta.whatsapp']}
        class="flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white font-bold px-5 py-3 rounded-xl text-sm justify-center transition-colors">
       <i class="bi bi-whatsapp" aria-hidden="true"></i>
-      <span data-i18n="cta.whatsapp">WhatsApp directo</span>
+      <span data-i18n="cta.whatsapp">{t['cta.whatsapp']}</span>
     </a>
   </div>
 </div>

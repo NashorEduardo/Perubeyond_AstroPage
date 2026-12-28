@@ -28,7 +28,8 @@ const getLangHref = (code: string) => {
     const slug = parts.slice(3).filter(Boolean).join('/');
     if (slug && !tourIds.has(`${code}/${slug}`)) return `/${code}/tours/`;
   }
-  return parts.join('/') || `/${code}/`;
+  const joined = parts.join('/') || `/${code}/`;
+  return joined.endsWith('/') ? joined : `${joined}/`;
 };
 ---
 

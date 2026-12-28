@@ -14,97 +14,320 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const teamMembers = [
-  {
-    name: 'Camille Arres',
-    role: 'Asesora de viaje',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/camille-arres-perubeyond.webp',
-    bio: 'Magíster en Turismo. Experta en gestión turística. Apasionada por la difusión cultural del Perú y excelencia en el servicio.',
-    whatsapp: '+51943491959',
+const copy = {
+  es: {
+    h1First: 'Nuestro',
+    h1Gold: 'Equipo',
+    home: 'Inicio',
+    breadcrumbSelf: 'Nuestro Equipo',
+    scrollText: 'Conocernos',
+    photoHeading: 'Nuestro Equipo de Trabajo',
+    photoSub: 'En Peru Beyond transformamos cada viaje en una experiencia única e inolvidable. Un equipo local en Cusco apasionado y comprometido, encargado de cada detalle para que tu aventura sea segura, memorable y llena de momentos que trascienden.',
+    photoBadge: 'El equipo detrás de cada aventura',
+    peopleKicker: 'Personas',
+    membersHeading: 'Conoce a los profesionales',
+    membersSub: 'Apasionados por el Perú, dedicados a hacer de tu viaje una experiencia extraordinaria.',
+    moreTitle: 'Ver más',
+    tabs: [
+      { id: 'todos', label: 'Todos' },
+      { id: 'asesores', label: 'Asesores' },
+      { id: 'administracion', label: 'Administración' },
+      { id: 'operaciones', label: 'Operaciones' },
+      { id: 'guias', label: 'Guías' },
+      { id: 'marketing', label: 'TI & Marketing' },
+    ],
+    members: [
+      {
+        name: 'Camille Arres',
+        role: 'Asesora de viaje',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Magíster en Turismo. Experta en gestión turística. Apasionada por la difusión cultural del Perú y la excelencia en el servicio.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Shirley Tinta',
+        role: 'Asesora de viaje',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Licenciada en Turismo. Experta en planificación de itinerarios a medida y atención personalizada al viajero.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Roxana Cruz',
+        role: 'Asesora de viaje',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Bachiller en Administración Turística, especializada en el diseño, asesoramiento y gestión integral de viajes por el Perú.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Scott Diaz',
+        role: 'Asesor de viajes',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Bachiller en Administración de Turismo. Experto en rutas por Cusco y Machu Picchu, apasionado por el servicio al cliente.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Melody Huayllasi',
+        role: 'Asesora de viajes',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Bachiller en Turismo. Especialista en coordinación de experiencias culturales y excelencia operativa.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Juan Carlos',
+        role: 'Asesor de viajes',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Ingeniero industrial con amplia experiencia en logística turística, orientado a la puntualidad y excelencia en cada viaje.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Dirección General',
+        role: 'Administración',
+        category: 'administracion',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Dirección ejecutiva en Cusco con experiencia en gestión de operadores turísticos responsables y alianzas comunitarias.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Coordinación de Operaciones',
+        role: 'Operaciones',
+        category: 'operaciones',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Especialistas en logística 24/7, coordinación de trenes, transporte turístico, entradas oficiales y hoteles en todo el Perú.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Equipo de Guías Oficiales',
+        role: 'Guías Certificados MINCETUR',
+        category: 'guias',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Guías locales certificados oficialmente por MINCETUR con más de 10 años liderando rutas en Cusco, Valle Sagrado y Machu Picchu.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Equipo Digital',
+        role: 'TI & Marketing',
+        category: 'marketing',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Especialistas en experiencia digital y atención online para viajeros internacionales que planifican su visita al Perú.',
+        whatsapp: '+51943491959',
+      },
+    ],
   },
-  {
-    name: 'Shirley Tinta',
-    role: 'Asesora de viaje',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/shirley-tinta-perubeyond.webp',
-    bio: 'Licenciada en Turismo. Experta en gestión turística, orientada al logro de resultados y excelencia en el servicio.',
-    whatsapp: '+51943491959',
+  en: {
+    h1First: 'Our Local',
+    h1Gold: 'Team',
+    home: 'Home',
+    breadcrumbSelf: 'Our Team',
+    scrollText: 'Meet us',
+    photoHeading: 'The Cusco Team Behind Your Journey',
+    photoSub: 'At Peru Beyond we turn every itinerary into an authentic, seamless journey. Meet our passionate Cusco-based travel advisors, operations coordinators, and MINCETUR-certified local guides.',
+    photoBadge: 'The local team behind every adventure',
+    peopleKicker: 'Our People',
+    membersHeading: 'Meet Our Travel Specialists',
+    membersSub: 'Born and based in Peru, dedicated to crafting extraordinary journeys across the Andes.',
+    moreTitle: 'About us',
+    tabs: [
+      { id: 'todos', label: 'All' },
+      { id: 'asesores', label: 'Travel Advisors' },
+      { id: 'administracion', label: 'Management' },
+      { id: 'operaciones', label: 'Operations' },
+      { id: 'guias', label: 'Certified Guides' },
+      { id: 'marketing', label: 'IT & Digital' },
+    ],
+    members: [
+      {
+        name: 'Camille Arres',
+        role: 'Senior Travel Advisor',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Master’s degree in Tourism Management. Passionate about Peruvian cultural heritage and personalized itinerary design.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Shirley Tinta',
+        role: 'Travel Advisor',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'B.A. in Tourism. Specialist in custom Peru itineraries, Machu Picchu circuits, and attentive traveler support.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Roxana Cruz',
+        role: 'Travel Advisor',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Tourism Administration graduate specializing in tailor-made family, couple, and small-group journeys across Peru.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Scott Diaz',
+        role: 'Travel Advisor',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Tourism Management specialist focused on Andean treks, Cusco day tours, and seamless traveler assistance.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Melody Huayllasi',
+        role: 'Travel Advisor',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Tourism graduate dedicated to operational excellence, cultural workshops, and warm guest care.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Juan Carlos',
+        role: 'Travel Advisor',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Industrial engineering background applied to precision travel logistics and reliable multi-day Peru packages.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'General Management',
+        role: 'Executive Leadership',
+        category: 'administracion',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Cusco-based leadership committed to responsible tourism, safety standards, and Andean community partnerships.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Operations Desk',
+        role: '24/7 Field Operations',
+        category: 'operaciones',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Specialists coordinating private transport, train tickets, official Machu Picchu entries, and vetted hotels nationwide.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Lead Guide Team',
+        role: 'MINCETUR Certified Guides',
+        category: 'guias',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Official bilingual guides licensed by MINCETUR with 10+ years leading tours across Cusco, the Sacred Valley, and Machu Picchu.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Digital Experience Team',
+        role: 'IT & Marketing',
+        category: 'marketing',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Dedicated to clear travel guides, online booking tools, and responsive digital communication for international travelers.',
+        whatsapp: '+51943491959',
+      },
+    ],
   },
-  {
-    name: 'Roxana Cruz',
-    role: 'Asesora de viaje',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/roxana-cruz-perubeyond.webp',
-    bio: 'Bachiller en Administración Turística, especializada en la creación, asesoramiento y gestión de viajes.',
-    whatsapp: '+51943491959',
+  pt: {
+    h1First: 'Nossa',
+    h1Gold: 'Equipe',
+    home: 'Início',
+    breadcrumbSelf: 'Nossa Equipe',
+    scrollText: 'Conheça-nos',
+    photoHeading: 'Nossa Equipe em Cusco',
+    photoSub: 'Na Peru Beyond transformamos cada viagem em uma experiência única e segura. Uma equipe local apaixonada e comprometida com cada detalhe da sua jornada pelo Peru.',
+    photoBadge: 'A equipe por trás de cada aventura',
+    peopleKicker: 'Pessoas',
+    membersHeading: 'Conheça nossos profissionais',
+    membersSub: 'Apaixonados pelo Peru e dedicados a tornar sua viagem inesquecível.',
+    moreTitle: 'Saiba mais',
+    tabs: [
+      { id: 'todos', label: 'Todos' },
+      { id: 'asesores', label: 'Consultores' },
+      { id: 'administracion', label: 'Administração' },
+      { id: 'operaciones', label: 'Operações' },
+      { id: 'guias', label: 'Guias' },
+      { id: 'marketing', label: 'TI & Marketing' },
+    ],
+    members: [
+      {
+        name: 'Camille Arres',
+        role: 'Consultora de Viagens',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Mestre em Turismo. Especialista em gestão turística e apaixonada pela cultura peruana e excelência no atendimento.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Shirley Tinta',
+        role: 'Consultora de Viagens',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Graduada em Turismo, especialista em roteiros sob medida para Cusco, Vale Sagrado e Machu Picchu.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Roxana Cruz',
+        role: 'Consultora de Viagens',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Bacharel em Administração Turística, especializada na criação e acompanhamento integral de viagens pelo Peru.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Scott Diaz',
+        role: 'Consultor de Viagens',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Especialista em gestão turística e trilhas andinas, focado em atendimento ágil e personalizado.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Melody Huayllasi',
+        role: 'Consultora de Viagens',
+        category: 'asesores',
+        photo: '/images/PeruBeyond/FOTO PERFIL.webp',
+        bio: 'Bacharel em Turismo com paixão pela excelência operacional e experiências culturais autênticas.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Juan Carlos',
+        role: 'Consultor de Viagens',
+        category: 'asesores',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Formação em Engenharia Industrial aplicada à logística turística e organização impecável de pacotes.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Direção Geral',
+        role: 'Administração',
+        category: 'administracion',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Liderança executiva em Cusco dedicada ao turismo responsável, qualidade operacional e impacto social positivo.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Coordenação de Operações',
+        role: 'Operações 24/7',
+        category: 'operaciones',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Especialistas em logística de transporte, trens, ingressos oficiais e hotelaria em todo o Peru.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Equipe de Guias Oficiais',
+        role: 'Guias Certificados MINCETUR',
+        category: 'guias',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Guias locais credenciados pelo MINCETUR com mais de 10 anos de experiência em Cusco, Machu Picchu e trilhas andinas.',
+        whatsapp: '+51943491959',
+      },
+      {
+        name: 'Equipe Digital',
+        role: 'TI & Marketing',
+        category: 'marketing',
+        photo: '/images/Laguna_Humantay/DSC04385.webp',
+        bio: 'Responsáveis pelos guias de viagem, reservas online e comunicação digital da Peru Beyond.',
+        whatsapp: '+51943491959',
+      },
+    ],
   },
-  {
-    name: 'Scott Diaz',
-    role: 'Asesor de viajes',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/scott-diaz-perubeyond.webp',
-    bio: 'Bachiller en Administración de Turismo. Experto en gestión turística, apasionado por la excelencia y servicio al cliente.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Melody Huayllasi',
-    role: 'Asesora de viajes',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/melody-huayllasi-perubeyond.webp',
-    bio: 'Bachiller en Turismo. Experta en gestión turística con pasión por la excelencia operativa y el servicio al cliente.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Juan Carlos',
-    role: 'Asesor de viajes',
-    category: 'asesores',
-    photo: 'https://www.perubeyond.com/wp-content/uploads/2025/07/juan-carlos-perubeyond.webp',
-    bio: 'Bachiller en Ingeniería industrial, con experiencia en gestión turística, orientado a la excelencia en el servicio.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Gerente General',
-    role: 'Administración',
-    category: 'administracion',
-    photo: '/images/Laguna_Humantay/DSC04385.webp',
-    bio: 'Líder del equipo con amplia experiencia en dirección de agencias de turismo y desarrollo de estrategias de crecimiento.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Coordinador de Operaciones',
-    role: 'Operaciones',
-    category: 'operaciones',
-    photo: '/images/Laguna_Humantay/DSC04385.webp',
-    bio: 'Especialista en logística de viajes, coordinación de transporte y gestión de proveedores turísticos en todo el Perú.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Guía Principal',
-    role: 'Guía Certificado',
-    category: 'guias',
-    photo: '/images/Laguna_Humantay/DSC04385.webp',
-    bio: 'Guía oficial certificado por MINCETUR con más de 10 años de experiencia en Cusco, Machu Picchu y rutas alternativas.',
-    whatsapp: '+51943491959',
-  },
-  {
-    name: 'Especialista Digital',
-    role: 'TI & Marketing',
-    category: 'marketing',
-    photo: '/images/Laguna_Humantay/DSC04385.webp',
-    bio: 'Experto en marketing digital, SEO y desarrollo web, encargado de la presencia online y estrategia digital de Peru Beyond.',
-    whatsapp: '+51943491959',
-  },
-];
-
-const tabs = [
-  { id: 'todos',          label: 'Todos' },
-  { id: 'asesores',      label: 'Asesores' },
-  { id: 'administracion', label: 'Administración' },
-  { id: 'operaciones',   label: 'Operaciones' },
-  { id: 'guias',         label: 'Guías' },
-  { id: 'marketing',     label: 'TI & Marketing' },
-];
+}[lang];
 ---
 
 <Layout
@@ -129,7 +352,7 @@ const tabs = [
     <div class="cover-content">
       <p class="cover-eyebrow">Peru Beyond</p>
       <h1 class="cover-title">
-        Nuestro <span class="cover-title-gold">Equipo</span>
+        {copy.h1First} <span class="cover-title-gold">{copy.h1Gold}</span>
       </h1>
       <div class="cover-divider">
         <div class="divider-line"></div>
@@ -137,14 +360,14 @@ const tabs = [
         <div class="divider-line divider-line--rev"></div>
       </div>
       <nav class="cover-breadcrumb">
-        <a href={`/${lang}`}>Inicio</a>
+        <a href={`/${lang}/`}>{copy.home}</a>
         <i class="bi bi-chevron-right"></i>
-        <span>Nuestro Equipo</span>
+        <span>{copy.breadcrumbSelf}</span>
       </nav>
     </div>
 
     <div class="cover-scroll">
-      <span>Conocernos</span>
+      <span>{copy.scrollText}</span>
       <div class="scroll-line"></div>
     </div>
   </section>
@@ -157,16 +380,13 @@ const tabs = [
       <section class="section-team-photo">
         <div class="team-photo-header">
           <span class="script-title">Peru Beyond</span>
-          <h2 class="section-heading">Nuestro Equipo de Trabajo</h2>
+          <h2 class="section-heading">{copy.photoHeading}</h2>
           <div class="gold-rule gold-rule--center"></div>
           <p class="section-sub">
-            En Peru Beyond transformamos cada viaje en una experiencia única e inolvidable.
-            Un equipo apasionado y comprometido, encargado de cada detalle para que tu aventura
-            sea segura, memorable y llena de momentos que trascienden.
+            {copy.photoSub}
           </p>
         </div>
 
-        <!-- Foto completa del equipo (sin recorte) -->
         <div class="team-photo-wrap">
           <img
             src="/images/Laguna_Humantay/DSC04385.webp"
@@ -177,7 +397,7 @@ const tabs = [
           />
           <div class="team-photo-badge">
             <div class="badge-dot"></div>
-            <span>El equipo detrás de cada aventura</span>
+            <span>{copy.photoBadge}</span>
           </div>
         </div>
       </section>
@@ -186,17 +406,17 @@ const tabs = [
       <section class="section-members">
 
         <div class="members-header">
-          <span class="script-title">Personas</span>
-          <h2 class="section-heading">Conoce a los profesionales</h2>
+          <span class="script-title">{copy.peopleKicker}</span>
+          <h2 class="section-heading">{copy.membersHeading}</h2>
           <div class="gold-rule gold-rule--center"></div>
           <p class="section-sub">
-            Apasionados por el Perú, dedicados a hacer de tu viaje una experiencia extraordinaria.
+            {copy.membersSub}
           </p>
         </div>
 
         <!-- Filtros -->
         <div class="tabs-wrap" id="team-tabs">
-          {tabs.map((tab, i) => (
+          {copy.tabs.map((tab, i) => (
             <button
               data-filter={tab.id}
               class={`tab-btn ${i === 0 ? 'tab-btn--active' : ''}`}
@@ -208,14 +428,13 @@ const tabs = [
 
         <!-- Grid de tarjetas -->
         <div class="members-grid" id="team-grid">
-          {teamMembers.map(member => (
+          {copy.members.map(member => (
             <div class="member-card" data-category={member.category}>
               <div class="member-photo-wrap">
                 <img
                   src={member.photo}
                   alt={member.name}
                   class="member-photo"
-                  onerror="this.src='/images/Laguna_Humantay/DSC04385.webp'"
                   loading="lazy"
                   decoding="async"
                 />
@@ -236,9 +455,9 @@ const tabs = [
                     <i class="bi bi-whatsapp"></i>
                   </a>
                   <a
-                    href={`/${lang}/sobre-nosotros`}
+                    href={`/${lang}/sobre-nosotros/`}
                     class="action-btn action-btn--more"
-                    title="Ver más"
+                    title={copy.moreTitle}
                   >
                     <i class="bi bi-arrow-right"></i>
                   </a>
@@ -276,9 +495,6 @@ const tabs = [
 </script>
 
 <style>
-  /* ════════════════════════════════
-     PORTADA / COVER HERO
-  ════════════════════════════════ */
   .cover-hero {
     position: relative;
     height: 78vh;
@@ -396,9 +612,6 @@ const tabs = [
     50%       { opacity: 1;   transform: scaleY(1.1); }
   }
 
-  /* ════════════════════════════════
-     CUERPO BLANCO
-  ════════════════════════════════ */
   .page-body { background: #fff; }
   .page-container {
     max-width: 1200px;
@@ -409,7 +622,6 @@ const tabs = [
     gap: 6rem;
   }
 
-  /* Helpers */
   .section-heading {
     font-family: 'Times New Roman', Times, serif;
     font-size: clamp(1.75rem, 3.5vw, 2.5rem);
@@ -434,9 +646,7 @@ const tabs = [
     margin: 0 auto;
   }
 
-  /* ── Foto grupal ── */
   .section-team-photo { display: flex; flex-direction: column; gap: 2.5rem; }
-
   .team-photo-header { text-align: center; }
 
   .team-photo-wrap {
@@ -446,7 +656,6 @@ const tabs = [
     box-shadow: 0 24px 64px rgba(0,0,0,0.10);
     border: 1px solid #f0ebe2;
   }
-  /* imagen completa: auto height para no recortar nada */
   .team-photo-img {
     display: block;
     width: 100%;
@@ -480,11 +689,9 @@ const tabs = [
     flex-shrink: 0;
   }
 
-  /* ── Miembros ── */
   .section-members { display: flex; flex-direction: column; gap: 2.5rem; }
   .members-header { text-align: center; }
 
-  /* Tabs */
   .tabs-wrap {
     display: flex;
     flex-wrap: wrap;
@@ -510,14 +717,12 @@ const tabs = [
   }
   .tab-btn--active:hover { background: #c9a84c; border-color: #c9a84c; color: #fff; }
 
-  /* Grid */
   .members-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 1.5rem;
   }
 
-  /* Tarjeta */
   .member-card {
     display: flex;
     flex-direction: column;

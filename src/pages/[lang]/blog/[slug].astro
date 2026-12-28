@@ -149,15 +149,150 @@ const faqsTitle = {
   pt: 'Perguntas Frequentes',
 }[lang];
 
+const blogUi = {
+  es: {
+    defaultReadTime: '10 min de lectura',
+    by: 'Por',
+    share: 'Compartir',
+    sideCtaTitle: '¿Planeando tu viaje a Perú?',
+    sideCtaDesc: 'Asesoría 100% personalizada por guías locales en español, inglés y portugués.',
+    sideCtaBtn: 'Hablar con un Experto',
+    tocToggle: 'Mostrar / Ocultar',
+    stats: {
+      duracion: '⏱️ Duración',
+      altitud: '⛰️ Altitud Máx.',
+      dificultad: '⚡ Dificultad',
+      mejorEpoca: '☀️ Mejor Época',
+      ubicacion: '📍 Ubicación',
+      precio: '🎟️ Precio / Entradas',
+    },
+    inCtaKicker: '¿Listo para vivirlo en persona?',
+    inCtaTitle: 'Reserva tu experiencia garantizada con Peru Beyond',
+    inCtaDesc: 'Boletos oficiales, traslados privados, guías certificados y asistencia 24/7 en español, inglés y portugués.',
+    inCtaBtn: 'Consultar por WhatsApp',
+    inCtaWaText: 'Hola, leí su guía y deseo organizar mi viaje a Perú',
+    relToursSub: 'Tours diseñados por locales para que disfrutes cada rincón sin preocupaciones de logística ni entradas.',
+    fromPrice: 'Desde',
+    difficultyLbl: 'Dificultad:',
+    viewTourBtn: 'Ver Detalles del Tour',
+    viewAllPosts: 'Ver todos',
+    lbLabel: 'Visor fotográfico de alta resolución',
+    lbClose: 'Cerrar (Esc)',
+    lbPrev: 'Foto anterior (←)',
+    lbNext: 'Siguiente foto (→)',
+  },
+  en: {
+    defaultReadTime: '10 min read',
+    by: 'By',
+    share: 'Share',
+    sideCtaTitle: 'Planning your trip to Peru?',
+    sideCtaDesc: '100% personalized planning by certified local guides in English, Spanish, and Portuguese.',
+    sideCtaBtn: 'Talk to a Local Expert',
+    tocToggle: 'Show / Hide',
+    stats: {
+      duracion: '⏱️ Duration',
+      altitud: '⛰️ Max Altitude',
+      dificultad: '⚡ Difficulty',
+      mejorEpoca: '☀️ Best Time',
+      ubicacion: '📍 Location',
+      precio: '🎟️ Price / Tickets',
+    },
+    inCtaKicker: 'Ready to experience it in person?',
+    inCtaTitle: 'Book your guaranteed Peru adventure with Peru Beyond',
+    inCtaDesc: 'Official tickets, private transfers, certified local guides, and 24/7 support in English, Spanish, and Portuguese.',
+    inCtaBtn: 'Ask on WhatsApp',
+    inCtaWaText: 'Hi Peru Beyond, I read your travel guide and would like to plan my trip to Peru',
+    relToursSub: 'Locally crafted tours so you can enjoy every highlight without worrying about logistics or tickets.',
+    fromPrice: 'From',
+    difficultyLbl: 'Difficulty:',
+    viewTourBtn: 'View Tour Details',
+    viewAllPosts: 'View all',
+    lbLabel: 'High-resolution photo viewer',
+    lbClose: 'Close (Esc)',
+    lbPrev: 'Previous photo (←)',
+    lbNext: 'Next photo (→)',
+  },
+  pt: {
+    defaultReadTime: '10 min de leitura',
+    by: 'Por',
+    share: 'Compartilhar',
+    sideCtaTitle: 'Planejando sua viagem ao Peru?',
+    sideCtaDesc: 'Consultoria 100% personalizada por guias locais em português, espanhol e inglês.',
+    sideCtaBtn: 'Falar com um Especialista',
+    tocToggle: 'Mostrar / Ocultar',
+    stats: {
+      duracion: '⏱️ Duração',
+      altitud: '⛰️ Altitude Máx.',
+      dificultad: '⚡ Dificuldade',
+      mejorEpoca: '☀️ Melhor Época',
+      ubicacion: '📍 Localização',
+      precio: '🎟️ Preço / Ingressos',
+    },
+    inCtaKicker: 'Pronto para viver isso pessoalmente?',
+    inCtaTitle: 'Reserve sua experiência garantida com a Peru Beyond',
+    inCtaDesc: 'Ingressos oficiais, traslados privados, guias certificados e assistência 24/7 em português, espanhol e inglês.',
+    inCtaBtn: 'Consultar pelo WhatsApp',
+    inCtaWaText: 'Olá Peru Beyond, li o guia de viagem e gostaria de organizar minha viagem ao Peru',
+    relToursSub: 'Passeios planejados por especialistas locais para você aproveitar cada destino sem preocupações com logística ou ingressos.',
+    fromPrice: 'A partir de',
+    difficultyLbl: 'Dificuldade:',
+    viewTourBtn: 'Ver Detalhes do Passeio',
+    viewAllPosts: 'Ver todos',
+    lbLabel: 'Visualizador de fotos em alta resolução',
+    lbClose: 'Fechar (Esc)',
+    lbPrev: 'Foto anterior (←)',
+    lbNext: 'Próxima foto (→)',
+  },
+}[lang];
+
+function toIsoDate(raw?: string, fallback = '2026-10-26'): string {
+  if (!raw) return fallback;
+  const trimmed = String(raw).trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(trimmed)) return trimmed.slice(0, 10);
+  const monthMap: Record<string, string> = {
+    enero: '01', january: '01', janeiro: '01',
+    febrero: '02', february: '02', fevereiro: '02',
+    marzo: '03', march: '03', marco: '03', 'março': '03',
+    abril: '04', april: '04',
+    mayo: '05', may: '05', maio: '05',
+    junio: '06', june: '06', junho: '06',
+    julio: '07', july: '07', julho: '07',
+    agosto: '08', august: '08',
+    septiembre: '09', setiembre: '09', september: '09', setembro: '09',
+    octubre: '10', october: '10', outubro: '10',
+    noviembre: '11', november: '11', novembro: '11',
+    diciembre: '12', december: '12', dezembro: '12',
+  };
+  const lower = trimmed.toLowerCase();
+  const yearMatch = lower.match(/\b(202\d)\b/);
+  const year = yearMatch ? yearMatch[1] : '2026';
+  const dayMatch = lower.match(/\b(\d{1,2})\b/);
+  const day = dayMatch && Number(dayMatch[1]) <= 31 ? dayMatch[1].padStart(2, '0') : '01';
+  for (const [mName, mNum] of Object.entries(monthMap)) {
+    if (lower.includes(mName)) return `${year}-${mNum}-${day}`;
+  }
+  return fallback;
+}
+
+const langAlternates = Object.fromEntries(
+  (['es', 'en', 'pt'] as const)
+    .filter((code) => Boolean(getMergedPosts(code)[slug]))
+    .map((code) => [code, `${siteBase.origin}/${code}/blog/${slug}/`])
+) as { es?: string; en?: string; pt?: string };
+
 // Schema JSON-LD BlogPosting
+const isoPubDate = toIsoDate(blog.pubDate || blog.date, '2026-10-26');
+const statLabels = blogUi.stats as Record<string, string>;
+const isoModDate = toIsoDate(blog.updatedDate || blog.pubDate || blog.date, isoPubDate);
 const blogPostingSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   'headline': blog.title,
   'description': blog.description || blog.excerpt || '',
   'image': ogImageAbs,
-  'datePublished': blog.pubDate || blog.date || '2026-10-26',
-  'dateModified': blog.updatedDate || '2026-10-26',
+  'inLanguage': lang === 'pt' ? 'pt-BR' : lang,
+  'datePublished': isoPubDate,
+  'dateModified': isoModDate,
   'author': {
     '@type': 'Person',
     'name': blog.author || 'Peru Beyond Team',
@@ -200,23 +335,17 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       'position': 1,
       'name': t['blog.home'] || 'Inicio',
-      'item': `${siteBase.origin}/${lang}`,
+      'item': `${siteBase.origin}/${lang}/`,
     },
     {
       '@type': 'ListItem',
       'position': 2,
       'name': 'Blog',
-      'item': `${siteBase.origin}/${lang}/blog`,
+      'item': `${siteBase.origin}/${lang}/blog/`,
     },
     {
       '@type': 'ListItem',
       'position': 3,
-      'name': blog.category,
-      'item': `${siteBase.origin}/${lang}/blog`,
-    },
-    {
-      '@type': 'ListItem',
-      'position': 4,
       'name': blog.title,
       'item': canonicalURL.href,
     },
@@ -261,6 +390,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
   description={blog.description || blog.excerpt || blog.title}
   ogImage={blog.heroImage}
   lang={lang}
+  langAlternates={langAlternates}
 >
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
@@ -289,9 +419,9 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
       <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
         <!-- Breadcrumbs -->
         <nav class="flex items-center gap-2 text-xs text-white/70 mb-4 flex-wrap" aria-label="Breadcrumb">
-          <a href={`/${lang}`} class="hover:text-[#f6d06a] transition-colors">{t['blog.home'] || 'Inicio'}</a>
+          <a href={`/${lang}/`} class="hover:text-[#f6d06a] transition-colors">{t['blog.home'] || 'Home'}</a>
           <span class="text-white/40">›</span>
-          <a href={`/${lang}/blog`} class="hover:text-[#f6d06a] transition-colors">Blog</a>
+          <a href={`/${lang}/blog/`} class="hover:text-[#f6d06a] transition-colors">Blog</a>
           <span class="text-white/40">›</span>
           <span class="text-white/90 font-medium truncate max-w-xs">{blog.category}</span>
         </nav>
@@ -315,7 +445,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
               {(blog.author || 'PB').charAt(0)}
             </div>
             <div>
-              <span class="text-white/50 text-[11px] block">{t['blog.by'] || 'Por'}</span>
+              <span class="text-white/50 text-[11px] block">{blogUi.by}</span>
               <span class="font-semibold text-white">{blog.author || 'Peru Beyond'}</span>
             </div>
           </div>
@@ -327,12 +457,12 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
 
           <div class="flex items-center gap-1.5 text-white/70">
             <i class="bi bi-book"></i>
-            <span>{blog.readingTime || blog.readTime || '10 min de lectura'}</span>
+            <span>{blog.readingTime || blog.readTime || blogUi.defaultReadTime}</span>
           </div>
 
           <!-- Share buttons -->
           <div class="ml-auto flex items-center gap-2">
-            <span class="text-xs uppercase font-semibold text-white/50 mr-1 hidden sm:inline">{t['blog.share'] || 'Compartir'}:</span>
+            <span class="text-xs uppercase font-semibold text-white/50 mr-1 hidden sm:inline">{blogUi.share}:</span>
             <a
               href={`https://wa.me/?text=${encodeURIComponent(`${blog.title} - ${canonicalURL.href}`)}`}
               target="_blank"
@@ -410,17 +540,17 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
             <!-- Mini CTA en sidebar -->
             <div class="bg-gradient-to-br from-[#0D1B2E] to-[#152843] rounded-2xl p-5 text-white shadow-lg border border-slate-800">
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#f6d06a]">Peru Beyond Travel</span>
-              <h4 class="text-base font-bold mt-1 mb-2">¿Planeando tu viaje a Perú?</h4>
+              <h4 class="text-base font-bold mt-1 mb-2">{blogUi.sideCtaTitle}</h4>
               <p class="text-xs text-slate-300 mb-4 leading-relaxed">
-                Asesoría 100% personalizada por guías locales en español, inglés y portugués.
+                {blogUi.sideCtaDesc}
               </p>
               <a
-                href="https://wa.me/51943491959"
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(blogUi.inCtaWaText)}`}
                 target="_blank"
                 rel="noopener"
                 class="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-[#c9a84c] to-[#f6d06a] hover:from-[#d8b556] hover:to-[#fae086] text-slate-950 font-bold text-xs tracking-wide inline-flex items-center justify-center gap-2 transition-all shadow"
               >
-                <i class="bi bi-whatsapp"></i> Hablar con un Experto
+                <i class="bi bi-whatsapp"></i> {blogUi.sideCtaBtn}
               </a>
             </div>
           </aside>
@@ -441,7 +571,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
                     <i class="bi bi-list-nested text-[#c9a84c]"></i>
                     {tocTitle}
                   </span>
-                  <span class="text-xs text-[#9a7625] font-semibold">Mostrar / Ocultar</span>
+                  <span class="text-xs text-[#9a7625] font-semibold">{blogUi.tocToggle}</span>
                 </summary>
                 <nav class="mt-3 pt-3 border-t border-amber-200/60 space-y-1.5 text-xs">
                   {numberedHeadings.map((h) => (
@@ -477,12 +607,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
                   Object.entries(blog.quickStats).map(([key, val]) => (
                     <div class="bg-white/80 p-3 rounded-xl border border-[#ece0c3]">
                       <span class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-0.5">
-                        {key === 'duracion' ? '⏱️ Duración' :
-                         key === 'altitud' ? '⛰️ Altitud Máx.' :
-                         key === 'dificultad' ? '⚡ Dificultad' :
-                         key === 'mejorEpoca' ? '☀️ Mejor Época' :
-                         key === 'ubicacion' ? '📍 Ubicación' :
-                         key === 'precio' ? '🎟️ Precio / Entradas' : key}
+                        {statLabels[key] ?? key}
                       </span>
                       <span class="font-bold text-slate-900 text-sm">{val}</span>
                     </div>
@@ -575,22 +700,22 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
           <!-- In-Content CTA Banner -->
           <div class="my-12 p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#0D1B2E] via-[#152843] to-[#0D1B2E] text-white shadow-xl flex flex-col sm:flex-row items-center justify-between gap-6">
             <div class="space-y-2 text-center sm:text-left">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#f6d06a]">¿Listo para vivirlo en persona?</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#f6d06a]">{blogUi.inCtaKicker}</span>
               <h3 class="text-xl sm:text-2xl font-serif font-bold text-white">
-                Reserva tu experiencia garantizada con Peru Beyond
+                {blogUi.inCtaTitle}
               </h3>
               <p class="text-xs sm:text-sm text-slate-300 max-w-lg">
-                Boletos oficiales, traslados privados, guías certificados y asistencia 24/7 en español, inglés y portugués.
+                {blogUi.inCtaDesc}
               </p>
             </div>
             <a
-              href="https://wa.me/51943491959?text=Hola,%20leí%20su%20guía%20y%20deseo%20organizar%20mi%20viaje%20a%20Perú"
+              href={`https://wa.me/51943491959?text=${encodeURIComponent(blogUi.inCtaWaText)}`}
               target="_blank"
               rel="noopener"
               class="px-6 py-3 rounded-2xl bg-gradient-to-r from-[#c9a84c] to-[#f6d06a] hover:from-[#d8b556] hover:to-[#fae086] text-slate-950 font-bold text-sm tracking-wide shadow-lg inline-flex items-center gap-2 flex-shrink-0 transition-transform transform hover:-translate-y-0.5"
             >
               <i class="bi bi-whatsapp text-lg"></i>
-              <span>Consultar por WhatsApp</span>
+              <span>{blogUi.inCtaBtn}</span>
             </a>
           </div>
 
@@ -637,12 +762,12 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
       {matchedTours.length > 0 && (
         <section class="mt-16 pt-12 border-t border-slate-200">
           <div class="text-center max-w-2xl mx-auto mb-10">
-            <span class="text-xs font-bold uppercase tracking-widest text-[#c9a84c]">{t['blog.home'] || 'Peru Beyond'}</span>
+            <span class="text-xs font-bold uppercase tracking-widest text-[#c9a84c]">Peru Beyond</span>
             <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900 mt-1">
               {relatedToursTitle}
             </h2>
             <p class="text-xs sm:text-sm text-slate-500 mt-2">
-              Tours diseñados por locales para que disfrutes cada rincón sin preocupaciones de logística ni entradas.
+              {blogUi.relToursSub}
             </p>
           </div>
 
@@ -651,7 +776,8 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
               const parts = tItem.id.split('/');
               const cat = parts[1];
               const tSlug = parts.slice(2).join('/');
-              const tourUrl = `/${lang}/tours/${cat}/${tSlug}`;
+              const tourUrl = `/${lang}/tours/${cat}/${tSlug}/`;
+              const rawPrice = String(tItem.data.price || '').replace(/^\$/, '');
               return (
                 <div class="bg-white rounded-3xl overflow-hidden border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col group">
                   <div class="relative h-48 overflow-hidden">
@@ -662,7 +788,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
                       loading="lazy"
                     />
                     <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-950/80 text-white font-bold text-xs backdrop-blur-sm">
-                      {tItem.data.price}
+                      {blogUi.fromPrice} ${rawPrice} USD
                     </div>
                     {tItem.data.duration && (
                       <div class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full bg-black/60 text-white text-[11px] backdrop-blur-sm flex items-center gap-1">
@@ -678,7 +804,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
                       {tItem.data.difficulty && (
                         <p class="text-xs text-slate-400 mt-2 flex items-center gap-1">
                           <i class="bi bi-activity text-[#c9a84c]"></i>
-                          Dificultad: <span class="font-medium text-slate-600">{tItem.data.difficulty}</span>
+                          {blogUi.difficultyLbl} <span class="font-medium text-slate-600">{tItem.data.difficulty}</span>
                         </p>
                       )}
                     </div>
@@ -686,7 +812,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
                       href={tourUrl}
                       class="mt-4 w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-[#c9a84c] text-white hover:text-slate-950 text-xs font-bold text-center transition-colors inline-flex items-center justify-center gap-1.5"
                     >
-                      <span>Ver Detalles del Tour</span>
+                      <span>{blogUi.viewTourBtn}</span>
                       <i class="bi bi-arrow-right"></i>
                     </a>
                   </div>
@@ -704,8 +830,8 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
             <h2 class="text-xl sm:text-2xl font-serif font-bold text-slate-900">
               {relatedPostsTitle}
             </h2>
-            <a href={`/${lang}/blog`} class="text-xs font-bold text-[#9a7625] hover:underline flex items-center gap-1">
-              Ver todos <i class="bi bi-arrow-right"></i>
+            <a href={`/${lang}/blog/`} class="text-xs font-bold text-[#9a7625] hover:underline flex items-center gap-1">
+              {blogUi.viewAllPosts} <i class="bi bi-arrow-right"></i>
             </a>
           </div>
 
@@ -738,14 +864,14 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
       class="fixed inset-0 z-[9999] bg-black/95 backdrop-blur-md hidden items-center justify-center p-4 select-none opacity-0 transition-opacity duration-300"
       role="dialog"
       aria-modal="true"
-      aria-label="Visor fotográfico de alta resolución"
+      aria-label={blogUi.lbLabel}
     >
       <!-- Botón Cerrar -->
       <button
         id="blog-lightbox-close"
         type="button"
         class="absolute top-5 right-5 text-white/80 hover:text-white w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-2xl transition-all z-20 cursor-pointer shadow-lg hover:scale-105"
-        title="Cerrar (Esc)"
+        title={blogUi.lbClose}
       >
         <i class="bi bi-x-lg"></i>
       </button>
@@ -755,7 +881,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
         id="blog-lightbox-prev"
         type="button"
         class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/25 rounded-full flex items-center justify-center text-white transition-all z-20 backdrop-blur-sm cursor-pointer shadow-lg hover:scale-105"
-        title="Foto anterior (←)"
+        title={blogUi.lbPrev}
       >
         <i class="bi bi-chevron-left text-xl"></i>
       </button>
@@ -778,7 +904,7 @@ const enrichedAlbum = (blog.imgAlbum || []).map((img: any) => {
         id="blog-lightbox-next"
         type="button"
         class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/25 rounded-full flex items-center justify-center text-white transition-all z-20 backdrop-blur-sm cursor-pointer shadow-lg hover:scale-105"
-        title="Siguiente foto (→)"
+        title={blogUi.lbNext}
       >
         <i class="bi bi-chevron-right text-xl"></i>
       </button>

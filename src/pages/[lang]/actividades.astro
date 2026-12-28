@@ -14,28 +14,218 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const piscoHighlights = [
-  'Historia del Pisco Sour: origen en Lima, años 1920',
-  'Ingredientes clave: pisco, limón, clara de huevo y almíbar',
-  'Demostración profesional por bartender experto',
-  'Prepara tu propio cóctel: sencillo, doble o "Catedral"',
-  'Degustación de variedades de piscos peruanos',
-  'Sesión de preguntas y respuestas al final',
-];
-
-const toritosExperience = [
-  'Conocer la historia y el significado del Torito de Pucará',
-  'Aprender técnicas básicas de pintura artesanal',
-  'Decorar tu propio torito con colores y diseños personalizados',
-  'Llevarte una pieza creada por ti como recuerdo especial',
-];
-
-const toritosSymbols = [
-  { label: 'Protección', desc: 'del hogar',          icon: 'bi-shield-check' },
-  { label: 'Prosperidad', desc: 'y abundancia',       icon: 'bi-stars'        },
-  { label: 'Fertilidad', desc: 'y crecimiento',       icon: 'bi-flower1'      },
-  { label: 'Conexión',   desc: 'con la cultura andina', icon: 'bi-heart'      },
-];
+const copy = {
+  es: {
+    badge: 'Cultura & Gastronomía',
+    h1Start: 'Descubre el Perú a través de su',
+    h1Gold: 'Cultura',
+    heroSub: 'Talleres gastronómicos, coctelería artesanal y arte andino: experiencias auténticas en Cusco que conectan con el alma del Perú.',
+    statExp: 'Experiencias',
+    statAuth: 'Auténtico',
+    statLoc: 'Ubicación',
+    home: 'Inicio',
+    activities: 'Actividades',
+    bookCta: 'Reservar experiencia',
+    viewFull: 'Ver página completa',
+    gastro: {
+      title: 'Clásicos de la Gastronomía Peruana',
+      sub: 'Taller gastronómico · 2 horas · Cusco',
+      hours: '2 horas',
+      hoursSub: 'de experiencia gastronómica',
+      p1: 'Nuestro evento comienza con una bienvenida seguida de una introducción al pisco, explorando su historia y variedades. Los participantes aprenderán a preparar un auténtico pisco sour bajo la guía de nuestro experto bartender, con la oportunidad de degustar su propia creación.',
+      p2: 'Continuaremos con un taller práctico de causa limeña, donde cada uno personalizará y preparará su versión de este plato tradicional. La experiencia culminará con una sesión interactiva de cocina para preparar lomo saltado, aprendiendo técnicas de salteado en wok antes de disfrutar del plato que han cocinado.',
+      p3: 'El evento concluye con una sesión de preguntas y respuestas, brindando un espacio ideal para compartir impresiones sobre la gastronomía peruana.',
+      waText: 'Hola, me interesa la actividad: Clásicos de la Gastronomía Peruana',
+      whatPrepared: 'Qué se prepara',
+      dishes: [
+        { icon: 'bi-layers', bg: 'bg-amber-100 text-amber-600', name: 'Causita Limeña', desc: 'Capas de puré de papa amarilla aliñado con limón y ají amarillo, rellenas de pollo, vegetales o quinua. Un clásico de la cocina peruana.' },
+        { icon: 'bi-fire', bg: 'bg-red-100 text-red-500', name: 'Lomo Saltado', desc: 'Carne de lomo fino salteada al wok con cebolla roja, tomates y ají amarillo, servida con papas nativas doradas y arroz.' },
+        { icon: 'bi-egg-fried', bg: 'bg-yellow-100 text-yellow-600', name: 'Crepe de Quinua y Kiwicha', desc: 'Delicioso crepe andino elaborado con quinua y kiwicha, acompañado de reducción de durazno o mango.' },
+      ],
+    },
+    pisco: {
+      title: 'Making Sour + Pisco Tasting',
+      sub: 'Coctelería artesanal · 2–3 horas · Cusco',
+      p1: 'En la clase "Making Sour", comenzarás con una cálida bienvenida en Cusco. Nuestro bartender experto introducirá la historia del Pisco Sour, destacando su origen en Lima en los años 1920 y cómo se convirtió en el cóctel bandera del Perú.',
+      p2: 'Conocerás los componentes esenciales del Pisco Sour —pisco de uva quebranta, limón fresco, clara de huevo y jarabe de goma— y prepararás tu propio cóctel eligiendo entre sencillo, doble o "Catedral", cerrando con una cata guiada de piscos peruanos.',
+      highlights: [
+        'Historia del Pisco Sour: origen en Lima en los años 1920',
+        'Ingredientes clave: pisco quebranta, limón sutil, clara de huevo y almíbar',
+        'Demostración profesional por bartender experto en Cusco',
+        'Prepara tu propio cóctel: sencillo, doble o "Catedral"',
+        'Degustación guiada de variedades de piscos peruanos',
+        'Sesión interactiva de preguntas y maridaje',
+      ],
+      waText: 'Hola, me interesa la actividad: Making Sour + Pisco Tasting',
+    },
+    toritos: {
+      title: 'Pintado de Toritos de Pucará',
+      sub: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
+      intro: 'El Torito de Pucará es una de las expresiones más representativas del arte andino peruano. Elaborado en cerámica y decorado a mano, simboliza protección, prosperidad, fertilidad y buena fortuna para los hogares de los Andes.',
+      yourExp: 'Tu experiencia',
+      experience: [
+        'Conocer la historia y el simbolismo andino del Torito de Pucará',
+        'Aprender técnicas tradicionales de pintura artesanal en cerámica',
+        'Decorar tu propio torito con colores y significados personalizados',
+        'Llevarte a casa una pieza única pintada por ti como recuerdo de Cusco',
+      ],
+      whatRepresents: '¿Qué representa?',
+      symbols: [
+        { label: 'Protección', desc: 'del hogar', icon: 'bi-shield-check' },
+        { label: 'Prosperidad', desc: 'y abundancia', icon: 'bi-stars' },
+        { label: 'Fertilidad', desc: 'y crecimiento', icon: 'bi-flower1' },
+        { label: 'Conexión', desc: 'con la cultura andina', icon: 'bi-heart' },
+      ],
+      waText: 'Hola, me interesa la actividad: Pintado de Toritos de Pucará',
+    },
+    ctaKicker: '¿Listo para vivir el Perú?',
+    ctaTitle: 'Diseñamos tu experiencia a medida',
+    ctaSub: 'Nuestro equipo local en Cusco te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.',
+    ctaWaText: 'Hola, quiero información sobre actividades culturales y gastronómicas en Cusco',
+    ctaWaBtn: 'WhatsApp directo',
+    ctaContactBtn: 'Consultar ahora',
+  },
+  en: {
+    badge: 'Culture & Gastronomy',
+    h1Start: 'Experience Peru Through Its',
+    h1Gold: 'Living Culture',
+    heroSub: 'Hands-on Peruvian cooking classes, artisan Pisco Sour mixology, and Andean ceramic workshops in the heart of Cusco.',
+    statExp: 'Workshops',
+    statAuth: 'Authentic',
+    statLoc: 'Location',
+    home: 'Home',
+    activities: 'Cultural Workshops',
+    bookCta: 'Book workshop',
+    viewFull: 'View full details',
+    gastro: {
+      title: 'Peruvian Gastronomy Classics Cooking Class',
+      sub: 'Hands-on cooking workshop · 2 hours · Cusco',
+      hours: '2 hours',
+      hoursSub: 'of hands-on culinary immersion',
+      p1: 'Your culinary session begins with a warm welcome and an introduction to Peruvian pisco, exploring its coastal heritage and grape varieties. Guided by our professional bartender, you will shake and taste your own authentic Pisco Sour.',
+      p2: 'Next, dive into a hands-on Causa Limeña workshop where you season yellow Andean potatoes with key lime and ají amarillo. Finally, step up to the wok to flame-sear classic Lomo Saltado with tender beef sirloin before enjoying the meal you cooked.',
+      p3: 'We wrap up with a relaxed tasting and Q&A session so you can take authentic Peruvian recipes and techniques home with you.',
+      waText: 'Hi Peru Beyond, I am interested in the Peruvian Gastronomy Classics cooking class in Cusco',
+      whatPrepared: 'What you will cook',
+      dishes: [
+        { icon: 'bi-layers', bg: 'bg-amber-100 text-amber-600', name: 'Causita Limeña', desc: 'Chilled layers of whipped yellow Andean potato seasoned with lime and ají amarillo, filled with chicken, vegetables, or quinoa.' },
+        { icon: 'bi-fire', bg: 'bg-red-100 text-red-500', name: 'Lomo Saltado', desc: 'Wok-seared beef tenderloin tossed with red onion, tomatoes, soy reduction, and ají amarillo, served with crispy native potatoes and rice.' },
+        { icon: 'bi-egg-fried', bg: 'bg-yellow-100 text-yellow-600', name: 'Quinoa & Kiwicha Crepe', desc: 'Delicate Andean supergrain crepe crafted from quinoa and kiwicha, topped with warm peach or mango cream.' },
+      ],
+    },
+    pisco: {
+      title: 'Making Sour + Artisanal Pisco Tasting',
+      sub: 'Craft mixology workshop · 2–3 hours · Cusco',
+      p1: 'In our "Making Sour" masterclass in Cusco, our expert bartender walks you through the story of the Pisco Sour — from its 1920s origins in Lima to becoming Peru’s signature national cocktail.',
+      p2: 'Learn the exact balance behind a world-class Pisco Sour — Quebranta pisco, fresh lime juice, egg white foam, and simple syrup — shake your own single, double, or "Catedral" pour, and finish with a guided flight of Peruvian piscos.',
+      highlights: [
+        'History of the Pisco Sour from 1920s Lima to modern Peru',
+        'Essential ingredients: Peruvian pisco, key lime, egg white, and syrup',
+        'Live mixology demonstration by an expert Cusco bartender',
+        'Shake your own cocktail: classic, double, or "Catedral" size',
+        'Guided tasting flight of single-varietal and acholado piscos',
+        'Interactive Q&A and tasting notes session',
+      ],
+      waText: 'Hi Peru Beyond, I am interested in the Making Sour + Pisco Tasting workshop in Cusco',
+    },
+    toritos: {
+      title: 'Torito de Pucará Ceramic Painting Workshop',
+      sub: 'Andean art & culture · 1.5–2 hours · Cusco',
+      intro: 'The Torito de Pucará is one of the most iconic symbols of Peruvian Andean folk art. Handcrafted in clay and placed on rooftops across the highlands, these colourful bulls represent home protection, prosperity, fertility, and good fortune.',
+      yourExp: 'Your workshop experience',
+      experience: [
+        'Discover the Andean history and rooftop symbolism of the Torito de Pucará',
+        'Learn traditional highland brushwork and colour meanings from a local artisan',
+        'Paint and customize your own ceramic Torito with traditional or personal motifs',
+        'Take home your hand-painted piece safely packed for your flight',
+      ],
+      whatRepresents: 'What does it symbolize?',
+      symbols: [
+        { label: 'Protection', desc: 'for the home', icon: 'bi-shield-check' },
+        { label: 'Prosperity', desc: '& abundance', icon: 'bi-stars' },
+        { label: 'Fertility', desc: '& new growth', icon: 'bi-flower1' },
+        { label: 'Connection', desc: 'with Andean heritage', icon: 'bi-heart' },
+      ],
+      waText: 'Hi Peru Beyond, I am interested in the Torito de Pucará Painting Workshop in Cusco',
+    },
+    ctaKicker: 'Ready to experience authentic Cusco?',
+    ctaTitle: 'Combine workshops with your Cusco itinerary',
+    ctaSub: 'Our local Cusco team will help you schedule cooking, pisco, or ceramic sessions around your acclimatization days.',
+    ctaWaText: 'Hi Peru Beyond, I would like information about cultural and cooking workshops in Cusco',
+    ctaWaBtn: 'Chat on WhatsApp',
+    ctaContactBtn: 'Inquire now',
+  },
+  pt: {
+    badge: 'Cultura & Gastronomia',
+    h1Start: 'Descubra o Peru através da sua',
+    h1Gold: 'Cultura Viva',
+    heroSub: 'Aulas práticas de gastronomia peruana, coquetelaria artesanal de Pisco Sour e pintura de arte andina no coração de Cusco.',
+    statExp: 'Experiências',
+    statAuth: 'Autêntico',
+    statLoc: 'Localização',
+    home: 'Início',
+    activities: 'Atividades',
+    bookCta: 'Reservar experiência',
+    viewFull: 'Ver página completa',
+    gastro: {
+      title: 'Clássicos da Gastronomia Peruana',
+      sub: 'Aula prática de culinária · 2 horas · Cusco',
+      hours: '2 horas',
+      hoursSub: 'de imersão gastronômica',
+      p1: 'Nossa experiência começa com boas-vindas e uma introdução ao pisco peruano, sua história e variedades de uva. Sob orientação do nosso bartender, você aprenderá a preparar e degustar seu próprio Pisco Sour autêntico.',
+      p2: 'Em seguida, participará de uma oficina prática de Causa Limeña e irá ao wok preparar o famoso Lomo Saltado, aprendendo técnicas tradicionais antes de saborear os pratos que você mesmo cozinhou.',
+      p3: 'Encerramos com um bate-papo descontraído para tirar dúvidas e levar os segredos da culinária peruana para casa.',
+      waText: 'Olá Peru Beyond, tenho interesse na atividade: Clássicos da Gastronomia Peruana',
+      whatPrepared: 'O que você vai preparar',
+      dishes: [
+        { icon: 'bi-layers', bg: 'bg-amber-100 text-amber-600', name: 'Causita Limeña', desc: 'Camadas de purê de batata amarela andina temperada com limão e ají amarillo, recheadas com frango, legumes ou quinoa.' },
+        { icon: 'bi-fire', bg: 'bg-red-100 text-red-500', name: 'Lomo Saltado', desc: 'Filé mignon salteado no wok com cebola roxa, tomate e ají amarillo, servido com batatas douradas e arroz.' },
+        { icon: 'bi-egg-fried', bg: 'bg-yellow-100 text-yellow-600', name: 'Crepe de Quinoa e Kiwicha', desc: 'Delicioso crepe andino à base de quinoa e kiwicha acompanhado de creme de pêssego ou manga.' },
+      ],
+    },
+    pisco: {
+      title: 'Making Sour + Degustação de Piscos',
+      sub: 'Coquetelaria artesanal · 2–3 horas · Cusco',
+      p1: 'Na aula "Making Sour" em Cusco, nosso bartender apresenta a história do Pisco Sour — desde sua criação em Lima nos anos 1920 até se tornar o drinque mais emblemático do Peru.',
+      p2: 'Você conhecerá a proporção exata de pisco, limão fresco, clara de ovo e xarope, preparará seu próprio coquetel (simples, duplo ou "Catedral") e encerrará com uma degustação guiada de piscos peruanos.',
+      highlights: [
+        'História do Pisco Sour: origem em Lima nos anos 1920',
+        'Ingredientes essenciais: pisco, limão, clara de ovo e xarope',
+        'Demonstração profissional com bartender especialista em Cusco',
+        'Prepare seu próprio drinque: simples, duplo ou "Catedral"',
+        'Degustação guiada de diferentes uvas e estilos de pisco peruano',
+        'Sessão interativa de perguntas e harmonização',
+      ],
+      waText: 'Olá Peru Beyond, tenho interesse na atividade: Making Sour + Pisco Tasting',
+    },
+    toritos: {
+      title: 'Pintura de Toritos de Pucará',
+      sub: 'Arte & Cultura andina · 1,5–2 horas · Cusco',
+      intro: 'O Torito de Pucará é uma das expressões mais autênticas da arte popular andina. Feito em cerâmica e pintado à mão, simboliza proteção, prosperidade, fertilidade e boa sorte para os lares peruanos.',
+      yourExp: 'Sua experiência',
+      experience: [
+        'Conhecer a história e o significado simbólico do Torito de Pucará',
+        'Aprender técnicas tradicionais de pintura artesanal em cerâmica',
+        'Personalizar seu próprio torito com cores e traços andinos',
+        'Levar para casa uma peça exclusiva pintada por você em Cusco',
+      ],
+      whatRepresents: 'O que representa?',
+      symbols: [
+        { label: 'Proteção', desc: 'para o lar', icon: 'bi-shield-check' },
+        { label: 'Prosperidade', desc: 'e abundância', icon: 'bi-stars' },
+        { label: 'Fertilidade', desc: 'e renovação', icon: 'bi-flower1' },
+        { label: 'Conexão', desc: 'com a cultura andina', icon: 'bi-heart' },
+      ],
+      waText: 'Olá Peru Beyond, tenho interesse na oficina de Pintura de Toritos de Pucará',
+    },
+    ctaKicker: 'Pronto para viver o Peru?',
+    ctaTitle: 'Montamos sua experiência sob medida',
+    ctaSub: 'Nossa equipe em Cusco ajuda gratuitamente a combinar oficinas culturais e gastronômicas nos seus dias livres.',
+    ctaWaText: 'Olá Peru Beyond, gostaria de informações sobre as atividades culturais e gastronômicas em Cusco',
+    ctaWaBtn: 'WhatsApp direto',
+    ctaContactBtn: 'Consultar agora',
+  },
+}[lang];
 ---
 
 <Layout
@@ -53,43 +243,43 @@ const toritosSymbols = [
       <div class="hero-overlay"></div>
       <div class="relative z-10 max-w-3xl">
         <span class="inline-block text-[11px] font-bold tracking-[0.2em] uppercase text-gold mb-4 bg-gold/10 border border-gold/30 px-4 py-1.5 rounded-full">
-          Cultura & Gastronomía
+          {copy.badge}
         </span>
         <h1 class="act-hero-title">
-          Descubre el Perú a través de su <span class="text-gold">Cultura</span>
+          {copy.h1Start} <span class="text-gold">{copy.h1Gold}</span>
         </h1>
         <p class="act-hero-sub">
-          Talleres gastronómicos, coctelería artesanal y arte andino: experiencias auténticas que conectan con el alma del Perú.
+          {copy.heroSub}
         </p>
 
         <!-- Stats -->
         <div class="flex items-center justify-center gap-8 mt-8">
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">3</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Experiencias</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statExp}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">100%</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Auténtico</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statAuth}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">Cusco</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Ubicación</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statLoc}</span>
           </div>
         </div>
 
         <!-- Breadcrumb -->
         <nav class="flex items-center justify-center gap-2 text-xs text-white/40 mt-8">
-          <a href={`/${lang}`} class="hover:text-white transition-colors flex items-center gap-1">
+          <a href={`/${lang}/`} class="hover:text-white transition-colors flex items-center gap-1">
             <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
               <path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h4v-4h2v4h4a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .707-1.707l-7-7z"/>
             </svg>
-            Inicio
+            {copy.home}
           </a>
           <span class="text-white/20">›</span>
-          <span class="text-white/70">Actividades</span>
+          <span class="text-white/70">{copy.activities}</span>
         </nav>
       </div>
     </section>
@@ -103,22 +293,19 @@ const toritosSymbols = [
              ══════════════════════════════════════════ -->
         <section id="gastronomia">
 
-          <!-- Header de sección -->
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-amber-500 flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-stars text-white text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Clásicos de la Gastronomía Peruana</h2>
-              <p class="act-section-sub">Taller gastronómico · 2 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.gastro.title}</h2>
+              <p class="act-section-sub">{copy.gastro.sub}</p>
             </div>
             <div class="flex-1 h-px bg-gray-200 ml-4 hidden sm:block"></div>
           </div>
 
-          <!-- Layout principal: imágenes izq. · texto der. -->
           <div class="grid lg:grid-cols-2 gap-10 items-start mb-12">
 
-            <!-- Imágenes -->
             <div class="grid grid-cols-2 gap-3">
               <img
                 src="/images/Actividades/Platillo_01.webp"
@@ -134,69 +321,45 @@ const toritosSymbols = [
               />
               <div class="bg-amber-50 border border-amber-100 rounded-2xl h-48 flex flex-col items-center justify-center p-6">
                 <i class="bi bi-clock text-amber-500 text-3xl mb-2"></i>
-                <span class="text-navy font-bold text-xl">2 horas</span>
-                <span class="text-gray-400 text-sm text-center mt-1">de experiencia gastronómica</span>
+                <span class="text-navy font-bold text-xl">{copy.gastro.hours}</span>
+                <span class="text-gray-400 text-sm text-center mt-1">{copy.gastro.hoursSub}</span>
               </div>
             </div>
 
-            <!-- Texto -->
             <div>
-              <p class="act-desc mb-4">
-                Nuestro evento comienza con una bienvenida seguida de una introducción al pisco, explorando su historia y variedades. Los participantes aprenderán a preparar un auténtico pisco sour bajo la guía de nuestro experto bartender, con la oportunidad de degustar su propia creación.
-              </p>
-              <p class="act-desc mb-4">
-                Continuaremos con un taller práctico de causa limeña, donde cada uno personalizará y preparará su versión de este plato tradicional. La experiencia culminará con una sesión interactiva de cocina para preparar lomo saltado, aprendiendo técnicas de salteado antes de disfrutar del plato que han cocinado.
-              </p>
-              <p class="act-desc mb-8">
-                El evento concluye con una sesión de preguntas y respuestas, proporcionando una oportunidad para discutir lo aprendido y compartir impresiones sobre la experiencia gastronómica.
-              </p>
+              <p class="act-desc mb-4">{copy.gastro.p1}</p>
+              <p class="act-desc mb-4">{copy.gastro.p2}</p>
+              <p class="act-desc mb-8">{copy.gastro.p3}</p>
               <div class="flex flex-wrap gap-3">
                 <a
-                  href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Clásicos de la Gastronomía Peruana')}`}
+                  href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.gastro.waText)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="act-main-cta"
                 >
                   <i class="bi bi-whatsapp text-base"></i>
-                  Reservar experiencia
+                  {copy.bookCta}
                 </a>
-                <a href={`/${lang}/actividades/gastronomia`} class="act-secondary-cta">
-                  Ver página completa
+                <a href={`/${lang}/actividades/gastronomia/`} class="act-secondary-cta">
+                  {copy.viewFull}
                   <i class="bi bi-arrow-right text-sm"></i>
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- Tarjetas de platos -->
           <div>
-            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-5">Qué se prepara</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-5">{copy.gastro.whatPrepared}</p>
             <div class="grid sm:grid-cols-3 gap-5">
-
-              <div class="dish-card">
-                <div class="dish-icon bg-amber-100 text-amber-600">
-                  <i class="bi bi-layers text-xl"></i>
+              {copy.gastro.dishes.map((d) => (
+                <div class="dish-card">
+                  <div class={`dish-icon ${d.bg}`}>
+                    <i class={`bi ${d.icon} text-xl`}></i>
+                  </div>
+                  <h3 class="dish-name">{d.name}</h3>
+                  <p class="dish-desc">{d.desc}</p>
                 </div>
-                <h3 class="dish-name">Causita Limeña</h3>
-                <p class="dish-desc">Capas de puré de papa amarilla aliñado con sal, pimienta y limón, rellenas de pollo, vegetales o quinua. Un clásico de la gastronomía peruana.</p>
-              </div>
-
-              <div class="dish-card">
-                <div class="dish-icon bg-red-100 text-red-500">
-                  <i class="bi bi-fire text-xl"></i>
-                </div>
-                <h3 class="dish-name">Lomo Saltado</h3>
-                <p class="dish-desc">Carne de lomo fino salteada en wok con cebolla, tomates y ají amarillo, servida sobre papas fritas y acompañada de arroz.</p>
-              </div>
-
-              <div class="dish-card">
-                <div class="dish-icon bg-yellow-100 text-yellow-600">
-                  <i class="bi bi-egg-fried text-xl"></i>
-                </div>
-                <h3 class="dish-name">Crepe de Quinua y Kiwicha</h3>
-                <p class="dish-desc">Delicioso crepe en base de quinua y kiwicha acompañado de crema de durazno o mango.</p>
-              </div>
-
+              ))}
             </div>
           </div>
         </section>
@@ -208,33 +371,25 @@ const toritosSymbols = [
              ══════════════════════════════════════════ -->
         <section id="pisco">
 
-          <!-- Header de sección -->
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-gold flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-cup-straw text-navy text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Making Sour + Pisco Tasting</h2>
-              <p class="act-section-sub">Coctelería artesanal · 2–3 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.pisco.title}</h2>
+              <p class="act-section-sub">{copy.pisco.sub}</p>
             </div>
             <div class="flex-1 h-px bg-gray-200 ml-4 hidden sm:block"></div>
           </div>
 
-          <!-- Layout: texto izq. · imagen der. -->
           <div class="grid lg:grid-cols-2 gap-10 items-start">
 
-            <!-- Texto -->
             <div class="order-2 lg:order-1">
-              <p class="act-desc mb-4">
-                En la clase "Making Sour", los participantes comenzarán con una cálida bienvenida en nuestra ubicación designada. Nuestro experto bartender introducirá la historia del Pisco Sour, destacando su origen en Lima en los años 1920 y cómo se ha convertido en uno de los cócteles más emblemáticos de Perú.
-              </p>
-              <p class="act-desc mb-6">
-                Se explicará a los asistentes los componentes clave del Pisco Sour: pisco, jugo de limón, clara de huevo y almíbar de azúcar. Los participantes tendrán la oportunidad de preparar su propio cóctel eligiendo entre sencillo, doble o "Catedral", y posteriormente compartirán impresiones con el grupo. La actividad cierra con degustación de variedades de piscos peruanos.
-              </p>
+              <p class="act-desc mb-4">{copy.pisco.p1}</p>
+              <p class="act-desc mb-6">{copy.pisco.p2}</p>
 
-              <!-- Lista de highlights -->
               <ul class="space-y-3 mb-8">
-                {piscoHighlights.map(item => (
+                {copy.pisco.highlights.map(item => (
                   <li class="flex items-start gap-3">
                     <span class="flex-shrink-0 w-5 h-5 rounded-full bg-gold/20 flex items-center justify-center mt-0.5">
                       <i class="bi bi-check text-gold text-xs font-bold"></i>
@@ -246,22 +401,21 @@ const toritosSymbols = [
 
               <div class="flex flex-wrap gap-3">
                 <a
-                  href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Making Sour + Pisco Tasting')}`}
+                  href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.pisco.waText)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="act-main-cta"
                 >
                   <i class="bi bi-whatsapp text-base"></i>
-                  Reservar experiencia
+                  {copy.bookCta}
                 </a>
-                <a href={`/${lang}/actividades/pisco`} class="act-secondary-cta">
-                  Ver página completa
+                <a href={`/${lang}/actividades/pisco/`} class="act-secondary-cta">
+                  {copy.viewFull}
                   <i class="bi bi-arrow-right text-sm"></i>
                 </a>
               </div>
             </div>
 
-            <!-- Imagen -->
             <div class="order-1 lg:order-2">
               <img
                 src="/images/Actividades/Pisco.webp"
@@ -280,27 +434,23 @@ const toritosSymbols = [
              ══════════════════════════════════════════ -->
         <section id="toritos">
 
-          <!-- Header de sección -->
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-red-500 flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-palette text-white text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Pintado de Toritos de Pucará</h2>
-              <p class="act-section-sub">Arte & Cultura andina · 1.5–2 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.toritos.title}</h2>
+              <p class="act-section-sub">{copy.toritos.sub}</p>
             </div>
             <div class="flex-1 h-px bg-gray-200 ml-4 hidden sm:block"></div>
           </div>
 
-          <!-- Introducción -->
           <p class="act-desc max-w-3xl mb-10">
-            El Torito de Pucará es una de las expresiones más representativas del arte andino peruano. Elaborado en cerámica y decorado a mano, simboliza protección, prosperidad, fertilidad y buena fortuna para los hogares. Esta emblemática artesanía tiene sus raíces en las tradiciones del altiplano peruano y, con el paso del tiempo, se convirtió en un símbolo cultural reconocido en todo el país.
+            {copy.toritos.intro}
           </p>
 
-          <!-- Galería + Contenido -->
           <div class="grid lg:grid-cols-2 gap-10 items-start">
 
-            <!-- Galería de imágenes -->
             <div class="grid grid-cols-2 gap-2">
               <img src="/images/Actividades/Toritos_01.webp" alt={imageAlts.toritos01[lang]} class="act-img col-span-2 h-64 object-cover rounded-xl" loading="lazy" />
               <img src="/images/Actividades/Toritos_02.webp" alt={imageAlts.toritos02[lang]} class="act-img h-40 object-cover rounded-xl" loading="lazy" />
@@ -311,13 +461,10 @@ const toritosSymbols = [
               <img src="/images/Actividades/Toritos_07.webp" alt={imageAlts.toritos07[lang]} class="act-img h-40 object-cover rounded-xl" loading="lazy" />
             </div>
 
-            <!-- Contenido -->
             <div>
-
-              <!-- Tu experiencia -->
-              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Tu experiencia</p>
+              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">{copy.toritos.yourExp}</p>
               <ul class="space-y-3 mb-8">
-                {toritosExperience.map(item => (
+                {copy.toritos.experience.map(item => (
                   <li class="flex items-start gap-3">
                     <span class="flex-shrink-0 w-5 h-5 rounded-full bg-red-100 flex items-center justify-center mt-0.5">
                       <i class="bi bi-check text-red-500 text-xs font-bold"></i>
@@ -327,10 +474,9 @@ const toritosSymbols = [
                 ))}
               </ul>
 
-              <!-- ¿Qué representa? -->
-              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">¿Qué representa?</p>
+              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">{copy.toritos.whatRepresents}</p>
               <div class="grid grid-cols-2 gap-3 mb-8">
-                {toritosSymbols.map(sym => (
+                {copy.toritos.symbols.map(sym => (
                   <div class="symbol-card">
                     <i class={`bi ${sym.icon} text-red-500 text-2xl mb-1`}></i>
                     <span class="font-bold text-navy text-sm">{sym.label}</span>
@@ -341,16 +487,16 @@ const toritosSymbols = [
 
               <div class="flex flex-wrap gap-3">
                 <a
-                  href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Pintado de Toritos de Pucará')}`}
+                  href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.toritos.waText)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="act-main-cta"
                 >
                   <i class="bi bi-whatsapp text-base"></i>
-                  Reservar experiencia
+                  {copy.bookCta}
                 </a>
-                <a href={`/${lang}/actividades/toritos`} class="act-secondary-cta">
-                  Ver página completa
+                <a href={`/${lang}/actividades/toritos/`} class="act-secondary-cta">
+                  {copy.viewFull}
                   <i class="bi bi-arrow-right text-sm"></i>
                 </a>
               </div>
@@ -363,26 +509,26 @@ const toritosSymbols = [
           <img src="/images/Actividades/Platillo_02.webp" alt={imageAlts.grilledMeatDish[lang]} class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" />
           <div class="absolute inset-0 bg-navy/80"></div>
           <div class="relative z-10 text-center py-16 px-6">
-            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">¿Listo para vivir el Perú?</span>
-            <h2 class="cta-banner-title">Diseñamos tu experiencia a medida</h2>
+            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">{copy.ctaKicker}</span>
+            <h2 class="cta-banner-title">{copy.ctaTitle}</h2>
             <p class="cta-banner-sub">
-              Nuestro equipo te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.
+              {copy.ctaSub}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
               <a
-                href="https://wa.me/51943491959?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20actividades%20culturales%20y%20gastron%C3%B3micas"
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.ctaWaText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                WhatsApp directo
+                {copy.ctaWaBtn}
               </a>
               <a
-                href={`/${lang}/contacto`}
+                href={`/${lang}/contacto/`}
                 class="inline-flex items-center gap-2 bg-gold hover:bg-yellow-400 text-navy font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
-                Consultar ahora
+                {copy.ctaContactBtn}
                 <i class="bi bi-arrow-right"></i>
               </a>
             </div>
@@ -398,13 +544,11 @@ const toritosSymbols = [
 </Layout>
 
 <style>
-  /* ── Variables ── */
   :root {
     --navy: #0d1b2e;
     --gold:  #f6d06a;
   }
 
-  /* ── Hero ── */
   .act-hero {
     height: 70vh;
     min-height: 560px;
@@ -440,12 +584,10 @@ const toritosSymbols = [
     margin: 0 auto;
   }
 
-  /* ── Fondo general ── */
   .act-content-bg {
     background-color: #f8f6f3;
   }
 
-  /* ── Encabezados de sección ── */
   .act-section-title {
     font-family: Georgia, serif;
     font-size: 1.65rem;
@@ -461,14 +603,12 @@ const toritosSymbols = [
     margin-top: 0.25rem;
   }
 
-  /* ── Texto descriptivo ── */
   .act-desc {
     font-size: 0.9rem;
     color: #4b5563;
     line-height: 1.75;
   }
 
-  /* ── Imágenes ── */
   .act-img {
     transition: transform 0.4s ease;
   }
@@ -476,7 +616,6 @@ const toritosSymbols = [
     transform: scale(1.02);
   }
 
-  /* ── Botón secundario ── */
   .act-secondary-cta {
     display: inline-flex;
     align-items: center;
@@ -498,7 +637,6 @@ const toritosSymbols = [
     transform: translateY(-2px);
   }
 
-  /* ── Botón CTA principal ── */
   .act-main-cta {
     display: inline-flex;
     align-items: center;
@@ -519,7 +657,6 @@ const toritosSymbols = [
     transform: translateY(-2px);
   }
 
-  /* ── Tarjetas de platos ── */
   .dish-card {
     background: #ffffff;
     border-radius: 1.25rem;
@@ -555,7 +692,6 @@ const toritosSymbols = [
     line-height: 1.65;
   }
 
-  /* ── Tarjetas de símbolos (Toritos) ── */
   .symbol-card {
     background: #ffffff;
     border-radius: 1rem;
@@ -568,13 +704,11 @@ const toritosSymbols = [
     border: 1px solid #fde8e8;
   }
 
-  /* ── Divisor ── */
   .act-divider {
     height: 1px;
     background: linear-gradient(to right, transparent, #e5e7eb, transparent);
   }
 
-  /* ── CTA Banner ── */
   .act-cta-banner {
     margin-top: 2rem;
   }

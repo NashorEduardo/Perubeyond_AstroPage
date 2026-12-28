@@ -14,50 +14,242 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const dishes = [
-  {
-    icon: 'bi-layers',
-    iconBg: 'bg-amber-100',
-    iconColor: 'text-amber-600',
-    name: 'Causita Limeña',
-    desc: 'Capas de puré de papa amarilla aliñado con sal, pimienta y limón, rellenas de pollo, vegetales o quinua. Un clásico de la gastronomía peruana.',
+const copy = {
+  es: {
+    badge: 'Taller Gastronómico',
+    h1Start: 'Clásicos de la',
+    h1Gold: 'Gastronomía Peruana',
+    heroSub: 'Aprende a preparar los platos más emblemáticos del Perú de la mano de un chef experto en Cusco. Una experiencia culinaria interactiva que despertará todos tus sentidos.',
+    statHours: 'Horas',
+    statDishes: 'Platos',
+    statLoc: 'Ubicación',
+    home: 'Inicio',
+    activities: 'Actividades',
+    current: 'Gastronomía',
+    secTitle: 'Clásicos de la Gastronomía Peruana',
+    secSub: 'Taller gastronómico · 2 horas · Cusco',
+    boxHours: '2 horas',
+    boxHoursSub: 'de experiencia gastronómica',
+    p1: 'Nuestro evento comienza con una bienvenida seguida de una introducción al pisco, explorando su historia y variedades. Los participantes aprenderán a preparar un auténtico pisco sour bajo la guía de nuestro experto bartender, con la oportunidad de degustar su propia creación.',
+    p2: 'Continuaremos con un taller práctico de causa limeña, donde cada uno personalizará y preparará su versión de este plato tradicional. La experiencia culminará con una sesión interactiva de cocina para preparar lomo saltado, aprendiendo técnicas de salteado en wok antes de disfrutar del plato que han cocinado.',
+    p3: 'El evento concluye con una sesión de preguntas y respuestas, proporcionando una oportunidad para conversar sobre ingredientes andinos y recetas peruanas.',
+    info: [
+      { icon: 'bi-clock', label: 'Duración', val: '2 horas' },
+      { icon: 'bi-geo-alt', label: 'Ubicación', val: 'Cusco, Perú' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequeños y privados' },
+      { icon: 'bi-translate', label: 'Idioma', val: 'Español / Inglés' },
+    ],
+    bookCta: 'Reservar experiencia',
+    waText: 'Hola, me interesa la actividad: Clásicos de la Gastronomía Peruana',
+    whatPrepared: 'Qué se prepara',
+    dishes: [
+      {
+        icon: 'bi-layers',
+        iconBg: 'bg-amber-100',
+        iconColor: 'text-amber-600',
+        name: 'Causita Limeña',
+        desc: 'Capas de puré de papa amarilla aliñado con sal, limón y ají amarillo, rellenas de pollo, vegetales o quinua. Un clásico de la gastronomía peruana.',
+      },
+      {
+        icon: 'bi-fire',
+        iconBg: 'bg-red-100',
+        iconColor: 'text-red-500',
+        name: 'Lomo Saltado',
+        desc: 'Carne de lomo fino salteada en wok con cebolla, tomates y ají amarillo, servida sobre papas fritas nativas y acompañada de arroz.',
+      },
+      {
+        icon: 'bi-egg-fried',
+        iconBg: 'bg-yellow-100',
+        iconColor: 'text-yellow-600',
+        name: 'Crepe de Quinua y Kiwicha',
+        desc: 'Delicioso crepe elaborado a base de quinua y kiwicha acompañado de crema de durazno o mango.',
+      },
+    ],
+    otherTitle: 'Otras experiencias',
+    other: [
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Coctelería artesanal · 2–3 horas · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-gold',
+      },
+      {
+        name: 'Pintado de Toritos de Pucará',
+        desc: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: '¿Listo para vivir el Perú?',
+    ctaTitle: 'Diseñamos tu experiencia a medida',
+    ctaSub: 'Nuestro equipo te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.',
+    ctaWaText: 'Hola, quiero información sobre actividades culturales y gastronómicas',
+    ctaWaBtn: 'WhatsApp directo',
+    ctaContactBtn: 'Consultar ahora',
   },
-  {
-    icon: 'bi-fire',
-    iconBg: 'bg-red-100',
-    iconColor: 'text-red-500',
-    name: 'Lomo Saltado',
-    desc: 'Carne de lomo fino salteada en wok con cebolla, tomates y ají amarillo, servida sobre papas fritas y acompañada de arroz.',
+  en: {
+    badge: 'Peruvian Cooking Class',
+    h1Start: 'Peruvian Gastronomy',
+    h1Gold: 'Classics in Cusco',
+    heroSub: 'Learn how to cook Peru’s most iconic dishes hands-on with an expert local chef in Cusco. An unforgettable culinary immersion in the Andes.',
+    statHours: 'Hours',
+    statDishes: 'Courses',
+    statLoc: 'Location',
+    home: 'Home',
+    activities: 'Cultural Workshops',
+    current: 'Cooking Class',
+    secTitle: 'Peruvian Gastronomy Classics Cooking Class',
+    secSub: 'Hands-on cooking workshop · 2 hours · Cusco',
+    boxHours: '2 hours',
+    boxHoursSub: 'of hands-on culinary experience',
+    p1: 'Your culinary experience starts with a warm welcome and an introduction to Peruvian pisco, exploring its origins and grape varieties. Guided by our bartender, you will shake and taste your very own classic Pisco Sour.',
+    p2: 'Next, move on to a hands-on Causa Limeña station where each guest seasons and plates their own starter using yellow Andean potatoes. Then step up to the wok for an interactive Lomo Saltado session, learning authentic high-flame stir-fry techniques before dining on your creation.',
+    p3: 'The workshop finishes with dessert and an open Q&A session so you can recreate Peru’s signature flavours back home.',
+    info: [
+      { icon: 'bi-clock', label: 'Duration', val: '2 hours' },
+      { icon: 'bi-geo-alt', label: 'Location', val: 'Cusco, Peru' },
+      { icon: 'bi-people', label: 'Group size', val: 'Small & private groups' },
+      { icon: 'bi-translate', label: 'Languages', val: 'English / Spanish' },
+    ],
+    bookCta: 'Book cooking class',
+    waText: 'Hi Peru Beyond, I am interested in the Peruvian Gastronomy Classics cooking class in Cusco',
+    whatPrepared: 'Menu you will prepare',
+    dishes: [
+      {
+        icon: 'bi-layers',
+        iconBg: 'bg-amber-100',
+        iconColor: 'text-amber-600',
+        name: 'Causita Limeña',
+        desc: 'Layers of smooth yellow Andean potato mash seasoned with lime and ají amarillo pepper, filled with chicken, seasonal vegetables, or quinoa.',
+      },
+      {
+        icon: 'bi-fire',
+        iconBg: 'bg-red-100',
+        iconColor: 'text-red-500',
+        name: 'Lomo Saltado',
+        desc: 'Tender beef sirloin flame-seared in a wok with red onions, tomatoes, and ají amarillo, served alongside golden native fries and steamed rice.',
+      },
+      {
+        icon: 'bi-egg-fried',
+        iconBg: 'bg-yellow-100',
+        iconColor: 'text-yellow-600',
+        name: 'Quinoa & Kiwicha Crepe',
+        desc: 'Light Andean supergrain crepe made with quinoa and kiwicha flour, served with peach or mango cream.',
+      },
+    ],
+    otherTitle: 'More cultural workshops in Cusco',
+    other: [
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Craft mixology · 2–3 hours · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-gold',
+      },
+      {
+        name: 'Torito de Pucará Painting Workshop',
+        desc: 'Andean ceramic art · 1.5–2 hours · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: 'Ready to taste authentic Peru?',
+    ctaTitle: 'Add a culinary workshop to your Cusco trip',
+    ctaSub: 'Our Cusco team will gladly coordinate private or small-group sessions tailored to your dietary preferences and schedule.',
+    ctaWaText: 'Hi Peru Beyond, I would like information about your cooking class in Cusco',
+    ctaWaBtn: 'Chat on WhatsApp',
+    ctaContactBtn: 'Inquire now',
   },
-  {
-    icon: 'bi-egg-fried',
-    iconBg: 'bg-yellow-100',
-    iconColor: 'text-yellow-600',
-    name: 'Crepe de Quinua y Kiwicha',
-    desc: 'Delicioso crepe en base de quinua y kiwicha acompañado de crema de durazno o mango.',
+  pt: {
+    badge: 'Aula de Gastronomia',
+    h1Start: 'Clássicos da',
+    h1Gold: 'Gastronomia Peruana',
+    heroSub: 'Aprenda a preparar os pratos mais emblemáticos do Peru com um chef especialista em Cusco. Uma experiência culinária prática que desperta todos os sentidos.',
+    statHours: 'Horas',
+    statDishes: 'Pratos',
+    statLoc: 'Localização',
+    home: 'Início',
+    activities: 'Atividades',
+    current: 'Gastronomia',
+    secTitle: 'Clássicos da Gastronomia Peruana',
+    secSub: 'Oficina gastronômica · 2 horas · Cusco',
+    boxHours: '2 horas',
+    boxHoursSub: 'de experiência gastronômica',
+    p1: 'Nossa atividade começa com boas-vindas e uma introdução ao pisco peruano, explorando sua história e variedades. Você aprenderá a preparar um autêntico Pisco Sour com nosso bartender especialista e degustará sua própria criação.',
+    p2: 'Continuamos com uma oficina prática de Causa Limeña, onde cada participante monta sua versão desse clássico peruano, seguida pelo preparo interativo do Lomo Saltado no wok antes de saborear o prato recém-preparado.',
+    p3: 'Encerramos com sobremesa andina e espaço aberto para perguntas e dicas culinárias.',
+    info: [
+      { icon: 'bi-clock', label: 'Duração', val: '2 horas' },
+      { icon: 'bi-geo-alt', label: 'Localização', val: 'Cusco, Peru' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequenos e privados' },
+      { icon: 'bi-translate', label: 'Idiomas', val: 'Espanhol / Inglês' },
+    ],
+    bookCta: 'Reservar experiência',
+    waText: 'Olá Peru Beyond, tenho interesse na aula Clássicos da Gastronomia Peruana em Cusco',
+    whatPrepared: 'O que você vai preparar',
+    dishes: [
+      {
+        icon: 'bi-layers',
+        iconBg: 'bg-amber-100',
+        iconColor: 'text-amber-600',
+        name: 'Causita Limeña',
+        desc: 'Camadas de purê de batata amarela temperada com limão e ají amarillo, recheadas com frango, legumes ou quinoa.',
+      },
+      {
+        icon: 'bi-fire',
+        iconBg: 'bg-red-100',
+        iconColor: 'text-red-500',
+        name: 'Lomo Saltado',
+        desc: 'Filé mignon salteado no wok com cebola roxa, tomate e ají amarillo, servido com batatas nativas douradas e arroz.',
+      },
+      {
+        icon: 'bi-egg-fried',
+        iconBg: 'bg-yellow-100',
+        iconColor: 'text-yellow-600',
+        name: 'Crepe de Quinoa e Kiwicha',
+        desc: 'Delicioso crepe preparado com grãos andinos de quinoa e kiwicha acompanhado de creme de pêssego ou manga.',
+      },
+    ],
+    otherTitle: 'Outras experiências em Cusco',
+    other: [
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Coquetelaria artesanal · 2–3 horas · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-gold',
+      },
+      {
+        name: 'Pintura de Toritos de Pucará',
+        desc: 'Arte & Cultura andina · 1,5–2 horas · Cusco',
+        img: '/images/Actividades/Toritos_01.webp',
+        alt: imageAlts.toritos01[lang],
+        href: `/${lang}/actividades/toritos/`,
+        icon: 'bi-palette',
+        color: 'bg-red-500',
+      },
+    ],
+    ctaKicker: 'Pronto para viver o Peru?',
+    ctaTitle: 'Montamos sua experiência sob medida',
+    ctaSub: 'Nossa equipe orienta sem custo para combinar oficinas culturais e gastronômicas ao seu roteiro em Cusco.',
+    ctaWaText: 'Olá Peru Beyond, quero informações sobre a aula de gastronomia em Cusco',
+    ctaWaBtn: 'WhatsApp direto',
+    ctaContactBtn: 'Consultar agora',
   },
-];
-
-const otherActivities = [
-  {
-    name: 'Making Sour + Pisco Tasting',
-    desc: 'Coctelería artesanal · 2–3 horas · Cusco',
-    img: '/images/Actividades/Pisco.webp',
-    alt: imageAlts.piscoSour[lang],
-    href: `/${lang}/actividades/pisco`,
-    icon: 'bi-cup-straw',
-    color: 'bg-gold',
-  },
-  {
-    name: 'Pintado de Toritos de Pucará',
-    desc: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
-    img: '/images/Actividades/Toritos_01.webp',
-    alt: imageAlts.toritos01[lang],
-    href: `/${lang}/actividades/toritos`,
-    icon: 'bi-palette',
-    color: 'bg-red-500',
-  },
-];
+}[lang];
 ---
 
 <Layout
@@ -75,45 +267,45 @@ const otherActivities = [
       <div class="hero-overlay"></div>
       <div class="relative z-10 max-w-3xl">
         <span class="inline-block text-[11px] font-bold tracking-[0.2em] uppercase text-gold mb-4 bg-gold/10 border border-gold/30 px-4 py-1.5 rounded-full">
-          Taller Gastronómico
+          {copy.badge}
         </span>
         <h1 class="act-hero-title">
-          Clásicos de la <span class="text-gold">Gastronomía Peruana</span>
+          {copy.h1Start} <span class="text-gold">{copy.h1Gold}</span>
         </h1>
         <p class="act-hero-sub">
-          Aprende a preparar los platos más emblemáticos del Perú de la mano de un chef experto. Una experiencia culinaria que despertará todos tus sentidos.
+          {copy.heroSub}
         </p>
 
         <!-- Stats -->
         <div class="flex items-center justify-center gap-8 mt-8">
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">2</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Horas</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statHours}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">3</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Platos</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statDishes}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">Cusco</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Ubicación</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statLoc}</span>
           </div>
         </div>
 
         <!-- Breadcrumb -->
         <nav class="flex items-center justify-center gap-2 text-xs text-white/40 mt-8">
-          <a href={`/${lang}`} class="hover:text-white transition-colors flex items-center gap-1">
+          <a href={`/${lang}/`} class="hover:text-white transition-colors flex items-center gap-1">
             <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
               <path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h4v-4h2v4h4a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .707-1.707l-7-7z"/>
             </svg>
-            Inicio
+            {copy.home}
           </a>
           <span class="text-white/20">›</span>
-          <a href={`/${lang}/actividades`} class="hover:text-white transition-colors">Actividades</a>
+          <a href={`/${lang}/actividades/`} class="hover:text-white transition-colors">{copy.activities}</a>
           <span class="text-white/20">›</span>
-          <span class="text-white/70">Gastronomía</span>
+          <span class="text-white/70">{copy.current}</span>
         </nav>
       </div>
     </section>
@@ -122,21 +314,19 @@ const otherActivities = [
     <div class="act-content-bg">
       <div class="max-w-6xl mx-auto px-4 md:px-8 py-16 space-y-20">
 
-        <!-- Layout principal -->
         <section>
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-amber-500 flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-stars text-white text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Clásicos de la Gastronomía Peruana</h2>
-              <p class="act-section-sub">Taller gastronómico · 2 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.secTitle}</h2>
+              <p class="act-section-sub">{copy.secSub}</p>
             </div>
           </div>
 
           <div class="grid lg:grid-cols-2 gap-12 items-start mb-14">
 
-            <!-- Imágenes -->
             <div class="grid grid-cols-2 gap-3">
               <img
                 src="/images/Actividades/Platillo_01.webp"
@@ -152,64 +342,42 @@ const otherActivities = [
               />
               <div class="bg-amber-50 border border-amber-100 rounded-2xl h-48 flex flex-col items-center justify-center p-6">
                 <i class="bi bi-clock text-amber-500 text-3xl mb-2"></i>
-                <span class="text-navy font-bold text-xl">2 horas</span>
-                <span class="text-gray-400 text-sm text-center mt-1">de experiencia gastronómica</span>
+                <span class="text-navy font-bold text-xl">{copy.boxHours}</span>
+                <span class="text-gray-400 text-sm text-center mt-1">{copy.boxHoursSub}</span>
               </div>
             </div>
 
-            <!-- Texto -->
             <div>
-              <p class="act-desc mb-4">
-                Nuestro evento comienza con una bienvenida seguida de una introducción al pisco, explorando su historia y variedades. Los participantes aprenderán a preparar un auténtico pisco sour bajo la guía de nuestro experto bartender, con la oportunidad de degustar su propia creación.
-              </p>
-              <p class="act-desc mb-4">
-                Continuaremos con un taller práctico de causa limeña, donde cada uno personalizará y preparará su versión de este plato tradicional. La experiencia culminará con una sesión interactiva de cocina para preparar lomo saltado, aprendiendo técnicas de salteado antes de disfrutar del plato que han cocinado.
-              </p>
-              <p class="act-desc mb-8">
-                El evento concluye con una sesión de preguntas y respuestas, proporcionando una oportunidad para discutir lo aprendido y compartir impresiones sobre la experiencia gastronómica.
-              </p>
+              <p class="act-desc mb-4">{copy.p1}</p>
+              <p class="act-desc mb-4">{copy.p2}</p>
+              <p class="act-desc mb-8">{copy.p3}</p>
 
-              <!-- Info rápida -->
               <div class="grid grid-cols-2 gap-3 mb-8">
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-clock text-amber-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Duración</span>
-                  <span class="text-gray-500 text-xs">2 horas</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-geo-alt text-amber-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Ubicación</span>
-                  <span class="text-gray-500 text-xs">Cusco, Perú</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-people text-amber-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Grupos</span>
-                  <span class="text-gray-500 text-xs">Pequeños y privados</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-translate text-amber-500 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Idioma</span>
-                  <span class="text-gray-500 text-xs">Español / Inglés</span>
-                </div>
+                {copy.info.map((item) => (
+                  <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                    <i class={`bi ${item.icon} text-amber-500 text-lg mb-1 block`}></i>
+                    <span class="text-navy font-bold text-sm block">{item.label}</span>
+                    <span class="text-gray-500 text-xs">{item.val}</span>
+                  </div>
+                ))}
               </div>
 
               <a
-                href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Clásicos de la Gastronomía Peruana')}`}
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.waText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="act-main-cta"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                Reservar experiencia
+                {copy.bookCta}
               </a>
             </div>
           </div>
 
-          <!-- Tarjetas de platos -->
           <div>
-            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-5">Qué se prepara</p>
+            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-5">{copy.whatPrepared}</p>
             <div class="grid sm:grid-cols-3 gap-5">
-              {dishes.map(dish => (
+              {copy.dishes.map(dish => (
                 <div class="dish-card">
                   <div class={`dish-icon ${dish.iconBg} ${dish.iconColor}`}>
                     <i class={`bi ${dish.icon} text-xl`}></i>
@@ -225,9 +393,9 @@ const otherActivities = [
         <!-- Otras actividades -->
         <section>
           <div class="act-divider mb-16"></div>
-          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Otras experiencias</h2>
+          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">{copy.otherTitle}</h2>
           <div class="grid sm:grid-cols-2 gap-5">
-            {otherActivities.map(act => (
+            {copy.other.map(act => (
               <a href={act.href} class="group relative overflow-hidden rounded-2xl h-52 block">
                 <img src={act.img} alt={act.alt} class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -248,26 +416,26 @@ const otherActivities = [
           <img src="/images/Actividades/Platillo_02.webp" alt={imageAlts.grilledMeatDish[lang]} class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" />
           <div class="absolute inset-0 bg-navy/80"></div>
           <div class="relative z-10 text-center py-16 px-6">
-            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">¿Listo para vivir el Perú?</span>
-            <h2 class="cta-banner-title">Diseñamos tu experiencia a medida</h2>
+            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">{copy.ctaKicker}</span>
+            <h2 class="cta-banner-title">{copy.ctaTitle}</h2>
             <p class="cta-banner-sub">
-              Nuestro equipo te asesora sin costo para combinar las actividades culturales y gastronómicas que más te apasionen.
+              {copy.ctaSub}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
               <a
-                href="https://wa.me/51943491959?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20actividades%20culturales%20y%20gastron%C3%B3micas"
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.ctaWaText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                WhatsApp directo
+                {copy.ctaWaBtn}
               </a>
               <a
-                href={`/${lang}/contacto`}
+                href={`/${lang}/contacto/`}
                 class="inline-flex items-center gap-2 bg-gold hover:bg-yellow-400 text-navy font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
-                Consultar ahora
+                {copy.ctaContactBtn}
                 <i class="bi bi-arrow-right"></i>
               </a>
             </div>

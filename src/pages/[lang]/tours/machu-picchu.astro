@@ -25,15 +25,156 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 const allTours = await getCollection('tours');
 const machuTours = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/machupicchu/`)));
 
-// Agrupar por duración (cada grupo hereda el orden ascendente de machuTours)
-const cortos  = machuTours.filter(t => t.data.duration.includes('3 D'));
-const medios  = machuTours.filter(t => t.data.duration.includes('4 D') || t.data.duration.includes('5 D'));
-const largos  = machuTours.filter(t => t.data.duration.includes('6 D') || t.data.duration.includes('7 D'));
+// Agrupar por duración en cualquier idioma ("3 Días", "3 Days", "3 Dias")
+const cortos = machuTours.filter(t => /\b3\s*d/i.test(t.data.duration));
+const medios = machuTours.filter(t => /\b[45]\s*d/i.test(t.data.duration));
+const largos = machuTours.filter(t => /\b[67]\s*d/i.test(t.data.duration));
 
-const introCopy = {
-  es: 'Cada paquete recorre la ciudadela inca a un ritmo distinto: escapadas cortas de 3 días para quienes tienen poco tiempo, itinerarios de 4 a 5 días que suman el Valle Sagrado, Humantay o la Montaña de Colores, y aventuras de 6 a 7 días para combinar varios destinos en un solo viaje. Compara duración, actividades incluidas y elige la experiencia que mejor se ajuste a tu tiempo.',
-  en: 'Each package explores the Inca citadel at a different pace: short 3-day getaways for those with limited time, 4-to-5-day itineraries that add the Sacred Valley, Humantay or Rainbow Mountain, and 6-to-7-day adventures combining several destinations in one trip. Compare duration and included activities, then choose the experience that best fits your time.',
-  pt: 'Cada pacote percorre a cidadela inca em um ritmo diferente: escapadas curtas de 3 dias para quem tem pouco tempo, roteiros de 4 a 5 dias que somam o Vale Sagrado, Humantay ou a Montanha de Cores, e aventuras de 6 a 7 dias para combinar vários destinos em uma só viagem. Compare duração e atividades incluídas, e escolha a experiência que melhor se encaixa no seu tempo.',
+const copy = {
+  es: {
+    wonderTop: 'Maravilla del',
+    wonderBottom: 'Mundo',
+    home: 'Inicio',
+    tours: 'Tours',
+    kicker: 'La Ciudadela Inca',
+    h1Line1: 'Tours a',
+    h1Line2: 'Machu Picchu',
+    heroSub: `${machuTours.length} paquetes disponibles — desde escapadas de 3 días hasta aventuras completas de 7 días por las maravillas del sur del Perú.`,
+    statPackages: 'Paquetes',
+    statDays: 'Días',
+    statAll: 'Todo',
+    statIncluded: 'Incluido',
+    tabAll: 'Todos',
+    tab3: '3 Días',
+    tab45: '4–5 Días',
+    tab67: '6–7 Días',
+    backAllTours: 'Todos los tours',
+    highlights: [
+      { icon: 'bi-train-front', text: 'Tren incluido' },
+      { icon: 'bi-house-heart', text: 'Alojamiento incluido' },
+      { icon: 'bi-person-badge', text: 'Guía bilingüe' },
+      { icon: 'bi-ticket-perforated', text: 'Entradas incluidas' },
+      { icon: 'bi-cup-hot', text: 'Desayunos diarios' },
+    ],
+    secKicker: 'Elige tu experiencia',
+    titles: {
+      todos: 'Todos los Paquetes Machu Picchu',
+      cortos: 'Paquetes de 3 Días a Machu Picchu',
+      medios: 'Paquetes de 4 a 5 Días a Machu Picchu',
+      largos: 'Paquetes de 6 a 7 Días a Machu Picchu',
+    },
+    secSub: 'Incluyen traslados, tren, bus, guía oficial, alojamiento y desayunos.',
+    intro: 'Cada paquete recorre la ciudadela inca a un ritmo distinto: escapadas cortas de 3 días para quienes tienen poco tiempo, itinerarios de 4 a 5 días que suman el Valle Sagrado, Humantay o la Montaña de Colores, y aventuras de 6 a 7 días para combinar varios destinos en un solo viaje. Compara duración, actividades incluidas y elige la experiencia que mejor se ajuste a tu tiempo.',
+    whyKicker: 'Nuestro compromiso',
+    whyTitle: '¿Por qué elegirnos para Machu Picchu?',
+    whyCards: [
+      { icon: 'bi-star', title: 'Operadores Locales', desc: 'Con base en Cusco. Conocemos Machu Picchu mejor que nadie — cada sendero, cada circuito y cada secreto.' },
+      { icon: 'bi-clock-history', title: 'Puntualidad Garantizada', desc: 'Trenes, entradas y buses reservados con anticipación. Sin sorpresas de último minuto.' },
+      { icon: 'bi-translate', title: 'Guías Bilingües', desc: 'Español, inglés y portugués. Historiadores apasionados que hacen cobrar vida la historia inca.' },
+      { icon: 'bi-arrow-repeat', title: 'Itinerario Flexible', desc: 'Adaptamos cada paquete a tus tiempos y preferencias. Tu viaje, a tu ritmo.' },
+    ],
+    ctaKicker: 'Tu sueño más cercano',
+    ctaTitle: 'Reserva Machu Picchu Ahora',
+    ctaSub: 'Las entradas a Machu Picchu tienen cupos limitados por circuito y horario. Asegura tu lugar hoy y vive la experiencia de tu vida.',
+    ctaWa: 'Reservar por WhatsApp',
+    ctaQuote: 'Solicitar cotización',
+  },
+  en: {
+    wonderTop: 'Wonder of the',
+    wonderBottom: 'World',
+    home: 'Home',
+    tours: 'Tours',
+    kicker: 'The Inca Citadel',
+    h1Line1: 'Machu Picchu',
+    h1Line2: 'Tour Packages',
+    heroSub: `${machuTours.length} packages available — from 3-day express getaways to complete 7-day adventures across southern Peru's highlights.`,
+    statPackages: 'Packages',
+    statDays: 'Days',
+    statAll: 'All',
+    statIncluded: 'Inclusive',
+    tabAll: 'All',
+    tab3: '3 Days',
+    tab45: '4–5 Days',
+    tab67: '6–7 Days',
+    backAllTours: 'All Peru tours',
+    highlights: [
+      { icon: 'bi-train-front', text: 'Train tickets included' },
+      { icon: 'bi-house-heart', text: 'Hotels included' },
+      { icon: 'bi-person-badge', text: 'Certified bilingual guide' },
+      { icon: 'bi-ticket-perforated', text: 'Entrance tickets included' },
+      { icon: 'bi-cup-hot', text: 'Daily breakfast' },
+    ],
+    secKicker: 'Choose your experience',
+    titles: {
+      todos: 'All Machu Picchu Tour Packages',
+      cortos: '3-Day Machu Picchu Packages',
+      medios: '4 to 5-Day Machu Picchu Packages',
+      largos: '6 to 7-Day Machu Picchu Packages',
+    },
+    secSub: 'All packages include airport transfers, train, Consettur bus, official guide, hotels, and daily breakfast.',
+    intro: 'Each package explores the Inca citadel at a different pace: short 3-day getaways for travelers with limited time, 4-to-5-day itineraries that add the Sacred Valley, Humantay Lake, or Rainbow Mountain, and 6-to-7-day adventures combining several destinations in one trip. Compare duration and included activities, then choose the experience that best fits your schedule.',
+    whyKicker: 'Our commitment',
+    whyTitle: 'Why travel to Machu Picchu with us?',
+    whyCards: [
+      { icon: 'bi-star', title: 'Local Cusco Operators', desc: 'Based in Cusco. We know Machu Picchu inside out — every circuit, viewpoint, and logistical detail.' },
+      { icon: 'bi-clock-history', title: 'Guaranteed Punctuality', desc: 'Trains, entry circuits, and buses booked well in advance. Zero last-minute surprises.' },
+      { icon: 'bi-translate', title: 'Certified Bilingual Guides', desc: 'English, Spanish, and Portuguese speaking guides who bring Inca history and architecture to life.' },
+      { icon: 'bi-arrow-repeat', title: 'Flexible Itineraries', desc: 'We tailor hotel categories, train classes, and schedules around your pace and preferences.' },
+    ],
+    ctaKicker: 'Closer to your dream trip',
+    ctaTitle: 'Book Your Machu Picchu Tour Today',
+    ctaSub: 'Official Machu Picchu tickets have strict daily caps per circuit and entry time. Lock in your dates early with our local Cusco team.',
+    ctaWa: 'Book via WhatsApp',
+    ctaQuote: 'Request a custom quote',
+  },
+  pt: {
+    wonderTop: 'Maravilha do',
+    wonderBottom: 'Mundo',
+    home: 'Início',
+    tours: 'Passeios',
+    kicker: 'A Cidadela Inca',
+    h1Line1: 'Pacotes para',
+    h1Line2: 'Machu Picchu',
+    heroSub: `${machuTours.length} pacotes disponíveis — de escapadas de 3 dias a aventuras completas de 7 dias pelas maravilhas do sul do Peru.`,
+    statPackages: 'Pacotes',
+    statDays: 'Dias',
+    statAll: 'Tudo',
+    statIncluded: 'Incluído',
+    tabAll: 'Todos',
+    tab3: '3 Dias',
+    tab45: '4–5 Dias',
+    tab67: '6–7 Dias',
+    backAllTours: 'Todos os passeios',
+    highlights: [
+      { icon: 'bi-train-front', text: 'Trem incluído' },
+      { icon: 'bi-house-heart', text: 'Hospedagem incluída' },
+      { icon: 'bi-person-badge', text: 'Guia bilíngue certificado' },
+      { icon: 'bi-ticket-perforated', text: 'Ingressos incluídos' },
+      { icon: 'bi-cup-hot', text: 'Café da manhã diário' },
+    ],
+    secKicker: 'Escolha sua experiência',
+    titles: {
+      todos: 'Todos os Pacotes para Machu Picchu',
+      cortos: 'Pacotes de 3 Dias para Machu Picchu',
+      medios: 'Pacotes de 4 a 5 Dias para Machu Picchu',
+      largos: 'Pacotes de 6 a 7 Dias para Machu Picchu',
+    },
+    secSub: 'Incluem traslados, trem, ônibus, guia oficial, hospedagem e café da manhã.',
+    intro: 'Cada pacote percorre a cidadela inca em um ritmo diferente: escapadas curtas de 3 dias para quem tem pouco tempo, roteiros de 4 a 5 dias que somam o Vale Sagrado, Laguna Humantay ou a Montanha de 7 Cores, e aventuras de 6 a 7 dias para combinar vários destinos em uma só viagem. Compare duração e atividades incluídas e escolha a experiência ideal para o seu roteiro.',
+    whyKicker: 'Nosso compromisso',
+    whyTitle: 'Por que viajar a Machu Picchu conosco?',
+    whyCards: [
+      { icon: 'bi-star', title: 'Operadores Locais em Cusco', desc: 'Com sede em Cusco, conhecemos Machu Picchu como ninguém — cada trilha, circuito e segredo.' },
+      { icon: 'bi-clock-history', title: 'Pontualidade Garantida', desc: 'Trens, ingressos e ônibus reservados com antecedência. Sem imprevistos de última hora.' },
+      { icon: 'bi-translate', title: 'Guias Certificados', desc: 'Atendimento em português, espanhol e inglês com guias apaixonados pela história inca.' },
+      { icon: 'bi-arrow-repeat', title: 'Roteiro Flexível', desc: 'Adaptamos cada pacote ao seu tempo, categoria de hotel e estilo de viagem.' },
+    ],
+    ctaKicker: 'Seu sonho mais perto',
+    ctaTitle: 'Reserve Machu Picchu Agora',
+    ctaSub: 'Os ingressos oficiais para Machu Picchu têm vagas limitadas por circuito e horário. Garanta seu lugar hoje e viva uma experiência inesquecível.',
+    ctaWa: 'Reservar pelo WhatsApp',
+    ctaQuote: 'Solicitar cotação',
+  },
 }[lang];
 
 const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
@@ -87,14 +228,13 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
     />
     <div class="absolute inset-0 bg-black/40"></div>
     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-    <!-- Gradiente lateral izquierdo para mejorar legibilidad -->
     <div class="absolute inset-0 bg-gradient-to-r from-black/50 to-transparent"></div>
 
     <!-- Badge maravilla -->
     <div class="absolute top-8 right-8 hidden md:block hero-fade" style="animation-delay:0.7s">
       <div class="bg-[#c9a84c] text-navy px-4 py-2 text-center">
-        <span class="text-[10px] font-bold uppercase tracking-widest block">Maravilla del</span>
-        <span class="text-sm font-bold uppercase tracking-widest block">Mundo</span>
+        <span class="text-[10px] font-bold uppercase tracking-widest block">{copy.wonderTop}</span>
+        <span class="text-sm font-bold uppercase tracking-widest block">{copy.wonderBottom}</span>
       </div>
     </div>
 
@@ -104,8 +244,8 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
       <div class="mb-5 hero-fade" style="animation-delay:0.1s">
         <Breadcrumb
           items={[
-            { name: lang === 'es' ? 'Inicio' : lang === 'en' ? 'Home' : 'Início', href: `/${lang}` },
-            { name: 'Tours', href: `/${lang}/tours` },
+            { name: copy.home, href: `/${lang}/` },
+            { name: copy.tours, href: `/${lang}/tours/` },
             { name: 'Machu Picchu' },
           ]}
           lang={lang}
@@ -114,30 +254,30 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
       </div>
 
       <span class="script-title text-[#f6d06a] hero-fade" style="animation-delay:0.2s; font-size:1.5rem;">
-        La Ciudadela Inca
+        {copy.kicker}
       </span>
       <h1 class="text-4xl md:text-6xl font-bold text-white mt-2 mb-4 leading-tight hero-fade" style="animation-delay:0.35s">
-        Tours a<br class="hidden md:block" /> Machu Picchu
+        {copy.h1Line1}<br class="hidden md:block" /> {copy.h1Line2}
       </h1>
       <p class="text-white/70 max-w-xl text-sm leading-relaxed hero-fade" style="animation-delay:0.5s">
-        {machuTours.length} paquetes disponibles — desde escapadas de 3 días hasta aventuras completas de 7 días por las maravillas del sur del Perú.
+        {copy.heroSub}
       </p>
 
       <!-- Stats -->
       <div class="flex flex-wrap gap-8 mt-6 hero-fade" style="animation-delay:0.65s">
         <div>
           <span class="text-2xl font-bold text-white">{machuTours.length}</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Paquetes</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statPackages}</span>
         </div>
         <div class="w-px bg-white/20"></div>
         <div>
           <span class="text-2xl font-bold text-white">3–7</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Días</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statDays}</span>
         </div>
         <div class="w-px bg-white/20"></div>
         <div>
-          <span class="text-2xl font-bold text-white">Todo</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Incluido</span>
+          <span class="text-2xl font-bold text-white">{copy.statAll}</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statIncluded}</span>
         </div>
       </div>
     </div>
@@ -150,20 +290,20 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
     <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
       <nav class="flex gap-0 overflow-x-auto">
         <button data-target="todos" class="tab-btn active flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          Todos ({machuTours.length})
+          {copy.tabAll} ({machuTours.length})
         </button>
         <button data-target="cortos" class="tab-btn flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          3 Días ({cortos.length})
+          {copy.tab3} ({cortos.length})
         </button>
         <button data-target="medios" class="tab-btn flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          4–5 Días ({medios.length})
+          {copy.tab45} ({medios.length})
         </button>
         <button data-target="largos" class="tab-btn flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          6–7 Días ({largos.length})
+          {copy.tab67} ({largos.length})
         </button>
       </nav>
-      <a href={`/${lang}/tours`} class="hidden md:flex items-center gap-1 text-xs text-gray-400 hover:text-navy transition-colors flex-shrink-0 ml-4">
-        <i class="bi bi-arrow-left"></i> Todos los tours
+      <a href={`/${lang}/tours/`} class="hidden md:flex items-center gap-1 text-xs text-gray-400 hover:text-navy transition-colors flex-shrink-0 ml-4">
+        <i class="bi bi-arrow-left"></i> {copy.backAllTours}
       </a>
     </div>
   </div>
@@ -174,26 +314,12 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
   <div class="bg-navy text-white">
     <div class="container-pb py-6">
       <div class="flex flex-wrap gap-6 justify-center md:justify-between">
-        <div class="flex items-center gap-2 text-xs">
-          <i class="bi bi-train-front text-[#f6d06a] text-base"></i>
-          <span class="text-white/70">Tren incluido</span>
-        </div>
-        <div class="flex items-center gap-2 text-xs">
-          <i class="bi bi-house-heart text-[#f6d06a] text-base"></i>
-          <span class="text-white/70">Alojamiento incluido</span>
-        </div>
-        <div class="flex items-center gap-2 text-xs">
-          <i class="bi bi-person-badge text-[#f6d06a] text-base"></i>
-          <span class="text-white/70">Guía bilingüe</span>
-        </div>
-        <div class="flex items-center gap-2 text-xs">
-          <i class="bi bi-ticket-perforated text-[#f6d06a] text-base"></i>
-          <span class="text-white/70">Entradas incluidas</span>
-        </div>
-        <div class="flex items-center gap-2 text-xs">
-          <i class="bi bi-cup-hot text-[#f6d06a] text-base"></i>
-          <span class="text-white/70">Desayunos diarios</span>
-        </div>
+        {copy.highlights.map((h) => (
+          <div class="flex items-center gap-2 text-xs">
+            <i class={`bi ${h.icon} text-[#f6d06a] text-base`}></i>
+            <span class="text-white/70">{h.text}</span>
+          </div>
+        ))}
       </div>
     </div>
   </div>
@@ -208,13 +334,13 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
       <div class="flex items-start gap-4 mb-10">
         <div class="w-1 bg-gradient-to-b from-[#c9a84c] to-[#f6d06a] self-stretch flex-shrink-0 rounded-full" style="min-height:60px"></div>
         <div>
-          <span class="script-title block mb-1">Elige tu experiencia</span>
-          <h2 class="text-2xl md:text-3xl font-bold text-navy" id="section-title">Todos los Paquetes Machu Picchu</h2>
-          <p class="text-gray-500 text-sm mt-1">Incluyen traslados, tren, bus, guía, alojamiento y desayunos.</p>
+          <span class="script-title block mb-1">{copy.secKicker}</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-navy" id="section-title" data-titles={JSON.stringify(copy.titles)}>{copy.titles.todos}</h2>
+          <p class="text-gray-500 text-sm mt-1">{copy.secSub}</p>
         </div>
       </div>
 
-      <p class="mp-intro">{introCopy}</p>
+      <p class="mp-intro">{copy.intro}</p>
 
       <!-- Todos -->
       <div id="grid-todos" class="tour-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -226,7 +352,8 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Machu Picchu"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -241,7 +368,8 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Machu Picchu"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -256,7 +384,8 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Machu Picchu"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -271,7 +400,8 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Machu Picchu"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -285,35 +415,17 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
   <section class="py-16 bg-[#f8f4ed]">
     <div class="container-pb">
       <div class="text-center mb-10">
-        <span class="script-title block mb-1">Nuestro compromiso</span>
-        <h2 class="text-2xl md:text-3xl font-bold text-navy">¿Por qué elegirnos para Machu Picchu?</h2>
+        <span class="script-title block mb-1">{copy.whyKicker}</span>
+        <h2 class="text-2xl md:text-3xl font-bold text-navy">{copy.whyTitle}</h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-        <div class="bg-white p-6 border-t-2 border-[#c9a84c]">
-          <i class="bi bi-star text-[#c9a84c] text-2xl mb-3 block"></i>
-          <h3 class="font-bold text-navy text-sm mb-2">Operadores Locales</h3>
-          <p class="text-gray-500 text-xs leading-relaxed">Con base en Cusco. Conocemos Machu Picchu mejor que nadie — cada sendero, cada secreto.</p>
-        </div>
-
-        <div class="bg-white p-6 border-t-2 border-[#c9a84c]">
-          <i class="bi bi-clock-history text-[#c9a84c] text-2xl mb-3 block"></i>
-          <h3 class="font-bold text-navy text-sm mb-2">Puntualidad Garantizada</h3>
-          <p class="text-gray-500 text-xs leading-relaxed">Trenes y buses reservados con anticipación. Sin sorpresas de último minuto.</p>
-        </div>
-
-        <div class="bg-white p-6 border-t-2 border-[#c9a84c]">
-          <i class="bi bi-translate text-[#c9a84c] text-2xl mb-3 block"></i>
-          <h3 class="font-bold text-navy text-sm mb-2">Guías Bilingües</h3>
-          <p class="text-gray-500 text-xs leading-relaxed">Español e inglés. Historiadores apasionados que hacen cobrar vida la historia inca.</p>
-        </div>
-
-        <div class="bg-white p-6 border-t-2 border-[#c9a84c]">
-          <i class="bi bi-arrow-repeat text-[#c9a84c] text-2xl mb-3 block"></i>
-          <h3 class="font-bold text-navy text-sm mb-2">Itinerario Flexible</h3>
-          <p class="text-gray-500 text-xs leading-relaxed">Adaptamos cada paquete a tus tiempos y preferencias. Tu viaje, a tu ritmo.</p>
-        </div>
-
+        {copy.whyCards.map((card) => (
+          <div class="bg-white p-6 border-t-2 border-[#c9a84c]">
+            <i class={`bi ${card.icon} text-[#c9a84c] text-2xl mb-3 block`}></i>
+            <h3 class="font-bold text-navy text-sm mb-2">{card.title}</h3>
+            <p class="text-gray-500 text-xs leading-relaxed">{card.desc}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
@@ -338,25 +450,26 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
       <div class="absolute inset-0 bg-navy/85"></div>
     </div>
     <div class="relative container-pb text-center">
-      <span class="script-title text-[#f6d06a] text-xl block mb-3">Tu sueño más cercano</span>
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Reserva Machu Picchu Ahora</h2>
+      <span class="script-title text-[#f6d06a] text-xl block mb-3">{copy.ctaKicker}</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">{copy.ctaTitle}</h2>
       <p class="text-white/60 max-w-xl mx-auto text-sm leading-relaxed mb-8">
-        Las entradas a Machu Picchu tienen cupos limitados. Asegura tu lugar hoy y vive la experiencia de tu vida.
+        {copy.ctaSub}
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a
           href="https://wa.me/51943491959"
           target="_blank"
+          rel="noopener noreferrer"
           class="inline-flex items-center gap-2 bg-[#25D366] text-white text-xs font-bold uppercase tracking-widest px-8 py-4 hover:bg-[#1db954] transition-colors"
         >
           <i class="bi bi-whatsapp text-base"></i>
-          Reservar por WhatsApp
+          {copy.ctaWa}
         </a>
         <a
-          href={`/${lang}/contacto`}
+          href={`/${lang}/contacto/`}
           class="inline-flex items-center gap-2 border border-[#c9a84c] text-[#c9a84c] text-xs font-bold uppercase tracking-widest px-8 py-4 hover:bg-[#c9a84c] hover:text-navy transition-all"
         >
-          Solicitar cotización
+          {copy.ctaQuote}
         </a>
       </div>
     </div>
@@ -401,20 +514,16 @@ const ogImage = '/images/Machupicchu/FT 8.webp';
 <script>
   const tabs = document.querySelectorAll<HTMLButtonElement>('.tab-btn');
   const sectionTitle = document.getElementById('section-title');
-
-  const titles: Record<string, string> = {
-    todos:  'Todos los Paquetes Machu Picchu',
-    cortos: 'Paquetes de 3 Días',
-    medios: 'Paquetes de 4 a 5 Días',
-    largos: 'Paquetes de 6 a 7 Días',
-  };
+  const titles: Record<string, string> = sectionTitle?.dataset.titles
+    ? JSON.parse(sectionTitle.dataset.titles)
+    : {};
 
   function activate(target: string) {
     tabs.forEach(t => t.classList.toggle('active', t.dataset.target === target));
     document.querySelectorAll<HTMLElement>('[id^="grid-"]').forEach(el => {
       el.classList.toggle('hidden', el.id !== `grid-${target}`);
     });
-    if (sectionTitle) sectionTitle.textContent = titles[target] ?? '';
+    if (sectionTitle && titles[target]) sectionTitle.textContent = titles[target];
   }
 
   tabs.forEach(tab => tab.addEventListener('click', () => activate(tab.dataset.target!)));

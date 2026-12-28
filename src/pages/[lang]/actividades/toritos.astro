@@ -14,20 +14,6 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
-const experience = [
-  'Conocer la historia y el significado del Torito de Pucará',
-  'Aprender técnicas básicas de pintura artesanal',
-  'Decorar tu propio torito con colores y diseños personalizados',
-  'Llevarte una pieza creada por ti como recuerdo especial',
-];
-
-const symbols = [
-  { label: 'Protección', desc: 'del hogar',             icon: 'bi-shield-check' },
-  { label: 'Prosperidad', desc: 'y abundancia',         icon: 'bi-stars'        },
-  { label: 'Fertilidad',  desc: 'y crecimiento',        icon: 'bi-flower1'      },
-  { label: 'Conexión',    desc: 'con la cultura andina', icon: 'bi-heart'        },
-];
-
 const gallery = [
   { src: '/images/Actividades/Toritos_01.webp', alt: imageAlts.toritos01[lang] },
   { src: '/images/Actividades/Toritos_02.webp', alt: imageAlts.toritos02[lang] },
@@ -38,26 +24,203 @@ const gallery = [
   { src: '/images/Actividades/Toritos_07.webp', alt: imageAlts.toritos07[lang] },
 ];
 
-const otherActivities = [
-  {
-    name: 'Clásicos de la Gastronomía Peruana',
-    desc: 'Taller gastronómico · 2 horas · Cusco',
-    img: '/images/Actividades/Platillo_01.webp',
-    alt: imageAlts.andeanPlate[lang],
-    href: `/${lang}/actividades/gastronomia`,
-    icon: 'bi-stars',
-    color: 'bg-amber-500',
+const copy = {
+  es: {
+    badge: 'Arte & Cultura Andina',
+    h1Start: 'Pintado de',
+    h1Gold: 'Toritos de Pucará',
+    heroSub: 'Sumérgete en el arte andino peruano y pinta tu propio Torito de Pucará en Cusco. Una experiencia creativa que conecta con las tradiciones del altiplano peruano.',
+    statHours: 'Horas',
+    statArtTop: 'Arte',
+    statArtSub: 'Andino',
+    statLoc: 'Ubicación',
+    home: 'Inicio',
+    activities: 'Actividades',
+    current: 'Toritos de Pucará',
+    secTitle: 'Pintado de Toritos de Pucará',
+    secSub: 'Arte & Cultura andina · 1.5–2 horas · Cusco',
+    intro: 'El Torito de Pucará es una de las expresiones más representativas del arte andino peruano. Elaborado en cerámica y decorado a mano, simboliza protección, prosperidad, fertilidad y buena fortuna para los hogares. Esta emblemática artesanía tiene sus raíces en las tradiciones del altiplano peruano y se convirtió en un símbolo cultural reconocido en todo el país.',
+    yourExp: 'Tu experiencia',
+    experience: [
+      'Conocer la historia y el significado del Torito de Pucará',
+      'Aprender técnicas tradicionales de pintura artesanal',
+      'Decorar tu propio torito con colores y diseños personalizados',
+      'Llevarte una pieza creada por ti como recuerdo especial',
+    ],
+    whatRepresents: '¿Qué representa?',
+    symbols: [
+      { label: 'Protección', desc: 'del hogar', icon: 'bi-shield-check' },
+      { label: 'Prosperidad', desc: 'y abundancia', icon: 'bi-stars' },
+      { label: 'Fertilidad', desc: 'y crecimiento', icon: 'bi-flower1' },
+      { label: 'Conexión', desc: 'con la cultura andina', icon: 'bi-heart' },
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duración', val: '1.5 a 2 horas' },
+      { icon: 'bi-geo-alt', label: 'Ubicación', val: 'Cusco, Perú' },
+      { icon: 'bi-gift', label: 'Recuerdo', val: 'Te lo llevas pintado' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequeños y privados' },
+    ],
+    bookCta: 'Reservar experiencia',
+    waText: 'Hola, me interesa la actividad: Pintado de Toritos de Pucará',
+    otherTitle: 'Otras experiencias',
+    other: [
+      {
+        name: 'Clásicos de la Gastronomía Peruana',
+        desc: 'Taller gastronómico · 2 horas · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Coctelería artesanal · 2–3 horas · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-yellow-400',
+      },
+    ],
+    ctaKicker: '¿Listo para vivir el Perú?',
+    ctaTitle: 'Diseñamos tu experiencia a medida',
+    ctaSub: 'Nuestro equipo te asesora sin costo para combinar las actividades culturales y artísticas que más te apasionen.',
+    ctaWaText: 'Hola, quiero información sobre el taller de Toritos de Pucará',
+    ctaWaBtn: 'WhatsApp directo',
+    ctaContactBtn: 'Consultar ahora',
   },
-  {
-    name: 'Making Sour + Pisco Tasting',
-    desc: 'Coctelería artesanal · 2–3 horas · Cusco',
-    img: '/images/Actividades/Pisco.webp',
-    alt: imageAlts.piscoSour[lang],
-    href: `/${lang}/actividades/pisco`,
-    icon: 'bi-cup-straw',
-    color: 'bg-yellow-400',
+  en: {
+    badge: 'Andean Art & Craft Workshop',
+    h1Start: 'Torito de Pucará',
+    h1Gold: 'Ceramic Painting',
+    heroSub: 'Immerse yourself in Peruvian Andean folk art and hand-paint your own ceramic Torito de Pucará in Cusco — a meaningful keepsake rooted in highland tradition.',
+    statHours: 'Hours',
+    statArtTop: 'Andean',
+    statArtSub: 'Folk Art',
+    statLoc: 'Location',
+    home: 'Home',
+    activities: 'Cultural Workshops',
+    current: 'Toritos de Pucará',
+    secTitle: 'Torito de Pucará Ceramic Painting Workshop',
+    secSub: 'Andean art & culture · 1.5–2 hours · Cusco',
+    intro: 'The Torito de Pucará is one of Peru’s most cherished expressions of Andean ceramic art. Hand-molded in clay and traditionally placed in pairs atop Andean rooftops, it symbolizes protection, prosperity, fertility, and good fortune for the family home.',
+    yourExp: 'Your workshop experience',
+    experience: [
+      'Discover the highland origins and rooftop meaning of the Torito de Pucará',
+      'Learn traditional Andean brushwork and colour symbolism from local artisans',
+      'Decorate your own ceramic bull with traditional Andean patterns or custom colours',
+      'Take home your hand-painted piece carefully wrapped for your luggage',
+    ],
+    whatRepresents: 'What does it symbolize?',
+    symbols: [
+      { label: 'Protection', desc: 'for the household', icon: 'bi-shield-check' },
+      { label: 'Prosperity', desc: '& abundance', icon: 'bi-stars' },
+      { label: 'Fertility', desc: '& new beginnings', icon: 'bi-flower1' },
+      { label: 'Connection', desc: 'with Andean culture', icon: 'bi-heart' },
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duration', val: '1.5 to 2 hours' },
+      { icon: 'bi-geo-alt', label: 'Location', val: 'Cusco, Peru' },
+      { icon: 'bi-gift', label: 'Keepsake', val: 'Yours to take home' },
+      { icon: 'bi-people', label: 'Group size', val: 'Small & family-friendly' },
+    ],
+    bookCta: 'Book art workshop',
+    waText: 'Hi Peru Beyond, I am interested in the Torito de Pucará Painting Workshop in Cusco',
+    otherTitle: 'More cultural workshops in Cusco',
+    other: [
+      {
+        name: 'Peruvian Gastronomy Classics',
+        desc: 'Hands-on cooking class · 2 hours · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Craft mixology · 2–3 hours · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-yellow-400',
+      },
+    ],
+    ctaKicker: 'Looking for a family-friendly activity in Cusco?',
+    ctaTitle: 'Create your own Andean keepsake',
+    ctaSub: 'Ideal for couples, families with kids, and art lovers spending a relaxed afternoon in Cusco.',
+    ctaWaText: 'Hi Peru Beyond, I would like information about the Torito de Pucará workshop in Cusco',
+    ctaWaBtn: 'Chat on WhatsApp',
+    ctaContactBtn: 'Inquire now',
   },
-];
+  pt: {
+    badge: 'Arte & Cultura Andina',
+    h1Start: 'Pintura de',
+    h1Gold: 'Toritos de Pucará',
+    heroSub: 'Mergulhe na arte popular andina e pinte seu próprio Torito de Pucará em Cusco. Uma oficina criativa que conecta você às tradições do altiplano peruano.',
+    statHours: 'Horas',
+    statArtTop: 'Arte',
+    statArtSub: 'Andina',
+    statLoc: 'Localização',
+    home: 'Início',
+    activities: 'Atividades',
+    current: 'Toritos de Pucará',
+    secTitle: 'Oficina de Pintura de Toritos de Pucará',
+    secSub: 'Arte & Cultura andina · 1,5–2 horas · Cusco',
+    intro: 'O Torito de Pucará é uma das expressões mais autênticas da cerâmica andina peruana. Moldado artesanalmente e colocado tradicionalmente nos telhados das casas andinas, simboliza proteção, prosperidade, fertilidade e boa sorte para a família.',
+    yourExp: 'Sua experiência',
+    experience: [
+      'Conhecer a origem histórica e o simbolismo do Torito de Pucará',
+      'Aprender técnicas tradicionais de pintura artesanal e significado das cores',
+      'Decorar seu próprio torito de cerâmica com cores e desenhos personalizados',
+      'Levar para casa sua peça embalada com segurança como lembrança de Cusco',
+    ],
+    whatRepresents: 'O que representa?',
+    symbols: [
+      { label: 'Proteção', desc: 'para o lar', icon: 'bi-shield-check' },
+      { label: 'Prosperidade', desc: 'e abundância', icon: 'bi-stars' },
+      { label: 'Fertilidade', desc: 'e crescimento', icon: 'bi-flower1' },
+      { label: 'Conexão', desc: 'com a cultura andina', icon: 'bi-heart' },
+    ],
+    info: [
+      { icon: 'bi-clock', label: 'Duração', val: '1,5 a 2 horas' },
+      { icon: 'bi-geo-alt', label: 'Localização', val: 'Cusco, Peru' },
+      { icon: 'bi-gift', label: 'Lembrança', val: 'Você leva o seu pintado' },
+      { icon: 'bi-people', label: 'Grupos', val: 'Pequenos e familiares' },
+    ],
+    bookCta: 'Reservar experiência',
+    waText: 'Olá Peru Beyond, tenho interesse na oficina de Pintura de Toritos de Pucará em Cusco',
+    otherTitle: 'Outras experiências em Cusco',
+    other: [
+      {
+        name: 'Clássicos da Gastronomia Peruana',
+        desc: 'Oficina gastronômica · 2 horas · Cusco',
+        img: '/images/Actividades/Platillo_01.webp',
+        alt: imageAlts.andeanPlate[lang],
+        href: `/${lang}/actividades/gastronomia/`,
+        icon: 'bi-stars',
+        color: 'bg-amber-500',
+      },
+      {
+        name: 'Making Sour + Pisco Tasting',
+        desc: 'Coquetelaria artesanal · 2–3 horas · Cusco',
+        img: '/images/Actividades/Pisco.webp',
+        alt: imageAlts.piscoSour[lang],
+        href: `/${lang}/actividades/pisco/`,
+        icon: 'bi-cup-straw',
+        color: 'bg-yellow-400',
+      },
+    ],
+    ctaKicker: 'Pronto para viver o Peru?',
+    ctaTitle: 'Montamos sua experiência sob medida',
+    ctaSub: 'Uma oficina perfeita para casais, famílias com crianças e amantes da cultura andina em Cusco.',
+    ctaWaText: 'Olá Peru Beyond, gostaria de informações sobre a oficina de Toritos de Pucará em Cusco',
+    ctaWaBtn: 'WhatsApp direto',
+    ctaContactBtn: 'Consultar agora',
+  },
+}[lang];
 ---
 
 <Layout
@@ -75,45 +238,45 @@ const otherActivities = [
       <div class="hero-overlay"></div>
       <div class="relative z-10 max-w-3xl">
         <span class="inline-block text-[11px] font-bold tracking-[0.2em] uppercase text-gold mb-4 bg-gold/10 border border-gold/30 px-4 py-1.5 rounded-full">
-          Arte & Cultura Andina
+          {copy.badge}
         </span>
         <h1 class="act-hero-title">
-          Pintado de <span class="text-gold">Toritos de Pucará</span>
+          {copy.h1Start} <span class="text-gold">{copy.h1Gold}</span>
         </h1>
         <p class="act-hero-sub">
-          Sumérgete en el arte andino peruano y pinta tu propio Torito de Pucará. Una experiencia creativa que conecta con las tradiciones del altiplano peruano.
+          {copy.heroSub}
         </p>
 
         <!-- Stats -->
         <div class="flex items-center justify-center gap-8 mt-8">
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">1.5</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Horas</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statHours}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
-            <span class="text-gold text-3xl font-black block leading-none">Arte</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Andino</span>
+            <span class="text-gold text-3xl font-black block leading-none">{copy.statArtTop}</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statArtSub}</span>
           </div>
           <div class="w-px h-10 bg-white/20"></div>
           <div class="text-center">
             <span class="text-gold text-3xl font-black block leading-none">Cusco</span>
-            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">Ubicación</span>
+            <span class="text-white/55 text-xs uppercase tracking-wider mt-1 block">{copy.statLoc}</span>
           </div>
         </div>
 
         <!-- Breadcrumb -->
         <nav class="flex items-center justify-center gap-2 text-xs text-white/40 mt-8">
-          <a href={`/${lang}`} class="hover:text-white transition-colors flex items-center gap-1">
+          <a href={`/${lang}/`} class="hover:text-white transition-colors flex items-center gap-1">
             <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 20 20">
               <path d="M10.707 2.293a1 1 0 0 0-1.414 0l-7 7A1 1 0 0 0 3 11h1v6a1 1 0 0 0 1 1h4v-4h2v4h4a1 1 0 0 0 1-1v-6h1a1 1 0 0 0 .707-1.707l-7-7z"/>
             </svg>
-            Inicio
+            {copy.home}
           </a>
           <span class="text-white/20">›</span>
-          <a href={`/${lang}/actividades`} class="hover:text-white transition-colors">Actividades</a>
+          <a href={`/${lang}/actividades/`} class="hover:text-white transition-colors">{copy.activities}</a>
           <span class="text-white/20">›</span>
-          <span class="text-white/70">Toritos de Pucará</span>
+          <span class="text-white/70">{copy.current}</span>
         </nav>
       </div>
     </section>
@@ -122,26 +285,23 @@ const otherActivities = [
     <div class="act-content-bg">
       <div class="max-w-6xl mx-auto px-4 md:px-8 py-16 space-y-20">
 
-        <!-- Introducción -->
         <section>
           <div class="flex items-center gap-4 mb-10">
             <div class="w-12 h-12 rounded-2xl bg-red-500 flex items-center justify-center shadow-lg flex-shrink-0">
               <i class="bi bi-palette text-white text-xl"></i>
             </div>
             <div>
-              <h2 class="act-section-title">Pintado de Toritos de Pucará</h2>
-              <p class="act-section-sub">Arte & Cultura andina · 1.5–2 horas · Cusco</p>
+              <h2 class="act-section-title">{copy.secTitle}</h2>
+              <p class="act-section-sub">{copy.secSub}</p>
             </div>
           </div>
 
           <p class="act-desc max-w-3xl mb-10">
-            El Torito de Pucará es una de las expresiones más representativas del arte andino peruano. Elaborado en cerámica y decorado a mano, simboliza protección, prosperidad, fertilidad y buena fortuna para los hogares. Esta emblemática artesanía tiene sus raíces en las tradiciones del altiplano peruano y, con el paso del tiempo, se convirtió en un símbolo cultural reconocido en todo el país.
+            {copy.intro}
           </p>
 
-          <!-- Galería + Contenido -->
           <div class="grid lg:grid-cols-2 gap-12 items-start">
 
-            <!-- Galería -->
             <div class="grid grid-cols-2 gap-2">
               <img src={gallery[0].src} alt={gallery[0].alt} class="act-img col-span-2 h-64 object-cover rounded-xl" loading="lazy" />
               {gallery.slice(1).map(img => (
@@ -149,13 +309,10 @@ const otherActivities = [
               ))}
             </div>
 
-            <!-- Contenido -->
             <div>
-
-              <!-- Tu experiencia -->
-              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Tu experiencia</p>
+              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">{copy.yourExp}</p>
               <ul class="space-y-3 mb-8">
-                {experience.map(item => (
+                {copy.experience.map(item => (
                   <li class="flex items-start gap-3">
                     <span class="flex-shrink-0 w-5 h-5 rounded-full bg-red-100 flex items-center justify-center mt-0.5">
                       <i class="bi bi-check text-red-500 text-xs font-bold"></i>
@@ -165,10 +322,9 @@ const otherActivities = [
                 ))}
               </ul>
 
-              <!-- ¿Qué representa? -->
-              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">¿Qué representa?</p>
+              <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">{copy.whatRepresents}</p>
               <div class="grid grid-cols-2 gap-3 mb-8">
-                {symbols.map(sym => (
+                {copy.symbols.map(sym => (
                   <div class="symbol-card">
                     <i class={`bi ${sym.icon} text-red-500 text-2xl mb-1`}></i>
                     <span class="font-bold text-navy text-sm">{sym.label}</span>
@@ -177,38 +333,24 @@ const otherActivities = [
                 ))}
               </div>
 
-              <!-- Info rápida -->
               <div class="grid grid-cols-2 gap-3 mb-8">
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-clock text-red-400 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Duración</span>
-                  <span class="text-gray-500 text-xs">1.5 a 2 horas</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-geo-alt text-red-400 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Ubicación</span>
-                  <span class="text-gray-500 text-xs">Cusco, Perú</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-gift text-red-400 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Recuerdo</span>
-                  <span class="text-gray-500 text-xs">Te lo llevas pintado</span>
-                </div>
-                <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
-                  <i class="bi bi-people text-red-400 text-lg mb-1 block"></i>
-                  <span class="text-navy font-bold text-sm block">Grupos</span>
-                  <span class="text-gray-500 text-xs">Pequeños y privados</span>
-                </div>
+                {copy.info.map((item) => (
+                  <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                    <i class={`bi ${item.icon} text-red-400 text-lg mb-1 block`}></i>
+                    <span class="text-navy font-bold text-sm block">{item.label}</span>
+                    <span class="text-gray-500 text-xs">{item.val}</span>
+                  </div>
+                ))}
               </div>
 
               <a
-                href={`https://wa.me/51943491959?text=${encodeURIComponent('Hola, me interesa la actividad: Pintado de Toritos de Pucará')}`}
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.waText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="act-main-cta"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                Reservar experiencia
+                {copy.bookCta}
               </a>
             </div>
           </div>
@@ -217,9 +359,9 @@ const otherActivities = [
         <!-- Otras actividades -->
         <section>
           <div class="act-divider mb-14"></div>
-          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">Otras experiencias</h2>
+          <h2 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-6">{copy.otherTitle}</h2>
           <div class="grid sm:grid-cols-2 gap-5">
-            {otherActivities.map(act => (
+            {copy.other.map(act => (
               <a href={act.href} class="group relative overflow-hidden rounded-2xl h-52 block">
                 <img src={act.img} alt={act.alt} class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
@@ -240,26 +382,26 @@ const otherActivities = [
           <img src="/images/Actividades/Toritos_01.webp" alt={imageAlts.toritos01[lang]} class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" />
           <div class="absolute inset-0 bg-navy/80"></div>
           <div class="relative z-10 text-center py-16 px-6">
-            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">¿Listo para vivir el Perú?</span>
-            <h2 class="cta-banner-title">Diseñamos tu experiencia a medida</h2>
+            <span class="text-gold text-xs font-bold uppercase tracking-widest block mb-3">{copy.ctaKicker}</span>
+            <h2 class="cta-banner-title">{copy.ctaTitle}</h2>
             <p class="cta-banner-sub">
-              Nuestro equipo te asesora sin costo para combinar las actividades culturales y artísticas que más te apasionen.
+              {copy.ctaSub}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-4 mt-8">
               <a
-                href="https://wa.me/51943491959?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20taller%20de%20Toritos%20de%20Pucar%C3%A1"
+                href={`https://wa.me/51943491959?text=${encodeURIComponent(copy.ctaWaText)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
                 <i class="bi bi-whatsapp text-base"></i>
-                WhatsApp directo
+                {copy.ctaWaBtn}
               </a>
               <a
-                href={`/${lang}/contacto`}
+                href={`/${lang}/contacto/`}
                 class="inline-flex items-center gap-2 bg-gold hover:bg-yellow-400 text-navy font-bold text-sm px-6 py-3 rounded-full transition-all shadow-lg hover:-translate-y-0.5"
               >
-                Consultar ahora
+                {copy.ctaContactBtn}
                 <i class="bi bi-arrow-right"></i>
               </a>
             </div>

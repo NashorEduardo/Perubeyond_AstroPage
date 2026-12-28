@@ -1,12 +1,9 @@
 ---
-const features = [
-  { key: 'why.f1', icon: 'bi-compass',      num: '01', title: 'Guías Locales Certificados',  desc: 'Nacidos en estas tierras, conocen cada sendero, historia y secreto que los libros nunca cuentan.' },
-  { key: 'why.f2', icon: 'bi-person-check',  num: '02', title: 'Experiencias Personalizadas', desc: 'Cada itinerario nace de una conversación contigo: tus tiempos, tus pasiones, tu forma de viajar.' },
-  { key: 'why.f3', icon: 'bi-leaf',          num: '03', title: 'Turismo Responsable',         desc: 'Preservamos la cultura local, apoyamos comunidades y cuidamos cada ecosistema que visitamos.' },
-  { key: 'why.f4', icon: 'bi-headset',       num: '04', title: 'Soporte en Español 24/7',     desc: 'Un equipo real disponible por WhatsApp desde tu primera consulta hasta tu regreso a casa.' },
-  { key: 'why.f5', icon: 'bi-people',        num: '05', title: 'Grupos Reducidos',            desc: 'Máxima atención, mínima masificación. Cada experiencia es íntima, auténtica y completamente tuya.' },
-  { key: 'why.f6', icon: 'bi-shield-check',  num: '06', title: 'Seguridad y Confianza',       desc: 'Operamos con licencias oficiales y respaldados por las principales instituciones turísticas del Perú.' },
-];
+import { ui } from '../i18n/ui';
+
+const pathLang = Astro.url.pathname.split('/')[1];
+const lang = (['es', 'en', 'pt'].includes(pathLang) ? pathLang : 'es') as 'es' | 'en' | 'pt';
+const t = ui[lang] ?? ui.es;
 ---
 
 <section id="por-que-nosotros" class="why-section">
@@ -16,16 +13,15 @@ const features = [
     <div class="container-pb">
       <div class="header-inner">
         <div class="header-text">
-          <span class="script-title" style="color:#c9a84c;" data-i18n="why.badge">PerúBeyond</span>
-          <h2 class="why-title" data-i18n="why.title">¿Por qué elegirnos como tu operador turístico en Perú?</h2>
+          <span class="script-title" style="color:#c9a84c;" data-i18n="why.badge">{t['why.badge']}</span>
+          <h2 class="why-title" data-i18n="why.title">{t['why.title']}</h2>
           <p class="why-subtitle" data-i18n="why.subtitle">
-            Más de una década creando viajes únicos con la calidez, el conocimiento
-            y la pasión de quienes nacieron amando estas tierras.
+            {t['why.subtitle']}
           </p>
         </div>
         <div class="header-badge">
           <span class="badge-num">+1200</span>
-          <span class="badge-label" data-i18n="why.badge_label">Viajeros felices</span>
+          <span class="badge-label" data-i18n="why.badge_label">{t['why.badge_label']}</span>
           <div class="badge-stars">
             {[...Array(5)].map(() => <i class="bi bi-star-fill"></i>)}
           </div>

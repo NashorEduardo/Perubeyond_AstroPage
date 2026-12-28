@@ -25,15 +25,126 @@ const allTours = await getCollection('tours');
 const cuscoTours = allTours.filter(t => t.id.startsWith(`${lang}/cusco/`));
 
 // Categorías para filtrar
-const aventura  = cuscoTours.filter(t =>
-  ['trekking-montana-7-colores','trekking-palcoyo','trekking-laguna-humantay-full-day','trekking-7-lagunas-ausangate'].some(s => t.id.includes(s))
+const aventura = cuscoTours.filter(t =>
+  ['trekking-montana-7-colores', 'trekking-palcoyo', 'trekking-laguna-humantay-full-day', 'trekking-7-lagunas-ausangate'].some(s => t.id.includes(s))
 );
-const cultura   = cuscoTours.filter(t =>
-  ['city-tour','valle-sagrado','valle-sur','maras','super-valle'].some(s => t.id.includes(s))
+const cultura = cuscoTours.filter(t =>
+  ['city-tour', 'valle-sagrado', 'valle-sur', 'maras', 'super-valle'].some(s => t.id.includes(s))
 );
-const naturaleza = cuscoTours.filter(t =>
-  ['machu-picchu-full-day'].some(s => t.id.includes(s))
-);
+
+const copy = {
+  es: {
+    altBadge: 'Cusco, Perú · 3,400 msnm',
+    home: 'Inicio',
+    tours: 'Tours',
+    kicker: 'Ciudad Imperial de los Incas',
+    h1: 'Tours en Cusco',
+    heroSub: `${cuscoTours.length} experiencias disponibles — desde el corazón de la ciudad imperial hasta las cumbres más espectaculares de los Andes.`,
+    statTours: 'Tours',
+    statDaily: 'Diario',
+    statDepartures: 'Salidas',
+    statSupport: 'Soporte',
+    tabAll: 'Todos',
+    tabAdventure: 'Trekking & Aventura',
+    tabCulture: 'Cultura & Valle Sagrado',
+    backAllTours: 'Todos los tours',
+    srH2: 'Todos los Tours en Cusco',
+    trust: [
+      {
+        icon: 'bi-shield-check',
+        title: 'Guías Certificados',
+        desc: 'Todos nuestros guías están certificados oficialmente por el Ministerio de Comercio Exterior y Turismo del Perú (MINCETUR).',
+      },
+      {
+        icon: 'bi-calendar-check',
+        title: 'Salidas Diarias',
+        desc: 'Operamos los 365 días del año en Cusco y el Valle Sagrado. Elige la fecha que mejor se adapte a tu itinerario.',
+      },
+      {
+        icon: 'bi-chat-dots',
+        title: 'Atención Personalizada',
+        desc: 'Un asesor local dedicado en Cusco para resolver tus dudas antes, durante y después de tu viaje.',
+      },
+    ],
+    ctaKicker: '¿Listo para la aventura?',
+    ctaTitle: 'Reserva tu tour en Cusco hoy',
+    ctaQuote: 'Cotizar',
+  },
+  en: {
+    altBadge: 'Cusco, Peru · 3,400 m (11,150 ft)',
+    home: 'Home',
+    tours: 'Tours',
+    kicker: 'Imperial City of the Incas',
+    h1: 'Cusco Day Tours & Treks',
+    heroSub: `${cuscoTours.length} authentic experiences — from Cusco's historic Inca temples and the Sacred Valley to high-altitude Andean treks.`,
+    statTours: 'Tours',
+    statDaily: 'Daily',
+    statDepartures: 'Departures',
+    statSupport: 'Support',
+    tabAll: 'All',
+    tabAdventure: 'Trekking & Adventure',
+    tabCulture: 'Culture & Sacred Valley',
+    backAllTours: 'All Peru tours',
+    srH2: 'All Cusco Day Tours and Excursions',
+    trust: [
+      {
+        icon: 'bi-shield-check',
+        title: 'MINCETUR-Certified Guides',
+        desc: 'Every tour is led by licensed local Cusco guides certified by Peru’s Ministry of Foreign Trade and Tourism.',
+      },
+      {
+        icon: 'bi-calendar-check',
+        title: 'Daily Departures Year-Round',
+        desc: 'We operate 365 days a year across Cusco, Rainbow Mountain, Humantay Lake, and the Sacred Valley.',
+      },
+      {
+        icon: 'bi-chat-dots',
+        title: '24/7 Local Assistance',
+        desc: 'Direct WhatsApp support from our Cusco operations team before, during, and after every excursion.',
+      },
+    ],
+    ctaKicker: 'Ready for your Andean adventure?',
+    ctaTitle: 'Book your Cusco tour today',
+    ctaQuote: 'Get a Quote',
+  },
+  pt: {
+    altBadge: 'Cusco, Peru · 3.400 m',
+    home: 'Início',
+    tours: 'Passeios',
+    kicker: 'Cidade Imperial dos Incas',
+    h1: 'Passeios em Cusco',
+    heroSub: `${cuscoTours.length} experiências disponíveis — do centro histórico da cidade imperial às montanhas e lagoas mais espetaculares dos Andes.`,
+    statTours: 'Passeios',
+    statDaily: 'Diárias',
+    statDepartures: 'Saídas',
+    statSupport: 'Suporte',
+    tabAll: 'Todos',
+    tabAdventure: 'Trekking & Aventura',
+    tabCulture: 'Cultura & Vale Sagrado',
+    backAllTours: 'Todos os passeios',
+    srH2: 'Todos os Passeios em Cusco',
+    trust: [
+      {
+        icon: 'bi-shield-check',
+        title: 'Guias Certificados',
+        desc: 'Todos os nossos guias locais são credenciados oficialmente pelo Ministério de Comércio Exterior e Turismo do Peru (MINCETUR).',
+      },
+      {
+        icon: 'bi-calendar-check',
+        title: 'Saídas Diárias',
+        desc: 'Operamos 365 dias por ano em Cusco e no Vale Sagrado. Escolha a data ideal para o seu roteiro.',
+      },
+      {
+        icon: 'bi-chat-dots',
+        title: 'Atendimento Personalizado',
+        desc: 'Um consultor dedicado em Cusco para tirar suas dúvidas antes, durante e depois da sua viagem.',
+      },
+    ],
+    ctaKicker: 'Pronto para a aventura?',
+    ctaTitle: 'Reserve seu passeio em Cusco hoje',
+    ctaQuote: 'Solicitar cotação',
+  },
+}[lang];
 
 const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
 const ogImage = '/images/Cuzco/cusco.webp';
@@ -90,7 +201,7 @@ const ogImage = '/images/Cuzco/cusco.webp';
     <!-- Destino badge -->
     <div class="absolute top-8 right-8 hidden md:flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-2 rounded-full text-white text-xs font-bold uppercase tracking-widest hero-fade" style="animation-delay:0.6s">
       <i class="bi bi-geo-alt-fill text-[#f6d06a]"></i>
-      Cusco, Perú · 3,400 msnm
+      {copy.altBadge}
     </div>
 
     <div class="relative max-w-7xl mx-auto h-full flex flex-col justify-end pb-16 px-6">
@@ -99,8 +210,8 @@ const ogImage = '/images/Cuzco/cusco.webp';
       <div class="mb-5 hero-fade" style="animation-delay:0.1s">
         <Breadcrumb
           items={[
-            { name: lang === 'es' ? 'Inicio' : lang === 'en' ? 'Home' : 'Início', href: `/${lang}` },
-            { name: 'Tours', href: `/${lang}/tours` },
+            { name: copy.home, href: `/${lang}/` },
+            { name: copy.tours, href: `/${lang}/tours/` },
             { name: 'Cusco' },
           ]}
           lang={lang}
@@ -109,30 +220,30 @@ const ogImage = '/images/Cuzco/cusco.webp';
       </div>
 
       <span class="script-title text-[#f6d06a] hero-fade" style="animation-delay:0.2s; font-size:1.5rem;">
-        Ciudad Imperial de los Incas
+        {copy.kicker}
       </span>
       <h1 class="text-4xl md:text-6xl font-bold text-white mt-2 mb-4 leading-tight hero-fade" style="animation-delay:0.35s">
-        Tours en Cusco
+        {copy.h1}
       </h1>
       <p class="text-white/70 max-w-xl text-sm leading-relaxed hero-fade" style="animation-delay:0.5s">
-        {cuscoTours.length} experiencias disponibles — desde el corazón de la ciudad imperial hasta las cumbres más espectaculares de los Andes.
+        {copy.heroSub}
       </p>
 
       <!-- Stats -->
       <div class="flex gap-8 mt-6 hero-fade" style="animation-delay:0.65s">
         <div>
           <span class="text-2xl font-bold text-white">{cuscoTours.length}</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Tours</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statTours}</span>
         </div>
         <div class="w-px bg-white/20"></div>
         <div>
-          <span class="text-2xl font-bold text-white">Diario</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Salidas</span>
+          <span class="text-2xl font-bold text-white">{copy.statDaily}</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statDepartures}</span>
         </div>
         <div class="w-px bg-white/20"></div>
         <div>
           <span class="text-2xl font-bold text-white">24/7</span>
-          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">Soporte</span>
+          <span class="text-white/50 text-xs ml-1 uppercase tracking-wide">{copy.statSupport}</span>
         </div>
       </div>
     </div>
@@ -145,17 +256,17 @@ const ogImage = '/images/Cuzco/cusco.webp';
     <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
       <nav class="flex gap-0 overflow-x-auto">
         <button data-target="todos" class="tab-btn active flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          Todos ({cuscoTours.length})
+          {copy.tabAll} ({cuscoTours.length})
         </button>
         <button data-target="aventura" class="tab-btn flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          Trekking & Aventura
+          {copy.tabAdventure}
         </button>
         <button data-target="cultura" class="tab-btn flex-shrink-0 px-5 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200">
-          Cultura & Valle Sagrado
+          {copy.tabCulture}
         </button>
       </nav>
-      <a href={`/${lang}/tours`} class="hidden md:flex items-center gap-1 text-xs text-gray-400 hover:text-navy transition-colors flex-shrink-0 ml-4">
-        <i class="bi bi-arrow-left"></i> Todos los tours
+      <a href={`/${lang}/tours/`} class="hidden md:flex items-center gap-1 text-xs text-gray-400 hover:text-navy transition-colors flex-shrink-0 ml-4">
+        <i class="bi bi-arrow-left"></i> {copy.backAllTours}
       </a>
     </div>
   </div>
@@ -166,8 +277,7 @@ const ogImage = '/images/Cuzco/cusco.webp';
   <section class="section">
     <div class="container-pb">
 
-      <!-- Header de sección -->
-      <h2 class="sr-only">Todos los Tours en Cusco</h2>
+      <h2 class="sr-only">{copy.srH2}</h2>
 
       <!-- Todos -->
       <div id="grid-todos" class="tour-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -179,65 +289,42 @@ const ogImage = '/images/Cuzco/cusco.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Cusco"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
 
       <!-- Aventura -->
       <div id="grid-aventura" class="tour-grid hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-        {aventura.length > 0
-          ? aventura.map(tour => (
-              <TourCard
-                image={tour.data.image}
-                title={tour.data.title}
-                duration={tour.data.duration}
-                price={tour.data.price}
-                description={tour.data.description ?? ''}
-                location="Cusco"
-                href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
-              />
-            ))
-          : cuscoTours.filter(t => t.id.toLowerCase().includes('trekking')).map(tour => (
-              <TourCard
-                image={tour.data.image}
-                title={tour.data.title}
-                duration={tour.data.duration}
-                price={tour.data.price}
-                description={tour.data.description ?? ''}
-                location="Cusco"
-                href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
-              />
-            ))
-        }
+        {(aventura.length > 0 ? aventura : cuscoTours.filter(t => t.id.toLowerCase().includes('trekking'))).map(tour => (
+          <TourCard
+            image={tour.data.image}
+            title={tour.data.title}
+            duration={tour.data.duration}
+            price={tour.data.price}
+            description={tour.data.description ?? ''}
+            location="Cusco"
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
+          />
+        ))}
       </div>
 
       <!-- Cultura -->
       <div id="grid-cultura" class="tour-grid hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-        {cultura.length > 0
-          ? cultura.map(tour => (
-              <TourCard
-                image={tour.data.image}
-                title={tour.data.title}
-                duration={tour.data.duration}
-                price={tour.data.price}
-                description={tour.data.description ?? ''}
-                location="Cusco"
-                href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
-              />
-            ))
-          : cuscoTours.filter(t => !t.id.toLowerCase().includes('trekking')).map(tour => (
-              <TourCard
-                image={tour.data.image}
-                title={tour.data.title}
-                duration={tour.data.duration}
-                price={tour.data.price}
-                description={tour.data.description ?? ''}
-                location="Cusco"
-                href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
-              />
-            ))
-        }
+        {(cultura.length > 0 ? cultura : cuscoTours.filter(t => !t.id.toLowerCase().includes('trekking'))).map(tour => (
+          <TourCard
+            image={tour.data.image}
+            title={tour.data.title}
+            duration={tour.data.duration}
+            price={tour.data.price}
+            description={tour.data.description ?? ''}
+            location="Cusco"
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
+          />
+        ))}
       </div>
     </div>
   </section>
@@ -248,37 +335,17 @@ const ogImage = '/images/Cuzco/cusco.webp';
   <section class="bg-[#f8f4ed] py-16">
     <div class="container-pb">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-
-        <div class="flex gap-4 items-start">
-          <div class="w-12 h-12 bg-[#c9a84c]/10 flex items-center justify-center flex-shrink-0">
-            <i class="bi bi-shield-check text-[#c9a84c] text-xl"></i>
+        {copy.trust.map((item) => (
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 bg-[#c9a84c]/10 flex items-center justify-center flex-shrink-0">
+              <i class={`bi ${item.icon} text-[#c9a84c] text-xl`}></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-navy text-sm mb-1">{item.title}</h3>
+              <p class="text-gray-500 text-xs leading-relaxed">{item.desc}</p>
+            </div>
           </div>
-          <div>
-            <h3 class="font-bold text-navy text-sm mb-1">Guías Certificados</h3>
-            <p class="text-gray-500 text-xs leading-relaxed">Todos nuestros guías están certificados por el Ministerio de Comercio Exterior y Turismo del Perú.</p>
-          </div>
-        </div>
-
-        <div class="flex gap-4 items-start">
-          <div class="w-12 h-12 bg-[#c9a84c]/10 flex items-center justify-center flex-shrink-0">
-            <i class="bi bi-calendar-check text-[#c9a84c] text-xl"></i>
-          </div>
-          <div>
-            <h3 class="font-bold text-navy text-sm mb-1">Salidas Diarias</h3>
-            <p class="text-gray-500 text-xs leading-relaxed">Operamos los 365 días del año. Elige la fecha que mejor se adapte a tu itinerario.</p>
-          </div>
-        </div>
-
-        <div class="flex gap-4 items-start">
-          <div class="w-12 h-12 bg-[#c9a84c]/10 flex items-center justify-center flex-shrink-0">
-            <i class="bi bi-chat-dots text-[#c9a84c] text-xl"></i>
-          </div>
-          <div>
-            <h3 class="font-bold text-navy text-sm mb-1">Atención Personalizada</h3>
-            <p class="text-gray-500 text-xs leading-relaxed">Un asesor dedicado para resolver tus dudas antes, durante y después de tu viaje.</p>
-          </div>
-        </div>
-
+        ))}
       </div>
     </div>
   </section>
@@ -301,23 +368,24 @@ const ogImage = '/images/Cuzco/cusco.webp';
     <div class="absolute inset-0 bg-navy"></div>
     <div class="relative container-pb flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
-        <span class="script-title text-[#f6d06a] block mb-1">¿Listo para la aventura?</span>
-        <h2 class="text-2xl md:text-3xl font-bold text-white">Reserva tu tour en Cusco hoy</h2>
+        <span class="script-title text-[#f6d06a] block mb-1">{copy.ctaKicker}</span>
+        <h2 class="text-2xl md:text-3xl font-bold text-white">{copy.ctaTitle}</h2>
       </div>
       <div class="flex gap-4 flex-shrink-0">
         <a
           href="https://wa.me/51943491959"
           target="_blank"
+          rel="noopener noreferrer"
           class="inline-flex items-center gap-2 bg-[#25D366] text-white text-xs font-bold uppercase tracking-widest px-6 py-3 hover:bg-[#1db954] transition-colors"
         >
           <i class="bi bi-whatsapp text-sm"></i>
           WhatsApp
         </a>
         <a
-          href={`/${lang}/contacto`}
+          href={`/${lang}/contacto/`}
           class="inline-flex items-center gap-2 border border-[#c9a84c] text-[#c9a84c] text-xs font-bold uppercase tracking-widest px-6 py-3 hover:bg-[#c9a84c] hover:text-navy transition-all"
         >
-          Cotizar
+          {copy.ctaQuote}
         </a>
       </div>
     </div>

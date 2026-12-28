@@ -75,15 +75,15 @@ const google = await getGoogleReviews(lang);
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: c.breadcrumbHome, item: `https://www.perubeyond.com/${lang}` },
-      { '@type': 'ListItem', position: 2, name: c.breadcrumbSelf, item: `https://www.perubeyond.com/${lang}/testimonios` },
+      { '@type': 'ListItem', position: 1, name: c.breadcrumbHome, item: `https://www.perubeyond.com/${lang}/` },
+      { '@type': 'ListItem', position: 2, name: c.breadcrumbSelf, item: `https://www.perubeyond.com/${lang}/testimonios/` },
     ],
   })} />
   <script slot="head" type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'TravelAgency',
     name: 'Peru Beyond',
-    url: 'https://www.perubeyond.com',
+    url: 'https://www.perubeyond.com/',
   })} />
 
   <Header lang={lang} />
@@ -108,7 +108,7 @@ const google = await getGoogleReviews(lang);
         </h1>
         <p class="tst-hero-sub">{c.sub}</p>
         <nav class="flex items-center justify-center gap-2 text-xs text-white/50 mt-5">
-          <a href={`/${lang}`} class="hover:text-white transition-colors">{c.breadcrumbHome}</a>
+          <a href={`/${lang}/`} class="hover:text-white transition-colors">{c.breadcrumbHome}</a>
           <span class="text-white/30">›</span>
           <span class="text-white/80">{c.breadcrumbSelf}</span>
         </nav>
@@ -152,7 +152,7 @@ const google = await getGoogleReviews(lang);
             {t['cta.whatsapp']}
           </a>
           <a
-            href={`/${lang}/tours`}
+            href={`/${lang}/tours/`}
             class="inline-flex items-center gap-2 border border-[#c9a84c] text-[#c9a84c] text-xs font-bold uppercase tracking-widest px-8 py-4 hover:bg-[#c9a84c] hover:text-navy transition-all duration-200"
           >
             {c.ctaBtn}

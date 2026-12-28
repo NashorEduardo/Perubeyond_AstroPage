@@ -139,25 +139,28 @@ const images = [
       <div class="hero-overlay">
         <div class="hero-content">
           <nav class="breadcrumb">
-            <a href={`/${lang}`}>Inicio</a><span>›</span><span class="active">Galería</span>
+            <a href={`/${lang}/`}>{lang === 'en' ? 'Home' : lang === 'pt' ? 'Início' : 'Inicio'}</a><span>›</span><span class="active">{lang === 'en' ? 'Gallery' : lang === 'pt' ? 'Galeria' : 'Galería'}</span>
           </nav>
-          <p class="hero-script">Perú Beyond</p>
-          <h1 class="hero-title">Galería de <span>Imágenes</span></h1>
-          <p class="hero-sub">Haz click en cada imagen para descubrir su historia</p>
+          <p class="hero-script">Peru Beyond</p>
+          <h1 class="hero-title">{lang === 'en' ? 'Photo' : lang === 'pt' ? 'Galeria de' : 'Galería de'} <span>{lang === 'en' ? 'Gallery' : lang === 'pt' ? 'Imagens' : 'Imágenes'}</span></h1>
+          <p class="hero-sub">{lang === 'en' ? 'Click any photo to discover its story' : lang === 'pt' ? 'Clique em cada imagem para descobrir sua história' : 'Haz click en cada imagen para descubrir su historia'}</p>
         </div>
       </div>
     </section>
 
     <!-- ── Intro ── -->
     <section class="gallery-intro">
-      <p class="intro-tag">Cusco & Perú en imágenes</p>
+      <p class="intro-tag">{lang === 'en' ? 'Cusco & Peru in pictures' : lang === 'pt' ? 'Cusco & Peru em imagens' : 'Cusco & Perú en imágenes'}</p>
       <p class="intro-desc">
-        Una colección visual de los paisajes, ruinas y maravillas naturales que hacen del Perú
-        uno de los destinos más extraordinarios del planeta.
+        {lang === 'en'
+          ? 'A visual collection of the Andean landscapes, Inca citadels, and natural wonders that make Peru one of the most extraordinary destinations on Earth.'
+          : lang === 'pt'
+          ? 'Uma coleção visual das paisagens andinas, ruínas incas e maravilhas naturais que fazem do Peru um dos destinos mais extraordinários do planeta.'
+          : 'Una colección visual de los paisajes, ruinas y maravillas naturales que hacen del Perú uno de los destinos más extraordinarios del planeta.'}
       </p>
       <div class="hint-badge">
         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/></svg>
-        Haz click en una imagen para voltearla
+        {lang === 'en' ? 'Click any image to flip it' : lang === 'pt' ? 'Clique em uma imagem para virá-la' : 'Haz click en una imagen para voltearla'}
       </div>
     </section>
 
@@ -197,15 +200,15 @@ const images = [
 
     <!-- ── CTA ── -->
     <section class="gallery-cta">
-      <p class="cta-tag">¿Te inspira lo que ves?</p>
-      <h2 class="cta-title">Vive el Perú con <span>Perú Beyond</span></h2>
-      <p class="cta-desc">Diseñamos viajes únicos para que tú seas el protagonista de estas historias.</p>
+      <p class="cta-tag">{lang === 'en' ? 'Inspired by what you see?' : lang === 'pt' ? 'Inspirado pelo que vê?' : '¿Te inspira lo que ves?'}</p>
+      <h2 class="cta-title">{lang === 'en' ? 'Experience Peru with' : lang === 'pt' ? 'Viva o Peru com a' : 'Vive el Perú con'} <span>Peru Beyond</span></h2>
+      <p class="cta-desc">{lang === 'en' ? 'We design tailor-made journeys so you can live these stories firsthand.' : lang === 'pt' ? 'Criamos viagens únicas para que você viva essas histórias de perto.' : 'Diseñamos viajes únicos para que tú seas el protagonista de estas historias.'}</p>
       <div class="cta-btns">
-        <a href="https://wa.me/51943491959" class="btn-gold" target="_blank" rel="noopener">
+        <a href="https://wa.me/51943491959" class="btn-gold" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.528 5.852L0 24l6.335-1.518A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.797 9.797 0 01-4.988-1.365l-.357-.212-3.758.9.946-3.658-.232-.376A9.818 9.818 0 012.182 12C2.182 6.575 6.575 2.182 12 2.182S21.818 6.575 21.818 12 17.425 21.818 12 21.818z"/></svg>
-          Planifica tu viaje
+          {lang === 'en' ? 'Plan your trip' : lang === 'pt' ? 'Planeje sua viagem' : 'Planifica tu viaje'}
         </a>
-        <a href={`/${lang}/blog`} class="btn-outline">Ver el Blog</a>
+        <a href={`/${lang}/blog/`} class="btn-outline">{lang === 'en' ? 'Read the Blog' : lang === 'pt' ? 'Ver o Blog' : 'Ver el Blog'}</a>
       </div>
     </section>
 

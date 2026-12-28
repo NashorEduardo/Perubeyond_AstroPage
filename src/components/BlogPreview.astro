@@ -1,39 +1,33 @@
 ---
-const lang = Astro.url.pathname.split('/')[1];
-const currentLang = ['es', 'en', 'pt'].includes(lang) ? lang : 'es';
+import { getBlogList } from '../data/blogIndex';
+import { ui } from '../i18n/ui';
 
-const posts = [
-  {
-    slug:     '/blog/inti-raymi',
-    image:    '/images/PeruBeyond/Inti_raymi.webp',
-    category: 'Historia & Cultura',
-    date:     '14 de Junio, 2026',
-    readTime: '6 min',
-    title:    'Inti Raymi: La Fiesta del Sol en el Cusco',
-    excerpt:  'Una de las celebraciones más importantes del mundo andino: historia, significado y todo lo que necesitas saber para vivir el Inti Raymi en Cusco.',
-    featured: true,
-  },
-  {
-    slug:     '/blog/machu-picchu',
-    image:    '/images/Machupicchu/FT 7.webp',
-    category: 'Destinos Imperdibles',
-    date:     '10 de Octubre, 2025',
-    readTime: '5 min',
-    title:    'Machu Picchu: La Maravilla del Mundo Inca',
-    excerpt:  'Todo lo que necesitas saber antes de visitar la ciudadela inca más famosa del planeta: entradas, rutas, mejores horas y consejos reales.',
-    featured: false,
-  },
-  {
-    slug:     '/blog/valle-sagrado',
-    image:    '/images/Ollantaytambo/FT 18.webp',
-    category: 'Experiencias',
-    date:     '11 de Septiembre, 2025',
-    readTime: '4 min',
-    title:    'Descubre el Valle Sagrado: Ruinas y Espíritu Inca',
-    excerpt:  'Ollantaytambo, Chinchero, ceremonias andinas y tejidos de colores imposibles. El Valle Sagrado es mucho más que ruinas.',
-    featured: false,
-  },
+const lang = Astro.url.pathname.split('/')[1];
+const currentLang = (['es', 'en', 'pt'].includes(lang) ? lang : 'es') as 'es' | 'en' | 'pt';
+const t = ui[currentLang] ?? ui.es;
+
+// Artículos destacados con alta intención comercial, 100% localizados en el idioma actual
+const preferredSlugs = [
+  'entradas-a-machu-picchu-2027-como-comprarlas',
+  'como-llegar-a-machu-picchu-desde-cusco-paso-a-paso',
+  'mejor-epoca-para-viajar-a-peru-guia-completa',
 ];
+const allLocalized = getBlogList(currentLang);
+const picked = preferredSlugs
+  .map((s) => allLocalized.find((item) => item.slug === s))
+  .filter(Boolean);
+const topList = (picked.length === 3 ? picked : allLocalized.slice(0, 3)) as typeof allLocalized;
+
+const posts = topList.map((item, idx) => ({
+  href: item.href,
+  image: item.image,
+  category: item.category,
+  date: item.date,
+  readTime: item.readingTime || '8 min',
+  title: item.title,
+  excerpt: item.excerpt,
+  featured: idx === 0,
+}));
 ---
 
 <section class="blog-preview-section">
@@ -49,15 +43,14 @@ const posts = [
     <!-- Header -->
     <div class="bp-header">
       <div class="bp-header-left">
-        <span class="script-title" data-i18n="blog.badge">Perú Beyond</span>
-        <h2 class="bp-title" data-i18n="blog.title">Blog de Viajes</h2>
+        <span class="script-title" data-i18n="blog.badge">{t['blog.badge']}</span>
+        <h2 class="bp-title" data-i18n="blog.title">{t['blog.title']}</h2>
         <p class="bp-subtitle" data-i18n="blog.subtitle">
-          Historias reales, consejos prácticos y destinos que inspiran.
-          Escrito por quienes conocen el Perú desde adentro.
+          {t['blog.subtitle']}
         </p>
       </div>
-      <a href={`/${currentLang}/blog`} class="bp-cta-top">
-        <span data-i18n="blog.see_all">Ver todos los artículos</span>
+      <a href={`/${currentLang}/blog/`} class="bp-cta-top">
+        <span data-i18n="blog.see_all">{t['blog.see_all']}</span>
         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
         </svg>
@@ -67,7 +60,7 @@ const posts = [
     <!-- Cards -->
     <div class="bp-grid">
       {posts.map((post) => (
-        <a href={`/${currentLang}${post.slug}`} class={`bp-card ${post.featured ? 'bp-card--featured' : ''}`}>
+        <a href={post.href} class={`bp-card ${post.featured ? 'bp-card--featured' : ''}`}>
 
           <!-- Imagen -->
           <div class="bp-img-wrap">
@@ -80,12 +73,12 @@ const posts = [
             <div class="bp-meta">
               <time>{post.date}</time>
               <span class="bp-dot">·</span>
-              <span>{post.readTime} <span data-i18n="blog.read_time">de lectura</span></span>
+              <span>{post.readTime}</span>
             </div>
             <h3 class="bp-card-title">{post.title}</h3>
             <p class="bp-excerpt">{post.excerpt}</p>
             <span class="bp-read-more">
-              <span data-i18n="blog.read_more">Leer artículo</span>
+              <span data-i18n="blog.read_more">{t['blog.read_more']}</span>
               <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
               </svg>
@@ -98,11 +91,11 @@ const posts = [
 
     <!-- CTA inferior -->
     <div class="bp-cta-bottom">
-      <a href={`/${currentLang}/blog`} class="bp-btn-explore">
+      <a href={`/${currentLang}/blog/`} class="bp-btn-explore">
         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
         </svg>
-        <span data-i18n="blog.explore">Explorar más blogs</span>
+        <span data-i18n="blog.explore">{t['blog.explore']}</span>
       </a>
     </div>
 

@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import TourCard from './TourCard.astro';
 import { ui } from '../i18n/ui';
 
@@ -11,16 +12,18 @@ const validLangs = ['es', 'en', 'pt'];
 const currentLang = (Astro.props.lang || (validLangs.includes(pathLang) ? pathLang : 'es')) as 'es' | 'en' | 'pt';
 const t = ui[currentLang] ?? ui.es;
 
-const tours = [
+const allTours = await getCollection('tours');
+const tourMap = new Map(allTours.map((entry) => [entry.id, entry.data]));
+
+const baseTours = [
   {
     image: '/images/Cuzco/FT7.webp',
     title: 'Cusco + Valle Sagrado + Machu Picchu 4D/3N',
     duration: '4 Días / 3 Noches',
     price: '462',
     description: 'Explora la capital del Imperio Inca, recorre el místico Valle Sagrado y culmina tu aventura en la maravilla del mundo: Machu Picchu.',
-    slug : 'cusco-valle-sagrado-machu-picchu-4d-3n',
-    category : 'machupicchu'
-  
+    slug: 'cusco-valle-sagrado-machu-picchu-4d-3n',
+    category: 'machupicchu',
   },
   {
     image: '/images/Montaña_de_7_colores/DSC02961.webp',
@@ -28,8 +31,8 @@ const tours = [
     duration: '4 Días / 3 Noches',
     price: '447',
     description: 'Combina la magia de Machu Picchu con el espectáculo natural de la Montaña Arcoíris, uno de los paisajes más impresionantes de los Andes.',
-    slug : 'cusco-machu-picchu-montana-colores-4d-3n',
-    category : 'machupicchu'
+    slug: 'cusco-machu-picchu-montana-colores-4d-3n',
+    category: 'machupicchu',
   },
   {
     image: '/images/Laguna_Humantay/DSC04361.webp',
@@ -37,8 +40,8 @@ const tours = [
     duration: '5 Días / 4 Noches',
     price: '486',
     description: 'Una experiencia completa que combina cultura, historia y naturaleza: desde las ruinas incas del Valle Sagrado hasta la turquesa laguna Humantay.',
-    slug : 'cusco-valle-sagrado-machu-picchu-humantay-5d-4n',
-    category : 'machupicchu'
+    slug: 'cusco-valle-sagrado-machu-picchu-humantay-5d-4n',
+    category: 'machupicchu',
   },
   {
     image: '/images/Maras/F1.webp',
@@ -47,27 +50,38 @@ const tours = [
     price: '550',
     oldPrice: '600',
     location: 'Cusco',
-    description: 'Una semana completa recorriendo lo mejor de Cusco: la ciudadela de Machu Picchu, las impresionantes Salineras de Maras, los circulares andenes de Moray y el espectáculo de colores de la Montaña Arcoíris. Un viaje perfecto para quienes quieren vivir el Perú profundo sin prisas.',
-    slug : 'cusco-machu-picchu-maras-moray-montana-colores-7d-6n',
-    category : 'machupicchu'
+    description: 'Una semana completa recorriendo lo mejor de Cusco: la ciudadela de Machu Picchu, las impresionantes Salineras de Maras, los circulares andenes de Moray y el espectáculo de colores de la Montaña Arcoíris.',
+    slug: 'cusco-machu-picchu-maras-moray-montana-colores-7d-6n',
+    category: 'machupicchu',
   },
 ];
+
+const tours = baseTours.map((item) => {
+  const localized = tourMap.get(`${currentLang}/${item.category}/${item.slug}`);
+  return {
+    ...item,
+    title: localized?.title ?? item.title,
+    duration: localized?.duration ?? item.duration,
+    price: localized?.price ?? item.price,
+    description: localized?.description ?? item.description,
+  };
+});
 ---
 <section id="machupicchu" class="section">
   <div class="container-pb">
     <div class="text-center mb-12">
-      <span class="script-title" data-i18n="machu_sec.badge">Machu Picchu</span>
-      <h2 class="text-3xl md:text-4xl font-bold mt-2" data-i18n="machu_sec.title">Machu Picchu y Cusco – Lo esencial en tu viaje</h2>
-      <p class="text-sm text-gray-500 mt-3 max-w-xl mx-auto" data-i18n="machu_sec.desc">Encuentre aquí los Tours a Machu Picchu más solicitados, no lo dude y pregunte por la opción que más le convenga.</p>
+      <span class="script-title" data-i18n="machu_sec.badge">{t['machu_sec.badge']}</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2" data-i18n="machu_sec.title">{t['machu_sec.title']}</h2>
+      <p class="text-sm text-gray-500 mt-3 max-w-xl mx-auto" data-i18n="machu_sec.desc">{t['machu_sec.desc']}</p>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      {tours.map(t => <TourCard {...t} />)}
+      {tours.map(tour => <TourCard {...tour} />)}
     </div>
 
     <!-- Botón al medio que direcciona a todos los tours de Machu Picchu -->
     <div class="mt-12 text-center">
       <a
-        href={`/${currentLang}/tours/machu-picchu`}
+        href={`/${currentLang}/tours/machu-picchu/`}
         class="inline-flex items-center justify-center gap-3 bg-[#c9a84c] hover:bg-[#b3933b] text-[#0D1B2E] font-bold text-xs md:text-sm tracking-widest uppercase px-8 py-4 rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 group"
       >
         <span data-i18n="machu_sec.btn_all">{t['machu_sec.btn_all']}</span>

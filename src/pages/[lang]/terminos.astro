@@ -238,13 +238,13 @@ const sections = [
       <div class="relative z-10">
         <p class="script-title text-white/75 mb-3 text-lg">Peru Beyond</p>
         <h1 class="terms-hero-title text-gold">
-          Términos y <span class="text-gold">Condiciones</span>
+          {lang === 'en' ? 'Terms &' : lang === 'pt' ? 'Termos e' : 'Términos y'} <span class="text-gold">{lang === 'en' ? 'Conditions' : lang === 'pt' ? 'Condições' : 'Condiciones'}</span>
         </h1>
-        <p class="terms-hero-sub">Las condiciones que rigen la reserva y prestación de nuestros servicios turísticos.</p>
+        <p class="terms-hero-sub">{lang === 'en' ? 'Conditions governing the booking and operation of our travel services in Peru.' : lang === 'pt' ? 'Condições que regem a reserva e prestação dos nossos serviços turísticos no Peru.' : 'Las condiciones que rigen la reserva y prestación de nuestros servicios turísticos.'}</p>
         <nav class="flex items-center justify-center gap-2 text-xs text-white/50 mt-5">
-          <a href={`/${lang}`} class="hover:text-white transition-colors">Inicio</a>
+          <a href={`/${lang}/`} class="hover:text-white transition-colors">{lang === 'en' ? 'Home' : lang === 'pt' ? 'Início' : 'Inicio'}</a>
           <span class="text-white/30">›</span>
-          <span class="text-white/80">Términos y Condiciones</span>
+          <span class="text-white/80">{lang === 'en' ? 'Terms & Conditions' : lang === 'pt' ? 'Termos e Condições' : 'Términos y Condiciones'}</span>
         </nav>
       </div>
     </section>

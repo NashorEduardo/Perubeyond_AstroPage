@@ -5,7 +5,11 @@ interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 const { lang = 'es' } = Astro.props;
-const withLang = (path: string) => `/${lang}${path}`;
+const withLang = (path: string) => {
+  const [p, hash] = path.split('#');
+  const clean = `/${lang}${p.endsWith('/') ? p : `${p}/`}`;
+  return hash !== undefined ? `${clean}#${hash}` : clean;
+};
 
 const active = promotions.filter((p) => p.active);
 const sectionTitle = {

@@ -1,16 +1,21 @@
 ---
+import { getCollection } from 'astro:content';
+import { ui } from '../i18n/ui';
 
 const lang = Astro.url.pathname.split('/')[1];
 const validLangs = ['es', 'en', 'pt'];
 const currentLang = (validLangs.includes(lang) ? lang : 'es') as 'es' | 'en' | 'pt';
+const tr = ui[currentLang] ?? ui.es;
 
-// helper
+// helper (con barra final "/")
 const getTourLink = (slug: string, category: string): string => {
-  return `/${currentLang}/tours/${category}/${slug}`;
+  return `/${currentLang}/tours/${category}/${slug}/`;
 };
 
+const allTours = await getCollection('tours');
+const tourMap = new Map(allTours.map((entry) => [entry.id, entry.data]));
 
-const tours = [
+const baseTours = [
   // Fila 1 (2 tarjetas - más altas)
   {
     image: '/images/Cuzco/FT7.webp',
@@ -65,6 +70,17 @@ const tours = [
   },
 ];
 
+const tours = baseTours.map((item) => {
+  const localized = tourMap.get(`${currentLang}/${item.category}/${item.slug}`);
+  return {
+    ...item,
+    title: localized?.title ?? item.title,
+    duration: localized?.duration ?? item.duration,
+    price: localized?.price ?? item.price,
+    description: localized?.description ?? item.description,
+  };
+});
+
 const topTours = tours.filter(t => t.row === 'top');
 const midTours = tours.filter(t => t.row === 'mid');
 ---
@@ -72,9 +88,9 @@ const midTours = tours.filter(t => t.row === 'mid');
 <section id="favoritos" class="section favorites-section">
   <div class="container-pb">
     <div class="text-center mb-10">
-      <span class="script-title" style="color: #f6d06a;" data-i18n="fav.badge">Experiencias Imperdibles</span>
-      <h2 class="text-3xl md:text-4xl font-bold mt-2 tracking-wide" style="color: #ffffff;" data-i18n="fav.title">Los Paquetes Favoritos de Nuestros Clientes</h2>
-      <p class="text-sm mt-3 max-w-xl mx-auto" style="color: rgba(255,255,255,0.55);" data-i18n="fav.desc">Una gran variedad de experiencias, totalmente personalizables y especialmente seleccionadas según las opiniones de nuestros clientes. Nuestros mejores viajes en Perú están a tu disposición con la atención de alta calidad que nos caracteriza.</p>
+      <span class="script-title" style="color: #f6d06a;" data-i18n="fav.badge">{tr['fav.badge']}</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2 tracking-wide" style="color: #ffffff;" data-i18n="fav.title">{tr['fav.title']}</h2>
+      <p class="text-sm mt-3 max-w-xl mx-auto" style="color: rgba(255,255,255,0.55);" data-i18n="fav.desc">{tr['fav.desc']}</p>
     </div>
 
     <!-- Fila 1: 2 tarjetas altas -->
@@ -117,7 +133,7 @@ const midTours = tours.filter(t => t.row === 'mid');
           <div class="absolute bottom-0 left-0 right-0 text-white" style="background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 50%, transparent 100%); padding: 4rem 1.5rem 1.5rem;">
             <div class="flex items-center justify-between mb-2">
               <span class="text-sm font-bold tracking-widest uppercase text-white/90">{t.duration}</span>
-              <span class="text-sm font-bold text-white/90"><span data-i18n="fav.from">Desde</span> <span class="text-base text-white">${t.price}<span class="font-bold text-xs"> /pp</span></span></span>
+              <span class="text-sm font-bold text-white/90"><span data-i18n="fav.from">{tr['fav.from']}</span> <span class="text-base text-white">${t.price}<span class="font-bold text-xs"> /pp</span></span></span>
             </div>
             <h3 class="text-xl font-bold leading-snug mb-1 text-white">{t.title}</h3>
             <p class="text-sm font-bold text-white/80 leading-relaxed line-clamp-1">{t.description}</p>
@@ -134,7 +150,7 @@ const midTours = tours.filter(t => t.row === 'mid');
           <div class="absolute bottom-0 left-0 right-0 text-white" style="background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.25) 50%, transparent 100%); padding: 3rem 1.25rem 1.25rem;">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-bold tracking-widest uppercase text-white/90">{t.duration}</span>
-              <span class="text-xs font-bold text-white/90"><span data-i18n="fav.from">Desde</span> <span class="text-sm text-white">${t.price}<span class="font-bold"> /pp</span></span></span>
+              <span class="text-xs font-bold text-white/90"><span data-i18n="fav.from">{tr['fav.from']}</span> <span class="text-sm text-white">${t.price}<span class="font-bold"> /pp</span></span></span>
             </div>
             <h3 class="text-base font-bold leading-snug mb-1 text-white">{t.title}</h3>
             <p class="text-xs font-bold text-white/80 leading-relaxed line-clamp-1">{t.description}</p>

@@ -49,9 +49,10 @@ function fileToUrl(file) {
 function extractAttr(html, tagRegex, attr) {
   const m = html.match(tagRegex);
   if (!m) return null;
-  const attrRegex = new RegExp(`${attr}=["']([^"']*)["']`);
-  const am = m[0].match(attrRegex);
-  return am ? am[1] : null;
+  const dq = m[0].match(new RegExp(`${attr}="([^"]*)"`));
+  if (dq) return dq[1];
+  const sq = m[0].match(new RegExp(`${attr}='([^']*)'`));
+  return sq ? sq[1] : null;
 }
 
 function extractAll(html, regex) {

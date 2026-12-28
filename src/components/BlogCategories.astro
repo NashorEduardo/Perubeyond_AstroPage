@@ -16,7 +16,7 @@ const { lang, categories, current, mode = 'links', heading } = Astro.props;
 const copy = blogCategoryCopy[lang];
 const items = categories ?? blogCategories.map((c) => ({ slug: c.slug, label: c.label[lang] }));
 const activeSlug = current ?? 'all';
-const blogUrl = `/${lang}/blog`;
+const blogUrl = `/${lang}/blog/`;
 const title = heading ?? (mode === 'links' ? copy.explore : copy.title);
 ---
 

@@ -1,9 +1,16 @@
 ---
+import { ui } from '../i18n/ui';
+
 interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 const { lang = 'es' } = Astro.props;
-const withLang = (path: string) => `/${lang}${path}`;
+const t = (ui[lang] ?? ui.es) as Record<string, string>;
+const withLang = (path: string) => {
+  const [p, hash] = path.split('#');
+  const clean = p === '/' || p === '' ? `/${lang}/` : `/${lang}${p.endsWith('/') ? p : `${p}/`}`;
+  return hash !== undefined ? `${clean}#${hash}` : clean;
+};
 
 const payments = [
   { name: 'Visa',         img: '/images/PeruBeyond/pagos/visa.webp' },
@@ -65,31 +72,31 @@ const socials = [
 
     <!-- Col 2: About + Company Info -->
     <div>
-      <p class="text-white font-bold text-sm uppercase mb-3 tracking-wide" data-i18n="footer.about_title">Sobre PerúBeyond</p>
+      <p class="text-white font-bold text-sm uppercase mb-3 tracking-wide" data-i18n="footer.about_title">{t['footer.about_title']}</p>
       <p class="text-sm text-gray-300 leading-relaxed mb-5" data-i18n="footer.about_desc">
-        Operador de tours líder en Perú, brindando experiencias auténticas e inolvidables con atención personalizada y guías locales expertos.
+        {t['footer.about_desc']}
       </p>
-      <p class="text-white font-bold text-sm uppercase mb-3 tracking-wide" data-i18n="footer.info_title">Información de la Empresa</p>
+      <p class="text-white font-bold text-sm uppercase mb-3 tracking-wide" data-i18n="footer.info_title">{t['footer.info_title']}</p>
       <ul class="text-sm text-gray-300 space-y-1.5">
 
-        <li><span class="font-bold text-white" data-i18n="footer.ruc">RUC</span>: 20614108437</li>
-        <li><span class="font-bold text-white">Empresa</span>: MOTOANDES PERU E.I.R.L.</li>
-        <li><span class="font-bold text-white">Marca Comercial</span>: Peru Beyond</li>
+        <li><span class="font-bold text-white" data-i18n="footer.ruc">{t['footer.ruc']}</span>: 20614108437</li>
+        <li><span class="font-bold text-white">{t['footer.company_lbl']}</span>: MOTOANDES PERU E.I.R.L.</li>
+        <li><span class="font-bold text-white">{{ es: 'Marca Comercial', en: 'Trade Brand', pt: 'Marca Comercial' }[lang]}</span>: Peru Beyond</li>
         <li class="text-gray-300">
-          Peru Beyond es la marca comercial de MOTOANDES PERU E.I.R.L.
+          {{ es: 'Peru Beyond es la marca comercial de MOTOANDES PERU E.I.R.L.', en: 'Peru Beyond is the commercial brand operated by MOTOANDES PERU E.I.R.L.', pt: 'Peru Beyond é a marca comercial operada pela MOTOANDES PERU E.I.R.L.' }[lang]}
         </li>
-        <li><span class="font-bold text-white" data-i18n="footer.address_lbl">Dirección</span>: Calle Zetas 109, Cusco 08002</li>
+        <li><span class="font-bold text-white" data-i18n="footer.address_lbl">{t['footer.address_lbl']}</span>: Calle Zetas 109, Cusco 08002</li>
       </ul>
     </div>
 
     <!-- Col 3: Company links -->
     <div>
-      <p class="text-white font-bold text-sm uppercase mb-4 tracking-wide" data-i18n="footer.our_company">Nuestra Empresa</p>
+      <p class="text-white font-bold text-sm uppercase mb-4 tracking-wide" data-i18n="footer.our_company">{t['footer.our_company']}</p>
       <ul class="space-y-2.5 text-sm text-gray-300">
         {companyLinks.map(link => (
           <li class="flex items-center gap-2">
             <span class="text-[#FFBC00] font-bold text-base leading-none">›</span>
-            <a href={link.href} class="hover:text-white transition" data-i18n={link.i18n}>{link.label}</a>
+            <a href={link.href} class="hover:text-white transition" data-i18n={link.i18n}>{t[link.i18n] ?? link.label}</a>
           </li>
         ))}
       </ul>
@@ -97,12 +104,12 @@ const socials = [
 
     <!-- Col 4: Quick Links -->
     <div>
-      <p class="text-white font-bold text-sm uppercase mb-4 tracking-wide" data-i18n="footer.quick_links">Enlaces Rápidos</p>
+      <p class="text-white font-bold text-sm uppercase mb-4 tracking-wide" data-i18n="footer.quick_links">{t['footer.quick_links']}</p>
       <ul class="space-y-2.5 text-sm text-gray-300">
         {quickLinks.map(link => (
           <li class="flex items-center gap-2">
             <span class="text-[#FFBC00] font-bold text-base leading-none">›</span>
-            <a href={link.href} class="hover:text-white transition" data-i18n={link.i18n}>{link.label}</a>
+            <a href={link.href} class="hover:text-white transition" data-i18n={link.i18n}>{t[link.i18n] ?? link.label}</a>
           </li>
         ))}
       </ul>
@@ -114,7 +121,7 @@ const socials = [
   <div style="border-top:1px solid rgba(255,255,255,0.1);" class="container-pb py-8 grid grid-cols-2 md:grid-cols-4 gap-8 items-start">
 
     <div>
-      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.book_holiday">Reserva tus Vacaciones</p>
+      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.book_holiday">{t['footer.book_holiday']}</p>
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-full bg-[#FFBC00] flex items-center justify-center flex-shrink-0">
           <i class="bi bi-telephone-fill text-white"></i>
@@ -124,7 +131,7 @@ const socials = [
     </div>
 
     <div>
-      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.email_us">Escríbenos</p>
+      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.email_us">{t['footer.email_us']}</p>
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-full bg-[#FFBC00] flex items-center justify-center flex-shrink-0">
           <i class="bi bi-envelope-fill text-white"></i>
@@ -137,7 +144,7 @@ const socials = [
     </div>
 
     <div>
-      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.follow_us">Síguenos</p>
+      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.follow_us">{t['footer.follow_us']}</p>
       <div class="flex items-center gap-2 flex-wrap">
         {socials.map(s => (
           <a
@@ -154,7 +161,7 @@ const socials = [
     </div>
 
     <div>
-      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.payment">Métodos de Pago</p>
+      <p class="text-white font-bold text-xs uppercase mb-4 tracking-wider" data-i18n="footer.payment">{t['footer.payment']}</p>
       <div class="flex flex-wrap gap-2">
         {payments.map(p => (
           <div class="pay-card" title={p.name}>
@@ -182,7 +189,7 @@ const socials = [
 
   <!-- Copyright -->
   <div style="border-top:1px solid rgba(255,255,255,0.08);" class="py-4 text-center text-xs text-gray-400">
-    <span data-i18n="footer.copyright">Copyright © 2026 Todos los derechos reservados | 🔒 Desarrollado por PerúBeyond</span>
+    <span data-i18n="footer.copyright">{t['footer.copyright']}</span>
   </div>
 
 </footer>

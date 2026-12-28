@@ -19,8 +19,15 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
+const { lang, slug: actSlug } = Astro.params as { lang: 'es' | 'en' | 'pt'; slug: string };
 const { entry } = Astro.props;
+const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
+const availableIds = new Set((await getCollection('tours')).map((e) => e.id));
+const langAlternates = Object.fromEntries(
+  (['es', 'en', 'pt'] as const)
+    .filter((code) => availableIds.has(`${code}/actividades/${actSlug}`))
+    .map((code) => [code, `${siteOrigin}/${code}/actividades/${actSlug}/`]),
+) as { es?: string; en?: string; pt?: string };
 const {
   title, image, price, duration, description,
   availability, frequency, difficulty,
@@ -41,6 +48,7 @@ const itineraryImages = [
   description={description ?? 'Vive la experiencia artística y cultural en Cusco con Peru Beyond.'}
   ogImage={image}
   lang={lang}
+  langAlternates={langAlternates}
 >
   <Header lang={lang} />
 
@@ -66,9 +74,9 @@ const itineraryImages = [
         <div class="lg:col-span-5 flex flex-col justify-center">
 
           <nav class="flex items-center gap-2 text-white/45 text-xs uppercase tracking-widest mb-6 font-medium">
-            <a href={`/${lang}`} class="hover:text-emerald-300 transition-colors">Inicio</a>
+            <a href={`/${lang}/`} class="hover:text-emerald-300 transition-colors">{lang === 'en' ? 'Home' : lang === 'pt' ? 'Início' : 'Inicio'}</a>
             <span>•</span>
-            <a href={`/${lang}/actividades`} class="hover:text-emerald-300 transition-colors">Experiencias</a>
+            <a href={`/${lang}/actividades/`} class="hover:text-emerald-300 transition-colors">{lang === 'en' ? 'Experiences' : lang === 'pt' ? 'Experiências' : 'Experiencias'}</a>
             <span>•</span>
             <span class="text-white/65 truncate">{title}</span>
           </nav>

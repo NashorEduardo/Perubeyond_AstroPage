@@ -1,10 +1,12 @@
 ---
 import { imageAlts } from '../i18n/imageAlts';
+import { ui } from '../i18n/ui';
 
 interface Props {
   lang?: 'es' | 'en' | 'pt';
 }
 const { lang = 'es' } = Astro.props;
+const t = ui[lang] ?? ui.es;
 ---
 
 <section class="relative h-screen flex items-center overflow-hidden">
@@ -50,7 +52,7 @@ const { lang = 'es' } = Astro.props;
       class="script-title block mb-5"
       data-i18n="hero.tagline"
     >
-      Guías locales certificados · Cusco, Perú
+      {t['hero.tagline']}
     </span>
 
     <!-- Título -->
@@ -61,7 +63,7 @@ const { lang = 'es' } = Astro.props;
         class="text-gold"
         data-i18n="hero.title"
       >
-        Más de lo que Imaginas
+        {t['hero.title']}
       </span>
     </h1>
 
@@ -93,8 +95,7 @@ const { lang = 'es' } = Astro.props;
           class="text-sm md:text-base text-white drop-shadow-lg"
           data-i18n="hero.reviews"
         >
-          4.9 · 30 reseñas en TripAdvisor
-
+          {t['hero.reviews']}
         </span>
       </div>
     </a>

@@ -18,21 +18,111 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
 const certLogos = [
-  { src: 'https://gercetur.com.pe/wp-content/uploads/2025/11/LOGO-POSITIVO-scaled-e1763582114614.png', alt: 'Gercetur' },
-  { src: 'https://pirka.pe/wp-content/uploads/2025/07/Logo-Marca-Peru-jpeg.jpg', alt: 'Marca Perú' },
-  { src: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfG9ZFoYjpvD34XX1veRJ3nEbPqrMrCPI1Aw&s', alt: 'TripAdvisor' },
-  { src: 'https://mocatravelperu.com/wp-content/uploads/2021/09/protegeme.png', alt: 'Protegeme' },
-  { src: 'https://www.wayraqperu.com/wp-content/uploads/mincetur.png', alt: 'Mincetur' },
+  { src: '/images/PeruBeyond/gercetur.webp', alt: 'GERCETUR Cusco' },
+  { src: '/images/PeruBeyond/marca_peru.webp', alt: 'Marca Perú' },
+  { src: '/images/PeruBeyond/tripadvisor_2025.webp', alt: 'TripAdvisor' },
+  { src: '/images/PeruBeyond/protegeme.webp', alt: 'Campaña Protégeme MINCETUR' },
+  { src: '/images/PeruBeyond/mincetur.webp', alt: 'MINCETUR Perú' },
 ];
 
-const reasons = [
-  { title: 'Guías Locales Certificados',       desc: 'Nacidos en estas tierras, nuestros guías conocen cada sendero, historia y secreto que los libros no cuentan.' },
-  { title: 'Experiencias 100% Personalizadas', desc: 'Cada itinerario nace de una conversación contigo: tus tiempos, tus pasiones y tu forma única de viajar.' },
-  { title: 'Turismo Responsable',              desc: 'Viajamos con conciencia. Preservamos la cultura local, apoyamos comunidades y cuidamos cada ecosistema.' },
-  { title: 'Soporte en Español 24/7',          desc: 'Un equipo real siempre disponible por WhatsApp, desde tu primera consulta hasta tu regreso a casa.' },
-  { title: 'Grupos Reducidos',                 desc: 'Máxima atención, mínima masificación. Cada experiencia es íntima, auténtica y completamente tuya.' },
-  { title: 'Reserva Flexible',                 desc: 'Adaptamos los tours a tus necesidades y cambios de último minuto sin complicaciones.' },
-];
+const copy = {
+  es: {
+    h1First: 'Sobre',
+    h1Gold: 'Nosotros',
+    home: 'Inicio',
+    breadcrumbSelf: 'Sobre Nosotros',
+    scrollText: 'Descubrir',
+    storyKicker: 'Nuestra Historia',
+    storyTitleLines: ['Más que una agencia,', 'somos tu compañero', 'de aventura.'],
+    storyP1: 'Somos una agencia peruana con sede en Cusco dedicada a ofrecer tours auténticos, seguros y diseñados a medida. Creemos que viajar va mucho más allá de visitar lugares: se trata de sentir, conectar y llevarte algo que cambie tu forma de ver el mundo.',
+    storyP2: 'Cada experiencia que creamos nace del profundo amor de nuestro equipo por el Perú — su cultura viva, sus paisajes andinos, su historia milenaria y la calidez inigualable de su gente.',
+    ctaExplore: 'Explorar Tours',
+    ctaWa: 'Escríbenos',
+    essenceLabel: 'Nuestra Esencia',
+    essenceText: 'Turismo auténtico desde el corazón de Cusco, Perú.',
+    phiKicker: 'Nuestra Filosofía',
+    phiQuote1: '"Viajamos con alma,',
+    phiQuote2: 'guiamos con pasión."',
+    phiBody: 'Cada destino que visitamos es un capítulo de una historia más grande — la tuya. Nuestro propósito es que regreses a casa diferente, con recuerdos que duren toda la vida.',
+    whyKicker: 'Por Qué Nosotros',
+    whyHeading: 'Lo que nos hace distintos',
+    reasons: [
+      { title: 'Guías Locales Certificados', desc: 'Nacidos en estas tierras y acreditados por MINCETUR, nuestros guías conocen cada sendero, historia y secreto que los libros no cuentan.' },
+      { title: 'Experiencias 100% Personalizadas', desc: 'Cada itinerario nace de una conversación contigo: tus tiempos, tus pasiones y tu forma única de viajar.' },
+      { title: 'Turismo Responsable y Social', desc: 'Organizamos campañas de reforestación con especies nativas y jornadas de salud en comunidades altoandinas de Cusco.' },
+      { title: 'Soporte Directo 24/7', desc: 'Un equipo real en Cusco siempre disponible por WhatsApp, desde tu primera consulta hasta tu regreso a casa.' },
+      { title: 'Grupos Reducidos', desc: 'Máxima atención, mínima masificación. Cada experiencia es íntima, segura y bien organizada.' },
+      { title: 'Operador Autorizado', desc: 'Registrados ante GERCETUR y MINCETUR bajo MOTOANDES PERU E.I.R.L. (RUC 20614108437).' },
+    ],
+    certsKicker: 'Avales y Certificaciones',
+    certsTitle: 'Respaldados por las instituciones oficiales del Perú',
+    certsSub: 'Operamos bajo los estándares de formalidad, calidad y seguridad turística reconocidos a nivel nacional.',
+  },
+  en: {
+    h1First: 'About',
+    h1Gold: 'Us',
+    home: 'Home',
+    breadcrumbSelf: 'About Us',
+    scrollText: 'Discover',
+    storyKicker: 'Our Story',
+    storyTitleLines: ['More than an agency,', 'we are your local', 'Cusco travel partner.'],
+    storyP1: 'We are a licensed Peruvian tour operator headquartered in historic Cusco, dedicated to crafting authentic, safe, and tailor-made journeys. To us, travel is far more than ticking off landmarks — it is about genuine connection with Peru’s living Andean culture.',
+    storyP2: 'Every itinerary we operate grows from our team’s deep love for Peru — its mountains, Inca heritage, local communities, and world-renowned hospitality.',
+    ctaExplore: 'Explore Tours',
+    ctaWa: 'Chat with us',
+    essenceLabel: 'Our Essence',
+    essenceText: 'Authentic travel crafted in the heart of Cusco, Peru.',
+    phiKicker: 'Our Philosophy',
+    phiQuote1: '"We travel with soul,',
+    phiQuote2: 'we guide with passion."',
+    phiBody: 'Every trail and citadel we visit becomes part of your story. Our mission is for you to return home inspired, carrying memories that last a lifetime.',
+    whyKicker: 'Why Peru Beyond',
+    whyHeading: 'What sets us apart',
+    reasons: [
+      { title: 'MINCETUR-Certified Local Guides', desc: 'Born in the Andes and officially licensed, our bilingual guides share deep historical insight and local perspective.' },
+      { title: '100% Tailor-Made Itineraries', desc: 'Every trip starts with a conversation around your travel dates, acclimatization pace, and interests.' },
+      { title: 'Responsible & Community Tourism', desc: 'Every booking supports native Andean tree reforestation and free medical campaigns in high-altitude Cusco communities.' },
+      { title: '24/7 Cusco Operations Support', desc: 'A real local team on the ground in Cusco available via WhatsApp from your first inquiry until your flight home.' },
+      { title: 'Small-Group & Private Focus', desc: 'Thoughtful pacing, attentive service, and carefully vetted drivers, trains, and hotels.' },
+      { title: 'Licensed Peruvian Tour Operator', desc: 'Officially registered with GERCETUR and MINCETUR under MOTOANDES PERU E.I.R.L. (RUC 20614108437).' },
+    ],
+    certsKicker: 'Accreditations & Licenses',
+    certsTitle: 'Endorsed by Peru’s official tourism institutions',
+    certsSub: 'We operate under national quality, safety, and responsible tourism standards.',
+  },
+  pt: {
+    h1First: 'Sobre',
+    h1Gold: 'Nós',
+    home: 'Início',
+    breadcrumbSelf: 'Sobre Nós',
+    scrollText: 'Descobrir',
+    storyKicker: 'Nossa História',
+    storyTitleLines: ['Mais que uma agência,', 'somos seu parceiro', 'de aventura no Peru.'],
+    storyP1: 'Somos uma operadora peruana sediada em Cusco dedicada a oferecer roteiros autênticos, seguros e sob medida. Acreditamos que viajar vai muito além de visitar lugares: trata-se de sentir, conectar-se e viver momentos transformadores.',
+    storyP2: 'Cada experiência que criamos nasce do amor da nossa equipe pelo Peru — sua cultura viva, suas paisagens andinas, sua história milenar e a hospitalidade do seu povo.',
+    ctaExplore: 'Ver Passeios',
+    ctaWa: 'Fale conosco',
+    essenceLabel: 'Nossa Essência',
+    essenceText: 'Turismo autêntico direto do coração de Cusco, Peru.',
+    phiKicker: 'Nossa Filosofia',
+    phiQuote1: '"Viajamos com alma,',
+    phiQuote2: 'guiamos com paixão."',
+    phiBody: 'Cada destino que visitamos é um capítulo de uma história maior — a sua. Nosso propósito é que você volte para casa com memórias para a vida inteira.',
+    whyKicker: 'Por Que a Peru Beyond',
+    whyHeading: 'O que nos torna diferentes',
+    reasons: [
+      { title: 'Guias Locais Certificados', desc: 'Nascidos nos Andes e credenciados pelo MINCETUR, nossos guias conhecem cada trilha, história e segredo de Cusco.' },
+      { title: 'Roteiros 100% Personalizados', desc: 'Cada viagem nasce de uma conversa com você: seu ritmo, suas datas e seu estilo de viajar.' },
+      { title: 'Turismo Responsável e Social', desc: 'Realizamos campanhas de reflorestamento com árvores nativas e ações de saúde em comunidades altoandinas de Cusco.' },
+      { title: 'Suporte Local 24/7', desc: 'Uma equipe real em Cusco sempre disponível pelo WhatsApp, do primeiro contato ao seu retorno.' },
+      { title: 'Grupos Reduzidos e Privados', desc: 'Mais atenção, conforto e segurança em cada passeio.' },
+      { title: 'Operadora Autorizada', desc: 'Registrada oficialmente junto à GERCETUR e ao MINCETUR sob MOTOANDES PERU E.I.R.L. (RUC 20614108437).' },
+    ],
+    certsKicker: 'Certificações Oficiais',
+    certsTitle: 'Reconhecidos pelas principais instituições do Peru',
+    certsSub: 'Operamos sob rigorosos padrões nacionais de qualidade, formalidade e segurança turística.',
+  },
+}[lang];
 ---
 
 <Layout
@@ -57,7 +147,7 @@ const reasons = [
     <div class="cover-content">
       <p class="cover-eyebrow">Peru Beyond</p>
       <h1 class="cover-title">
-        Sobre <span class="cover-title-gold">Nosotros</span>
+        {copy.h1First} <span class="cover-title-gold">{copy.h1Gold}</span>
       </h1>
       <div class="cover-divider">
         <div class="divider-line"></div>
@@ -66,8 +156,8 @@ const reasons = [
       </div>
       <Breadcrumb
         items={[
-          { name: lang === 'es' ? 'Inicio' : lang === 'en' ? 'Home' : 'Início', href: `/${lang}` },
-          { name: lang === 'es' ? 'Sobre Nosotros' : lang === 'en' ? 'About Us' : 'Sobre Nós' },
+          { name: copy.home, href: `/${lang}/` },
+          { name: copy.breadcrumbSelf },
         ]}
         lang={lang}
         variant="cover"
@@ -76,7 +166,7 @@ const reasons = [
     </div>
 
     <div class="cover-scroll">
-      <span>Descubrir</span>
+      <span>{copy.scrollText}</span>
       <div class="scroll-line"></div>
     </div>
   </section>
@@ -88,30 +178,23 @@ const reasons = [
       <!-- ── SECCIÓN 1: Quiénes somos ── -->
       <section class="section-who">
         <div class="who-text">
-          <span class="script-title">Nuestra Historia</span>
+          <span class="script-title">{copy.storyKicker}</span>
           <h2 class="section-heading">
-            Más que una agencia,<br/>somos tu compañero<br/>de aventura.
+            {copy.storyTitleLines[0]}<br/>{copy.storyTitleLines[1]}<br/>{copy.storyTitleLines[2]}
           </h2>
           <div class="gold-rule"></div>
-          <p class="body-text">
-            Somos una agencia peruana dedicada a ofrecer tours auténticos, seguros y diseñados a
-            medida. Creemos que viajar va mucho más allá de visitar lugares: se trata de sentir,
-            conectar y llevarte algo que cambie tu forma de ver el mundo.
-          </p>
-          <p class="body-text body-text--mb">
-            Cada experiencia que creamos nace del profundo amor de nuestro equipo por el Perú —
-            su cultura, sus paisajes, su historia y la calidez inigualable de su gente.
-          </p>
+          <p class="body-text">{copy.storyP1}</p>
+          <p class="body-text body-text--mb">{copy.storyP2}</p>
           <div class="cta-row">
-            <a href={`/${lang}`} class="btn-dark">
-              Descubre Más
+            <a href={`/${lang}/tours/`} class="btn-dark">
+              {copy.ctaExplore}
               <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
               </svg>
             </a>
             <a href="https://wa.me/51943491959" target="_blank" rel="noopener noreferrer" class="btn-wa">
               <span class="wa-icon"><i class="bi bi-whatsapp"></i></span>
-              Escríbenos
+              {copy.ctaWa}
             </a>
           </div>
         </div>
@@ -127,8 +210,8 @@ const reasons = [
           />
           <div class="media-badge">
             <div class="badge-rule"></div>
-            <span class="badge-label">Nuestra Esencia</span>
-            <p class="badge-text">Turismo auténtico desde el corazón del Perú.</p>
+            <span class="badge-label">{copy.essenceLabel}</span>
+            <p class="badge-text">{copy.essenceText}</p>
           </div>
         </div>
       </section>
@@ -143,16 +226,15 @@ const reasons = [
           <div class="philosophy-content">
             <div class="phi-header">
               <div class="phi-line"></div>
-              <span class="script-title phi-eyebrow">Nuestra Filosofía</span>
+              <span class="script-title phi-eyebrow">{copy.phiKicker}</span>
               <div class="phi-line phi-line--rev"></div>
             </div>
             <p class="phi-quote">
-              "Viajamos con alma,<br/>
-              <span class="phi-quote-gold">guiamos con pasión."</span>
+              {copy.phiQuote1}<br/>
+              <span class="phi-quote-gold">{copy.phiQuote2}</span>
             </p>
             <p class="phi-body">
-              Cada destino que visitamos es un capítulo de una historia más grande — la tuya. Nuestro
-              propósito es que regreses a casa diferente, con recuerdos que duren toda la vida.
+              {copy.phiBody}
             </p>
             <div class="phi-footer">
               <div class="phi-line-sm"></div>
@@ -163,16 +245,16 @@ const reasons = [
         </div>
       </section>
 
-      <!-- ── SECCIÓN 3: Por qué elegirnos ── -->
+      <!-- ── SECCIÓN 4: Por qué elegirnos ── -->
       <section class="section-reasons">
         <div class="reasons-header">
-          <span class="script-title">Por Qué Nosotros</span>
-          <h2 class="section-heading">Lo que nos hace distintos</h2>
+          <span class="script-title">{copy.whyKicker}</span>
+          <h2 class="section-heading">{copy.whyHeading}</h2>
           <div class="gold-rule gold-rule--center"></div>
         </div>
 
         <ul class="reasons-list">
-          {reasons.map((r, i) => (
+          {copy.reasons.map((r, i) => (
             <li class="reason-row">
               <span class="reason-num">{String(i + 1).padStart(2, '0')}</span>
               <div class="reason-body">
@@ -187,13 +269,13 @@ const reasons = [
         </ul>
       </section>
 
-      <!-- ── SECCIÓN 4: Certificaciones ── -->
+      <!-- ── SECCIÓN 5: Certificaciones (Activos locales propios, 0 hotlinks externos) ── -->
       <section class="section-certs">
         <div class="certs-header">
-          <span class="script-title">Avales y Certificaciones</span>
-          <h3 class="certs-title">Respaldados por las mejores instituciones</h3>
+          <span class="script-title">{copy.certsKicker}</span>
+          <h3 class="certs-title">{copy.certsTitle}</h3>
           <p class="certs-sub">
-            Operamos bajo los más altos estándares de calidad y seguridad reconocidos a nivel nacional.
+            {copy.certsSub}
           </p>
         </div>
         <div class="certs-logos">
@@ -219,9 +301,6 @@ const reasons = [
 </Layout>
 
 <style>
-  /* ════════════════════════════════
-     PORTADA / COVER HERO
-  ════════════════════════════════ */
   .cover-hero {
     position: relative;
     height: 78vh;
@@ -280,7 +359,6 @@ const reasons = [
   }
   .cover-title-gold { color: #c9a84c; }
 
-  /* Divider dorado */
   .cover-divider {
     display: flex;
     align-items: center;
@@ -314,7 +392,6 @@ const reasons = [
   .cover-breadcrumb i { font-size: 0.6rem; }
   .cover-breadcrumb span { color: rgba(255,255,255,0.85); }
 
-  /* Scroll indicator */
   .cover-scroll {
     position: absolute;
     bottom: 2rem;
@@ -341,9 +418,6 @@ const reasons = [
     50%       { opacity: 1;   transform: scaleY(1.1); }
   }
 
-  /* ════════════════════════════════
-     CUERPO BLANCO
-  ════════════════════════════════ */
   .page-body { background: #fff; }
   .page-container {
     max-width: 1200px;
@@ -354,7 +428,6 @@ const reasons = [
     gap: 6rem;
   }
 
-  /* Helpers */
   .section-heading {
     font-family: 'Times New Roman', Times, serif;
     font-size: clamp(1.75rem, 3.5vw, 2.5rem);
@@ -373,7 +446,6 @@ const reasons = [
   .body-text { color: #9ca3af; line-height: 1.8; margin-bottom: 1rem; font-size: 0.97rem; }
   .body-text--mb { margin-bottom: 2.5rem; }
 
-  /* ── Quiénes somos ── */
   .section-who {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -423,7 +495,6 @@ const reasons = [
   }
   .btn-wa:hover .wa-icon { border-color: #c9a84c; }
 
-  /* Imagen con marco */
   .who-media { position: relative; }
   .media-frame {
     position: absolute;
@@ -467,7 +538,6 @@ const reasons = [
   }
   .badge-text { font-size: 0.82rem; font-weight: 600; color: #374151; line-height: 1.4; }
 
-  /* ── Filosofía ── */
   .section-philosophy { border-radius: 1.5rem; overflow: hidden; }
   .philosophy-inner {
     background: linear-gradient(135deg, #1a1208 0%, #231807 50%, #1a1208 100%);
@@ -513,7 +583,6 @@ const reasons = [
   .phi-line-sm--rev { background: linear-gradient(to left, transparent, rgba(201,168,76,0.35)); }
   .phi-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(201,168,76,0.5); }
 
-  /* ── Por qué elegirnos ── */
   .section-reasons {
     background: #faf9f7;
     border-radius: 1.5rem;
@@ -563,7 +632,6 @@ const reasons = [
   }
   .reason-row:hover .reason-arrow { color: #c9a84c; transform: translateX(4px); }
 
-  /* ── Certificaciones ── */
   .section-certs { text-align: center; }
   .certs-header { margin-bottom: 3rem; }
   .certs-title {

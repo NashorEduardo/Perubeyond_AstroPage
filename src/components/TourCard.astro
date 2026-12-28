@@ -1,4 +1,6 @@
 ---
+import { ui } from '../i18n/ui';
+
 export interface Props {
   image: string;
   title: string;
@@ -30,13 +32,14 @@ const lang = Astro.url.pathname.split('/')[1];
 
 const validLangs = ['es', 'en', 'pt'];
 
-const currentLang = validLangs.includes(lang)
+const currentLang = (validLangs.includes(lang)
   ? lang
-  : 'es';
+  : 'es') as 'es' | 'en' | 'pt';
+const t = ui[currentLang] ?? ui.es;
 
-// usar href directo si se provee, sino generarlo desde slug+category
-const href = hrefProp
-  ?? `/${currentLang}/tours/${category}/${slug}`;
+// usar href directo si se provee, sino generarlo desde slug+category (siempre con barra final "/")
+const rawHref = hrefProp ?? `/${currentLang}/tours/${category}/${slug}/`;
+const href = rawHref.endsWith('/') ? rawHref : `${rawHref}/`;
 ---
 
 <a href={href} class="tour-card group">
@@ -83,7 +86,7 @@ const href = hrefProp
     <!-- Precio + CTA -->
     <div class="card-footer">
       <div class="card-price">
-        <span class="price-label" data-i18n="card.from">Desde</span>
+        <span class="price-label" data-i18n="card.from">{t['card.from']}</span>
         <div class="price-row">
           <span class="price-amount">${price}</span>
           <span class="price-currency">USD</span>
@@ -91,7 +94,7 @@ const href = hrefProp
         </div>
       </div>
       <span class="card-btn">
-        <span data-i18n="card.quote">Cotizar</span>
+        <span data-i18n="card.quote">{t['card.quote']}</span>
         <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
           <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
         </svg>

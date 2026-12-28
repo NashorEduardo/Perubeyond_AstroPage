@@ -1,26 +1,30 @@
 ---
+import { getCollection } from 'astro:content';
+import { ui } from '../i18n/ui';
+
 /// LOGICA DE LAS DIRECCIONES DE LOS TOURS EN LOS DIFERENTES LENGUAJES
 const lang = Astro.url.pathname.split('/')[1];
 const validLangs = ['es', 'en', 'pt'];
 const currentLang = (validLangs.includes(lang) ? lang : 'es') as 'es' | 'en' | 'pt';
+const tr = ui[currentLang] ?? ui.es;
 
-// helper
+// helper (con barra final "/")
 const getTourLink = (slug: string, category: string): string => {
-  return `/${currentLang}/tours/${category}/${slug}`;
+  return `/${currentLang}/tours/${category}/${slug}/`;
 };
 
+const allTours = await getCollection('tours');
+const tourMap = new Map(allTours.map((entry) => [entry.id, entry.data]));
 
-
-const tours = [
+const baseTours = [
   {
     image: '/images/Huacachina/ica.webp',
     title: 'Lima, Paracas, Huacachina, Cusco y Machu Picchu',
     duration: '7 Días / 6 Noches',
     price: '407',
     description: 'El gran circuito de la costa y sierra: dunas gigantes de Huacachina, la Reserva de Paracas y la magia inca de Cusco con Machu Picchu en un solo viaje.',
-    slug : 'tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias',
-    category : 'peru'
-
+    slug: 'tour-lima-paracas-huacachina-machu-picchu-cusco-7-dias',
+    category: 'peru',
   },
   {
     image: '/images/Machupicchu/IMG_7709.webp',
@@ -28,8 +32,8 @@ const tours = [
     duration: '6 Días / 5 Noches',
     price: '348',
     description: 'Combina el desierto costero de Huacachina y las aguas turquesas de Paracas con la ciudadela de Machu Picchu, la maravilla del mundo moderno.',
-    slug : 'tour-lima-paracas-cusco-machu-picchu-6-dias',
-    category : 'peru'
+    slug: 'tour-lima-paracas-cusco-machu-picchu-6-dias',
+    category: 'peru',
   },
   {
     image: '/images/Lima/lima.webp',
@@ -37,9 +41,8 @@ const tours = [
     duration: '7 Días / 6 Noches',
     price: '449',
     description: 'Recorre el centro histórico de Lima, el oasis de Ica, las ruinas del Cusco imperial y culmina con la impresionante ciudadela de Machu Picchu.',
-    slug : 'tour-lima-huacachina-valle-sagrado-machu-picchu-7-dias',
-    category : 'peru'
-
+    slug: 'tour-lima-huacachina-valle-sagrado-machu-picchu-7-dias',
+    category: 'peru',
   },
   {
     image: '/images/Montaña_de_7_colores/IMG_5940.webp',
@@ -47,8 +50,8 @@ const tours = [
     duration: '8 Días / 7 Noches',
     price: '416',
     description: 'Desde la costa de Paracas hasta los Andes más coloridos del mundo. Naturaleza, cultura y los paisajes más únicos del Perú.',
-    slug : 'tour-lima-paracas-machu-picchu-montana-arcoiris-8-dias',
-    category : 'peru'
+    slug: 'tour-lima-paracas-machu-picchu-montana-arcoiris-8-dias',
+    category: 'peru',
   },
   {
     image: '/images/Paracas/pexels-gilmerdiaz-14097704.webp',
@@ -56,8 +59,8 @@ const tours = [
     duration: '9 Días / 8 Noches',
     price: '690',
     description: 'La ruta completa de la costa sur con la profundidad andina: Paracas, las dunas de Ica, Machu Picchu y la Montaña Arcoíris.',
-    slug : 'tour-lima-paracas-machu-picchu-montana-arcoiris-9-dias',
-    category : 'peru'
+    slug: 'tour-lima-paracas-machu-picchu-montana-arcoiris-9-dias',
+    category: 'peru',
   },
   {
     image: '/images/ValleSagrado/ollantaytambo.webp',
@@ -65,10 +68,21 @@ const tours = [
     duration: '10 Días / 9 Noches',
     price: '723',
     description: 'El viaje más completo: gastronomía limeña, aventura en las dunas de Ica, el Valle Sagrado y la maravilla de Machu Picchu en 10 días.',
-    slug : 'tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias',
-    category : 'peru'
+    slug: 'tour-lima-huacachina-machu-picchu-montana-arcoiris-10-dias',
+    category: 'peru',
   },
 ];
+
+const tours = baseTours.map((item) => {
+  const localized = tourMap.get(`${currentLang}/${item.category}/${item.slug}`);
+  return {
+    ...item,
+    title: localized?.title ?? item.title,
+    duration: localized?.duration ?? item.duration,
+    price: localized?.price ?? item.price,
+    description: localized?.description ?? item.description,
+  };
+});
 ---
 
 <section id="tours-peru" class="section tours-peru-bg">
@@ -76,11 +90,10 @@ const tours = [
 
     <!-- Encabezado -->
     <div class="text-center mb-12 max-w-2xl mx-auto">
-      <span class="script-title" data-i18n="peru_sec.badge">Perú Completo</span>
-      <h2 class="text-3xl md:text-4xl font-bold mt-2" data-i18n="peru_sec.title">¿Buscas otro tipo de experiencia?</h2>
+      <span class="script-title" data-i18n="peru_sec.badge">{tr['peru_sec.badge']}</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2" data-i18n="peru_sec.title">{tr['peru_sec.title']}</h2>
       <p class="text-sm text-gray-500 mt-4 leading-relaxed" data-i18n="peru_sec.desc">
-        Explora las maravillas del Perú con nuestros paquetes turísticos personalizados y de alta calidad.
-        Cada ruta ha sido diseñada para ofrecerte lo mejor de cada destino, adaptada a tus tiempos y preferencias.
+        {tr['peru_sec.desc']}
       </p>
     </div>
 
@@ -106,7 +119,7 @@ const tours = [
                 <div class="flex items-center gap-3 text-[11px] text-gray-400 mb-2">
                   <span>{t.duration}</span>
                   <span class="text-gray-200">|</span>
-                  <span><span data-i18n="peru_sec.from">Desde</span> <strong class="text-navy">${t.price} USD</strong></span>
+                  <span><span data-i18n="peru_sec.from">{tr['peru_sec.from']}</span> <strong class="text-navy">${t.price} USD</strong></span>
                 </div>
 
                 <!-- Título -->
@@ -117,7 +130,7 @@ const tours = [
 
                 <!-- Link editorial -->
                 <span class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest text-navy border-b-2 border-navy pb-0.5 w-fit group-hover:text-gold group-hover:border-gold transition-colors duration-300">
-                  <span data-i18n="peru_sec.see">Ver esta experiencia</span>
+                  <span data-i18n="peru_sec.see">{tr['peru_sec.see']}</span>
                   <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>

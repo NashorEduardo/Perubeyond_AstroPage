@@ -23,10 +23,94 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
 const allTours = await getCollection('tours');
-const peruTours   = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/peru/`)));
-const cuscoTours  = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/cusco/`)));
-const machuTours  = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/machupicchu/`)));
+const peruTours  = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/peru/`)));
+const cuscoTours = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/cusco/`)));
+const machuTours = sortToursByDuration(allTours.filter(t => t.id.startsWith(`${lang}/machupicchu/`)));
 const allToursInLang = [...peruTours, ...cuscoTours, ...machuTours];
+
+const copy = {
+  es: {
+    home: 'Inicio',
+    breadcrumbCurrent: 'Tours Perú',
+    heroKicker: 'Experiencias Auténticas',
+    h1: 'Todos Nuestros Tours',
+    heroSub: 'Desde las cumbres andinas de Cusco hasta la magia de Machu Picchu y las costas de Lima. Encuentra el viaje perfecto para ti.',
+    tabAll: 'Todos los Tours',
+    tabPeru: 'Tours Perú',
+    tabCusco: 'Tours Cusco',
+    tabMachu: 'Machu Picchu',
+    viewAll: 'Ver todos',
+    peruKicker: 'Paquetes Multidestino',
+    peruTitle: 'Tours por el Perú',
+    peruDesc: 'Recorre lo mejor del país en un solo viaje. Lima, Paracas, Huacachina, Cusco, Machu Picchu, Puno y más — todo diseñado para vivir el Perú auténtico.',
+    peruLoc: 'Perú',
+    cuscoKicker: 'Ciudad Imperial',
+    cuscoTitle: 'Tours en Cusco',
+    cuscoDesc: 'Explora la capital del Imperio Inca: city tours, trekking de altura, Valle Sagrado y cumbres andinas. Un día en Cusco cambia tu visión del mundo.',
+    machuKicker: 'Maravilla del Mundo',
+    machuTitle: 'Paquetes Machu Picchu',
+    machuDesc: 'La ciudadela inca más famosa del mundo, combinada con el Valle Sagrado, la Montaña de 7 Colores y la Laguna Humantay. Elige el paquete que más te inspire.',
+    ctaKicker: '¿Tienes preguntas?',
+    ctaTitle: 'Diseñamos tu viaje a medida',
+    ctaDesc: 'Nuestro equipo de expertos locales en Cusco está listo para crear la experiencia perfecta según tus tiempos, presupuesto e intereses.',
+    ctaWa: 'Contactar por WhatsApp',
+    ctaQuote: 'Solicitar cotización',
+  },
+  en: {
+    home: 'Home',
+    breadcrumbCurrent: 'Peru Tours',
+    heroKicker: 'Authentic Experiences',
+    h1: 'All Our Peru Tours & Packages',
+    heroSub: 'From the Andean peaks of Cusco and the Sacred Valley to the wonder of Machu Picchu and the Pacific coast of Lima. Find your ideal trip.',
+    tabAll: 'All Tours',
+    tabPeru: 'Peru Packages',
+    tabCusco: 'Cusco Day Tours',
+    tabMachu: 'Machu Picchu',
+    viewAll: 'View all',
+    peruKicker: 'Multi-Destination Packages',
+    peruTitle: 'Complete Peru Tour Packages',
+    peruDesc: 'Experience the best of Peru in one seamless itinerary: Lima, Paracas, Huacachina, Cusco, Machu Picchu, Lake Titicaca, and more.',
+    peruLoc: 'Peru',
+    cuscoKicker: 'Imperial City',
+    cuscoTitle: 'Cusco Day Tours & Treks',
+    cuscoDesc: 'Explore the capital of the Inca Empire: historic city tours, Rainbow Mountain, Humantay Lake, and the Sacred Valley with certified local guides.',
+    machuKicker: 'Wonder of the World',
+    machuTitle: 'Machu Picchu Tour Packages',
+    machuDesc: 'Visit the iconic Inca citadel on 3-to-7-day all-inclusive packages combining trains, hotels, the Sacred Valley, and Andean treks.',
+    ctaKicker: 'Have questions?',
+    ctaTitle: 'We design your tailor-made Peru trip',
+    ctaDesc: 'Our Cusco-based travel specialists are ready to craft the ideal itinerary around your dates, travel pace, and budget.',
+    ctaWa: 'Chat on WhatsApp',
+    ctaQuote: 'Request a custom quote',
+  },
+  pt: {
+    home: 'Início',
+    breadcrumbCurrent: 'Passeios Peru',
+    heroKicker: 'Experiências Autênticas',
+    h1: 'Todos os Nossos Passeios no Peru',
+    heroSub: 'Das montanhas andinas de Cusco à magia de Machu Picchu e ao litoral de Lima. Encontre o roteiro perfeito para sua viagem.',
+    tabAll: 'Todos os Passeios',
+    tabPeru: 'Pacotes Peru',
+    tabCusco: 'Passeios Cusco',
+    tabMachu: 'Machu Picchu',
+    viewAll: 'Ver todos',
+    peruKicker: 'Pacotes Multidestino',
+    peruTitle: 'Pacotes pelo Peru',
+    peruDesc: 'Conheça o melhor do país em uma única viagem. Lima, Paracas, Huacachina, Cusco, Machu Picchu, Puno e muito mais.',
+    peruLoc: 'Peru',
+    cuscoKicker: 'Cidade Imperial',
+    cuscoTitle: 'Passeios em Cusco',
+    cuscoDesc: 'Explore a capital do Império Inca: city tours, trilhas andinas, Vale Sagrado, Laguna Humantay e Montanha de 7 Cores.',
+    machuKicker: 'Maravilha do Mundo',
+    machuTitle: 'Pacotes Machu Picchu',
+    machuDesc: 'A cidadela inca mais famosa do mundo combinada com o Vale Sagrado, Montanha de 7 Cores e mais. Escolha o pacote ideal para você.',
+    ctaKicker: 'Tem alguma dúvida?',
+    ctaTitle: 'Criamos sua viagem sob medida',
+    ctaDesc: 'Nossa equipe local em Cusco está pronta para montar o roteiro perfeito de acordo com suas datas, orçamento e estilo de viagem.',
+    ctaWa: 'Falar pelo WhatsApp',
+    ctaQuote: 'Solicitar cotação',
+  },
+}[lang];
 
 const siteOrigin = (Astro.site ?? new URL('https://www.perubeyond.com')).origin;
 const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
@@ -86,8 +170,8 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
       <div class="mb-5 hero-fade" style="animation-delay:0.1s">
         <Breadcrumb
           items={[
-            { name: lang === 'es' ? 'Inicio' : lang === 'en' ? 'Home' : 'Início', href: `/${lang}` },
-            { name: lang === 'es' ? 'Tours Perú' : lang === 'en' ? 'Peru Tours' : 'Passeios Peru' },
+            { name: copy.home, href: `/${lang}/` },
+            { name: copy.breadcrumbCurrent },
           ]}
           lang={lang}
           variant="hero"
@@ -95,13 +179,13 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
       </div>
 
       <span class="script-title text-[#f6d06a] hero-fade" style="animation-delay:0.2s; font-size:1.5rem;">
-        Experiencias Auténticas
+        {copy.heroKicker}
       </span>
       <h1 class="text-4xl md:text-6xl font-bold text-white mt-2 mb-4 leading-tight hero-fade" style="animation-delay:0.35s">
-        Todos Nuestros Tours
+        {copy.h1}
       </h1>
       <p class="text-white/70 max-w-xl text-sm leading-relaxed hero-fade" style="animation-delay:0.5s">
-        Desde las cumbres andinas de Cusco hasta la magia de Machu Picchu y las costas de Lima. Encuentra el viaje perfecto para ti.
+        {copy.heroSub}
       </p>
     </div>
   </section>
@@ -116,25 +200,25 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
           data-target="todos"
           class="tab-btn active flex-shrink-0 px-6 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200"
         >
-          Todos los Tours
+          {copy.tabAll}
         </button>
         <button
           data-target="peru"
           class="tab-btn flex-shrink-0 px-6 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200"
         >
-          Tours Perú
+          {copy.tabPeru}
         </button>
         <button
           data-target="cusco"
           class="tab-btn flex-shrink-0 px-6 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200"
         >
-          Tours Cusco
+          {copy.tabCusco}
         </button>
         <button
           data-target="machupicchu"
           class="tab-btn flex-shrink-0 px-6 py-4 text-xs font-bold uppercase tracking-widest border-b-2 transition-all duration-200"
         >
-          Machu Picchu
+          {copy.tabMachu}
         </button>
       </nav>
     </div>
@@ -146,21 +230,20 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
   <section class="section tour-section" id="section-peru" data-section="peru">
     <div class="container-pb">
 
-      <!-- Header de sección -->
       <div class="flex items-start gap-4 mb-10">
         <div class="w-1 bg-gradient-to-b from-[#c9a84c] to-[#f6d06a] self-stretch flex-shrink-0 rounded-full" style="min-height:60px"></div>
         <div>
-          <span class="script-title block mb-1">Paquetes Multidestino</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy">Tours por el Perú</h2>
+          <span class="script-title block mb-1">{copy.peruKicker}</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-navy">{copy.peruTitle}</h2>
           <p class="text-gray-500 text-sm mt-2 max-w-2xl leading-relaxed">
-            Recorre lo mejor del país en un solo viaje. Lima, Paracas, Cusco, Machu Picchu, Ica y más — todo diseñado para vivir el Perú auténtico.
+            {copy.peruDesc}
           </p>
         </div>
         <a
           href="#section-peru"
           class="ml-auto flex-shrink-0 hidden md:flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#c9a84c] hover:gap-3 transition-all duration-200"
         >
-          Ver todos
+          {copy.viewAll}
           <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
           </svg>
@@ -175,8 +258,9 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
             duration={tour.data.duration}
             price={tour.data.price}
             description={tour.data.description ?? ''}
-            location="Perú"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            location={copy.peruLoc}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -195,17 +279,17 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
       <div class="flex items-start gap-4 mb-10">
         <div class="w-1 bg-gradient-to-b from-[#c9a84c] to-[#f6d06a] self-stretch flex-shrink-0 rounded-full" style="min-height:60px"></div>
         <div>
-          <span class="script-title block mb-1">Ciudad Imperial</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy">Tours en Cusco</h2>
+          <span class="script-title block mb-1">{copy.cuscoKicker}</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-navy">{copy.cuscoTitle}</h2>
           <p class="text-gray-500 text-sm mt-2 max-w-2xl leading-relaxed">
-            Explora la capital del Imperio Inca: city tours, trekking, valles sagrados y cumbres andinas. Un día en Cusco cambia tu visión del mundo.
+            {copy.cuscoDesc}
           </p>
         </div>
         <a
-          href={`/${lang}/tours/cusco`}
+          href={`/${lang}/tours/cusco/`}
           class="ml-auto flex-shrink-0 hidden md:flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#c9a84c] hover:gap-3 transition-all duration-200"
         >
-          Ver todos
+          {copy.viewAll}
           <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
           </svg>
@@ -221,7 +305,8 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Cusco"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -240,17 +325,17 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
       <div class="flex items-start gap-4 mb-10">
         <div class="w-1 bg-gradient-to-b from-[#c9a84c] to-[#f6d06a] self-stretch flex-shrink-0 rounded-full" style="min-height:60px"></div>
         <div>
-          <span class="script-title block mb-1">Maravilla del Mundo</span>
-          <h2 class="text-3xl md:text-4xl font-bold text-navy">Paquetes Machu Picchu</h2>
+          <span class="script-title block mb-1">{copy.machuKicker}</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-navy">{copy.machuTitle}</h2>
           <p class="text-gray-500 text-sm mt-2 max-w-2xl leading-relaxed">
-            La ciudadela inca más famosa del mundo, combinada con el Valle Sagrado, la Montaña de 7 Colores y más. Elige el paquete que más te inspire.
+            {copy.machuDesc}
           </p>
         </div>
         <a
-          href={`/${lang}/tours/machu-picchu`}
+          href={`/${lang}/tours/machu-picchu/`}
           class="ml-auto flex-shrink-0 hidden md:flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#c9a84c] hover:gap-3 transition-all duration-200"
         >
-          Ver todos
+          {copy.viewAll}
           <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0-5 5m5-5H6"/>
           </svg>
@@ -266,7 +351,8 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
             price={tour.data.price}
             description={tour.data.description ?? ''}
             location="Machu Picchu"
-            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}`}
+            href={`/${lang}/tours/${tour.id.replace(/^(?:es|en|pt)\//, '')}/`}
+            lang={lang}
           />
         ))}
       </div>
@@ -291,25 +377,26 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
     <div class="absolute inset-0 bg-navy"></div>
     <div class="absolute inset-0 opacity-10" style="background-image:url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23c9a84c\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')"></div>
     <div class="relative container-pb text-center">
-      <span class="script-title text-[#f6d06a] text-xl block mb-3">¿Tienes preguntas?</span>
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Diseñamos tu viaje a medida</h2>
+      <span class="script-title text-[#f6d06a] text-xl block mb-3">{copy.ctaKicker}</span>
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">{copy.ctaTitle}</h2>
       <p class="text-white/60 max-w-xl mx-auto text-sm leading-relaxed mb-8">
-        Nuestro equipo de expertos en Cusco está listo para crear la experiencia perfecta según tus tiempos, presupuesto e intereses.
+        {copy.ctaDesc}
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a
           href="https://wa.me/51943491959"
           target="_blank"
+          rel="noopener noreferrer"
           class="inline-flex items-center gap-2 bg-[#25D366] text-white text-xs font-bold uppercase tracking-widest px-8 py-4 hover:bg-[#1db954] transition-colors duration-200"
         >
           <i class="bi bi-whatsapp text-base"></i>
-          Contactar por WhatsApp
+          {copy.ctaWa}
         </a>
         <a
-          href={`/${lang}/contacto`}
+          href={`/${lang}/contacto/`}
           class="inline-flex items-center gap-2 border border-[#c9a84c] text-[#c9a84c] text-xs font-bold uppercase tracking-widest px-8 py-4 hover:bg-[#c9a84c] hover:text-navy transition-all duration-200"
         >
-          Solicitar cotización
+          {copy.ctaQuote}
         </a>
       </div>
     </div>
@@ -332,7 +419,6 @@ const ogImage = '/images/Lima/pexels-icarus-7357663.webp';
   }
   .hero-fade { opacity: 0; animation: fadeUp 0.7s ease forwards; }
 
-  /* Tabs */
   .tab-btn {
     color: #9ca3af;
     border-bottom-color: transparent;

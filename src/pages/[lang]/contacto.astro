@@ -12,6 +12,132 @@ export function getStaticPaths() {
   ];
 }
 const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
+
+const copy = {
+  es: {
+    kicker: 'Estamos aquí para ti',
+    h1: 'Contáctanos',
+    heroSub: '¿Listo para vivir el Perú auténtico? Escríbenos, llámanos o visítanos en nuestra oficina en el centro histórico de Cusco. Con gusto te ayudamos a planear tu aventura perfecta.',
+    phoneTitle: 'Teléfono',
+    phoneCta: 'Llamar ahora →',
+    waCta: 'Escribir ahora →',
+    emailCta: 'Enviar email →',
+    officeTitle: 'Oficina en Cusco',
+    officeCountry: 'Cusco 08002, Perú',
+    officeCta: 'Ver en mapa →',
+    formKicker: 'Cuéntanos tu aventura',
+    formTitle: 'Envíanos un mensaje',
+    nameLabel: 'Nombre *',
+    namePh: 'Tu nombre',
+    lastLabel: 'Apellido',
+    lastPh: 'Tu apellido',
+    emailPh: 'tu@email.com',
+    phoneLabel: 'Teléfono / WhatsApp',
+    tourLabel: 'Tour de interés',
+    tourPlaceholder: 'Selecciona un destino',
+    tourOptions: ['Machu Picchu', 'Valle Sagrado', 'Montaña de 7 Colores / Humantay', 'Tours en Cusco', 'Paquetes Perú Completo', 'Otro'],
+    msgLabel: 'Mensaje *',
+    msgPh: 'Cuéntanos cuándo viajas, cuántas personas son y qué experiencia buscas...',
+    submitBtn: 'Enviar mensaje',
+    mapTitle: 'Oficina Peru Beyond Cusco',
+    hoursTitle: 'Horarios de atención',
+    monFri: 'Lunes – Viernes',
+    sat: 'Sábado',
+    sun: 'Domingo',
+    closed: 'Cerrado',
+    waHours: 'WhatsApp disponible todos los días hasta las 9:00 pm (hora Perú).',
+    companyHeading: 'Información Oficial de la Empresa',
+    companyBrandLabel: 'Marca comercial:',
+    companyLegalLabel: 'Razón social:',
+    companyAddressLabel: 'Dirección:',
+    companyPhoneLabel: 'Teléfono:',
+    socialKicker: 'Síguenos',
+    socialTitle: 'Conéctate con nosotros',
+    socialSub: 'Sigue nuestras redes para inspirarte con destinos increíbles, consejos de viaje actualizados y salidas en Cusco y Machu Picchu.',
+  },
+  en: {
+    kicker: 'We are here for you',
+    h1: 'Contact Us',
+    heroSub: 'Ready to experience authentic Peru? Message us on WhatsApp, send an email, or visit our office in historic downtown Cusco to start planning your trip.',
+    phoneTitle: 'Phone',
+    phoneCta: 'Call now →',
+    waCta: 'Chat now →',
+    emailCta: 'Send email →',
+    officeTitle: 'Cusco Office',
+    officeCountry: 'Cusco 08002, Peru',
+    officeCta: 'View on map →',
+    formKicker: 'Tell us about your trip',
+    formTitle: 'Send us a message',
+    nameLabel: 'First Name *',
+    namePh: 'Your first name',
+    lastLabel: 'Last Name',
+    lastPh: 'Your last name',
+    emailPh: 'you@email.com',
+    phoneLabel: 'Phone / WhatsApp',
+    tourLabel: 'Destination of interest',
+    tourPlaceholder: 'Select a destination',
+    tourOptions: ['Machu Picchu Packages', 'Sacred Valley', 'Rainbow Mountain / Humantay Lake', 'Cusco Day Tours', 'Multi-Day Peru Packages', 'Custom Itinerary'],
+    msgLabel: 'Message *',
+    msgPh: 'Tell us your travel dates, group size, and the experiences you are looking for...',
+    submitBtn: 'Send message',
+    mapTitle: 'Peru Beyond Office in Cusco',
+    hoursTitle: 'Office Hours (PET / UTC-5)',
+    monFri: 'Monday – Friday',
+    sat: 'Saturday',
+    sun: 'Sunday',
+    closed: 'Closed',
+    waHours: 'WhatsApp assistance available daily until 9:00 pm Peru time.',
+    companyHeading: 'Official Company Details',
+    companyBrandLabel: 'Trade brand:',
+    companyLegalLabel: 'Registered company:',
+    companyAddressLabel: 'Address:',
+    companyPhoneLabel: 'Phone:',
+    socialKicker: 'Follow us',
+    socialTitle: 'Connect with Peru Beyond',
+    socialSub: 'Follow our channels for real Cusco trail updates, Machu Picchu travel tips, and community projects.',
+  },
+  pt: {
+    kicker: 'Estamos aqui para você',
+    h1: 'Fale Conosco',
+    heroSub: 'Pronto para viver o Peru autêntico? Escreva para nós no WhatsApp, envie um e-mail ou visite nosso escritório no centro histórico de Cusco.',
+    phoneTitle: 'Telefone',
+    phoneCta: 'Ligar agora →',
+    waCta: 'Conversar agora →',
+    emailCta: 'Enviar e-mail →',
+    officeTitle: 'Escritório em Cusco',
+    officeCountry: 'Cusco 08002, Peru',
+    officeCta: 'Ver no mapa →',
+    formKicker: 'Conte-nos sobre sua viagem',
+    formTitle: 'Envie uma mensagem',
+    nameLabel: 'Nome *',
+    namePh: 'Seu nome',
+    lastLabel: 'Sobrenome',
+    lastPh: 'Seu sobrenome',
+    emailPh: 'voce@email.com',
+    phoneLabel: 'Telefone / WhatsApp',
+    tourLabel: 'Passeio de interesse',
+    tourPlaceholder: 'Selecione um destino',
+    tourOptions: ['Machu Picchu', 'Vale Sagrado', 'Montanha de 7 Cores / Humantay', 'Passeios em Cusco', 'Pacotes Peru Completo', 'Roteiro sob medida'],
+    msgLabel: 'Mensagem *',
+    msgPh: 'Conte-nos quando pretende viajar, quantas pessoas são e que experiência procura...',
+    submitBtn: 'Enviar mensagem',
+    mapTitle: 'Escritório Peru Beyond Cusco',
+    hoursTitle: 'Horário de atendimento',
+    monFri: 'Segunda – Sexta',
+    sat: 'Sábado',
+    sun: 'Domingo',
+    closed: 'Fechado',
+    waHours: 'WhatsApp disponível todos os dias até as 21h (horário do Peru).',
+    companyHeading: 'Dados Oficiais da Empresa',
+    companyBrandLabel: 'Marca comercial:',
+    companyLegalLabel: 'Razão social:',
+    companyAddressLabel: 'Endereço:',
+    companyPhoneLabel: 'Telefone:',
+    socialKicker: 'Siga-nos',
+    socialTitle: 'Conecte-se conosco',
+    socialSub: 'Acompanhe nossas redes sociais para dicas atualizadas de Cusco, Machu Picchu e roteiros pelo Peru.',
+  },
+}[lang];
 ---
 
 <Layout
@@ -23,12 +149,12 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
   <!-- Hero -->
   <section style="background:linear-gradient(135deg,#0d1b2e 0%,#1a3050 60%,#0d1b2e 100%); padding-top:140px; padding-bottom:70px;" class="relative overflow-hidden">
-    <div class="absolute inset-0 opacity-10" style="background-image:url('https://www.perubeyond.com/wp-content/uploads/2025/12/logo_pb.png'); background-repeat:no-repeat; background-position:right center; background-size:400px;"></div>
+    <div class="absolute inset-0 opacity-10" style="background-image:url('/images/PeruBeyond/Logo.webp'); background-repeat:no-repeat; background-position:right center; background-size:400px;"></div>
     <div class="container-pb relative z-10 text-center">
-      <p class="script-title text-2xl mb-3">Estamos aquí para ti</p>
-      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Contáctanos</h1>
+      <p class="script-title text-2xl mb-3">{copy.kicker}</p>
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">{copy.h1}</h1>
       <p class="text-gray-300 text-lg max-w-2xl mx-auto">
-        ¿Listo para vivir el Perú auténtico? Escríbenos, llámanos o visítanos en nuestra oficina en Cusco. Con gusto te ayudamos a planear tu aventura perfecta.
+        {copy.heroSub}
       </p>
     </div>
   </section>
@@ -43,19 +169,19 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <div class="w-14 h-14 rounded-full bg-[#FFBC00] flex items-center justify-center group-hover:scale-110 transition-transform">
             <i class="bi bi-telephone-fill text-white text-xl"></i>
           </div>
-          <h2 class="font-bold text-[#0d1b2e] text-base">Teléfono</h2>
+          <h2 class="font-bold text-[#0d1b2e] text-base">{copy.phoneTitle}</h2>
           <p class="text-gray-500 text-sm">+51 943 491 959</p>
-          <span class="text-xs text-[#FFBC00] font-semibold">Llamar ahora →</span>
+          <span class="text-xs text-[#FFBC00] font-semibold">{copy.phoneCta}</span>
         </a>
 
         <!-- WhatsApp -->
-        <a href="https://wa.me/51943491959" target="_blank" rel="noopener" class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all p-6 flex flex-col items-center text-center gap-3 border-b-4 border-transparent hover:border-[#25D366]">
+        <a href="https://wa.me/51943491959" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all p-6 flex flex-col items-center text-center gap-3 border-b-4 border-transparent hover:border-[#25D366]">
           <div class="w-14 h-14 rounded-full bg-[#25D366] flex items-center justify-center group-hover:scale-110 transition-transform">
             <i class="bi bi-whatsapp text-white text-xl"></i>
           </div>
           <h2 class="font-bold text-[#0d1b2e] text-base">WhatsApp</h2>
           <p class="text-gray-500 text-sm">+51 943 491 959</p>
-          <span class="text-xs text-[#25D366] font-semibold">Escribir ahora →</span>
+          <span class="text-xs text-[#25D366] font-semibold">{copy.waCta}</span>
         </a>
 
         <!-- Email -->
@@ -66,18 +192,18 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <h2 class="font-bold text-[#0d1b2e] text-base">Email</h2>
           <p class="text-gray-500 text-sm">info@perubeyond.com</p>
           <p class="text-gray-500 text-xs">reservas@perubeyond.com</p>
-          <span class="text-xs text-[#FFBC00] font-semibold">Enviar email →</span>
+          <span class="text-xs text-[#FFBC00] font-semibold">{copy.emailCta}</span>
         </a>
 
         <!-- Ubicación -->
-        <a href="https://maps.google.com/?q=Calle+Zetas+109,+Cusco,+Peru" target="_blank" rel="noopener" class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all p-6 flex flex-col items-center text-center gap-3 border-b-4 border-transparent hover:border-[#FFBC00]">
+        <a href="https://maps.google.com/?q=Calle+Zetas+109,+Cusco,+Peru" target="_blank" rel="noopener noreferrer" class="group bg-white rounded-2xl shadow-md hover:shadow-xl transition-all p-6 flex flex-col items-center text-center gap-3 border-b-4 border-transparent hover:border-[#FFBC00]">
           <div class="w-14 h-14 rounded-full bg-[#FFBC00] flex items-center justify-center group-hover:scale-110 transition-transform">
             <i class="bi bi-geo-alt-fill text-white text-xl"></i>
           </div>
-          <h2 class="font-bold text-[#0d1b2e] text-base">Oficina</h2>
+          <h2 class="font-bold text-[#0d1b2e] text-base">{copy.officeTitle}</h2>
           <p class="text-gray-500 text-sm">Calle Zetas 109</p>
-          <p class="text-gray-500 text-sm">Cusco 08002, Perú</p>
-          <span class="text-xs text-[#FFBC00] font-semibold">Ver en mapa →</span>
+          <p class="text-gray-500 text-sm">{copy.officeCountry}</p>
+          <span class="text-xs text-[#FFBC00] font-semibold">{copy.officeCta}</span>
         </a>
 
       </div>
@@ -91,56 +217,51 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
 
         <!-- Formulario de contacto -->
         <div>
-          <p class="script-title text-xl mb-2">Cuéntanos tu aventura</p>
-          <h2 class="text-3xl font-bold text-[#0d1b2e] mb-6">Envíanos un mensaje</h2>
+          <p class="script-title text-xl mb-2">{copy.formKicker}</p>
+          <h2 class="text-3xl font-bold text-[#0d1b2e] mb-6">{copy.formTitle}</h2>
 
           <form class="flex flex-col gap-4" action="https://formspree.io/f/info@perubeyond.com" method="POST">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Nombre *</label>
-                <input type="text" name="nombre" required placeholder="Tu nombre"
+                <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">{copy.nameLabel}</label>
+                <input type="text" name="nombre" required placeholder={copy.namePh}
                   class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition" />
               </div>
               <div>
-                <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Apellido</label>
-                <input type="text" name="apellido" placeholder="Tu apellido"
+                <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">{copy.lastLabel}</label>
+                <input type="text" name="apellido" placeholder={copy.lastPh}
                   class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition" />
               </div>
             </div>
 
             <div>
               <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Email *</label>
-              <input type="email" name="email" required placeholder="tu@email.com"
+              <input type="email" name="email" required placeholder={copy.emailPh}
                 class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition" />
             </div>
 
             <div>
-              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Teléfono / WhatsApp</label>
+              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">{copy.phoneLabel}</label>
               <input type="tel" name="telefono" placeholder="+51 ..."
                 class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition" />
             </div>
 
             <div>
-              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Tour de interés</label>
+              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">{copy.tourLabel}</label>
               <select name="tour" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition text-gray-500">
-                <option value="">Selecciona un destino</option>
-                <option>Machu Picchu</option>
-                <option>Valle Sagrado</option>
-                <option>Camino Inca</option>
-                <option>Tours en Cusco</option>
-                <option>Tours Perú completo</option>
-                <option>Otro</option>
+                <option value="">{copy.tourPlaceholder}</option>
+                {copy.tourOptions.map((opt) => <option>{opt}</option>)}
               </select>
             </div>
 
             <div>
-              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">Mensaje *</label>
-              <textarea name="mensaje" required rows="4" placeholder="Cuéntanos cuándo viajas, cuántas personas son y qué experiencia buscas..."
+              <label class="block text-sm font-semibold text-[#0d1b2e] mb-1">{copy.msgLabel}</label>
+              <textarea name="mensaje" required rows="4" placeholder={copy.msgPh}
                 class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#FFBC00] transition resize-none"></textarea>
             </div>
 
             <button type="submit" class="btn-gold text-center w-full py-4 text-base font-bold tracking-wide rounded-xl">
-              <i class="bi bi-send-fill mr-2"></i>Enviar mensaje
+              <i class="bi bi-send-fill mr-2"></i>{copy.submitBtn}
             </button>
           </form>
         </div>
@@ -158,42 +279,43 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
               allowfullscreen
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
-              title="Oficina Peru Beyond Cusco"
+              title={copy.mapTitle}
             ></iframe>
           </div>
 
           <!-- Horarios -->
           <div class="bg-[#f7f8fa] rounded-2xl p-6">
             <h3 class="font-bold text-[#0d1b2e] text-base mb-4 flex items-center gap-2">
-              <i class="bi bi-clock-fill text-[#FFBC00]"></i> Horarios de atención
+              <i class="bi bi-clock-fill text-[#FFBC00]"></i> {copy.hoursTitle}
             </h3>
             <ul class="space-y-2 text-sm text-gray-600">
               <li class="flex justify-between border-b border-gray-200 pb-2">
-                <span class="font-semibold text-[#0d1b2e]">Lunes – Viernes</span>
+                <span class="font-semibold text-[#0d1b2e]">{copy.monFri}</span>
                 <span>8:00 am – 6:00 pm</span>
               </li>
               <li class="flex justify-between border-b border-gray-200 pb-2">
-                <span class="font-semibold text-[#0d1b2e]">Sábado</span>
+                <span class="font-semibold text-[#0d1b2e]">{copy.sat}</span>
                 <span>9:00 am – 4:00 pm</span>
               </li>
               <li class="flex justify-between">
-                <span class="font-semibold text-[#0d1b2e]">Domingo</span>
-                <span>Cerrado</span>
+                <span class="font-semibold text-[#0d1b2e]">{copy.sun}</span>
+                <span>{copy.closed}</span>
               </li>
             </ul>
             <p class="text-xs text-gray-400 mt-4">
-              <i class="bi bi-whatsapp text-[#25D366]"></i> WhatsApp disponible todos los días hasta las 9:00 pm.
+              <i class="bi bi-whatsapp text-[#25D366]"></i> {copy.waHours}
             </p>
           </div>
 
-          <!-- Info empresa -->
+          <!-- Info empresa unificada con Footer y Términos -->
           <div class="bg-[#0d1b2e] rounded-2xl p-6 text-white">
-            <h3 class="font-bold text-sm uppercase tracking-wide text-[#FFBC00] mb-3">Información de la Empresa</h3>
+            <h3 class="font-bold text-sm uppercase tracking-wide text-[#FFBC00] mb-3">{copy.companyHeading}</h3>
             <ul class="space-y-2 text-sm text-gray-300">
-              <li><span class="font-bold text-white">Empresa:</span> PERUBEYOND E.I.R.L</li>
-              <li><span class="font-bold text-white">RUC:</span> 20608897926</li>
-              <li><span class="font-bold text-white">Dirección:</span> Calle Zetas 109, Cusco 08002</li>
-              <li><span class="font-bold text-white">Teléfono:</span> +51 943 491 959</li>
+              <li><span class="font-bold text-white">{copy.companyBrandLabel}</span> Peru Beyond</li>
+              <li><span class="font-bold text-white">{copy.companyLegalLabel}</span> MOTOANDES PERU E.I.R.L.</li>
+              <li><span class="font-bold text-white">RUC:</span> 20614108437</li>
+              <li><span class="font-bold text-white">{copy.companyAddressLabel}</span> Calle Zetas 109, Cusco 08002, Peru</li>
+              <li><span class="font-bold text-white">{copy.companyPhoneLabel}</span> +51 943 491 959</li>
               <li><span class="font-bold text-white">Email:</span> info@perubeyond.com</li>
             </ul>
           </div>
@@ -206,14 +328,14 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
   <!-- Redes Sociales -->
   <section class="section" style="background:linear-gradient(135deg,#0d1b2e 0%,#1a3050 100%);">
     <div class="container-pb text-center">
-      <p class="script-title text-xl mb-2">Síguenos</p>
-      <h2 class="text-3xl font-bold text-white mb-4">Conéctate con nosotros</h2>
+      <p class="script-title text-xl mb-2">{copy.socialKicker}</p>
+      <h2 class="text-3xl font-bold text-white mb-4">{copy.socialTitle}</h2>
       <p class="text-gray-300 mb-10 max-w-xl mx-auto">
-        Sigue nuestras redes para inspirarte con destinos increíbles, tips de viaje y las mejores ofertas.
+        {copy.socialSub}
       </p>
       <div class="flex flex-wrap justify-center gap-5">
 
-        <a href="https://www.facebook.com/perubeyond" target="_blank" rel="noopener"
+        <a href="https://www.facebook.com/perubeyond" target="_blank" rel="noopener noreferrer"
           class="group flex flex-col items-center gap-2 transition">
           <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl group-hover:scale-110 transition-transform shadow-lg" style="background:#1877F2;">
             <i class="bi bi-facebook"></i>
@@ -221,7 +343,7 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <span class="text-gray-300 text-xs font-semibold">Facebook</span>
         </a>
 
-        <a href="https://www.instagram.com/perubeyond/" target="_blank" rel="noopener"
+        <a href="https://www.instagram.com/perubeyond/" target="_blank" rel="noopener noreferrer"
           class="group flex flex-col items-center gap-2 transition">
           <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl group-hover:scale-110 transition-transform shadow-lg" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">
             <i class="bi bi-instagram"></i>
@@ -229,7 +351,7 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <span class="text-gray-300 text-xs font-semibold">Instagram</span>
         </a>
 
-        <a href="https://www.tiktok.com/@perubeyond_agency" target="_blank" rel="noopener"
+        <a href="https://www.tiktok.com/@perubeyond_agency" target="_blank" rel="noopener noreferrer"
           class="group flex flex-col items-center gap-2 transition">
           <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl group-hover:scale-110 transition-transform shadow-lg" style="background:#010101;">
             <i class="bi bi-tiktok"></i>
@@ -237,7 +359,7 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <span class="text-gray-300 text-xs font-semibold">TikTok</span>
         </a>
 
-        <a href="https://wa.me/51943491959" target="_blank" rel="noopener"
+        <a href="https://wa.me/51943491959" target="_blank" rel="noopener noreferrer"
           class="group flex flex-col items-center gap-2 transition">
           <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl group-hover:scale-110 transition-transform shadow-lg" style="background:#25D366;">
             <i class="bi bi-whatsapp"></i>
@@ -245,7 +367,7 @@ const { lang } = Astro.params as { lang: 'es' | 'en' | 'pt' };
           <span class="text-gray-300 text-xs font-semibold">WhatsApp</span>
         </a>
 
-        <a href="https://www.youtube.com/@perubeyond" target="_blank" rel="noopener"
+        <a href="https://www.youtube.com/@perubeyond" target="_blank" rel="noopener noreferrer"
           class="group flex flex-col items-center gap-2 transition">
           <div class="w-16 h-16 rounded-2xl flex items-center justify-center text-white text-2xl group-hover:scale-110 transition-transform shadow-lg" style="background:#FF0000;">
             <i class="bi bi-youtube"></i>
