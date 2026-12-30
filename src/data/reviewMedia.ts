@@ -129,5 +129,5 @@ export function reviewMedia(lang: Lang, text: string, place?: PlaceKey, index = 
 export const reviewCopy: Record<Lang, { viewTour: string; travelerPhotos: string; close: string; photoOf: string }> = {
   es: { viewTour: 'Ver tour', travelerPhotos: 'Fotos del viajero', close: 'Cerrar', photoOf: 'Foto de' },
   en: { viewTour: 'View tour', travelerPhotos: 'Traveler photos', close: 'Close', photoOf: 'Photo by' },
-  pt: { viewTour: 'Ver tour', travelerPhotos: 'Fotos do viajante', close: 'Fechar', photoOf: 'Foto de' },
+  pt: { viewTour: 'Ver passeio', travelerPhotos: 'Fotos do viajante', close: 'Fechar', photoOf: 'Foto de' },
 };

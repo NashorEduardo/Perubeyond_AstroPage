@@ -1,4 +1,5 @@
 ---
+import { seoTitle } from '../../../utils/seoTitle';
 import { getCollection, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
@@ -83,7 +84,7 @@ const waLabels = {
 ---
 
 <Layout
-  title={`${title} | Peru Beyond — ${t['tour.agency_tagline']}`}
+  title={seoTitle(title)}
   description={`${title}: ${duration}, ${t['tour.from'].toLowerCase()} $${price} USD. ${description ?? t['tour.fallback_desc']}`}
   ogImage={image}
   lang={lang}

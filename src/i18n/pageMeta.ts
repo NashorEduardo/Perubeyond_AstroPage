@@ -4,15 +4,15 @@
 export const pageMeta = {
   home: {
     es: {
-      title: 'Peru Beyond — Agencia de Tours en Cusco | Machu Picchu, Valle Sagrado y todo Perú',
+      title: 'Peru Beyond: Agencia de Tours en Cusco y Machu Picchu',
       description: 'Agencia de viajes en Cusco con guías locales certificados. Tours a Machu Picchu, Valle Sagrado, Camino Inca y paquetes por todo Perú. Reserva segura y atención personalizada en español, inglés y portugués.',
     },
     en: {
-      title: 'Peru Beyond — Cusco Tour Agency | Machu Picchu, Sacred Valley and All of Peru',
+      title: 'Peru Beyond: Cusco Tour Agency & Machu Picchu Tours',
       description: 'Cusco-based travel agency with certified local guides. Tours to Machu Picchu, Sacred Valley, Inca Trail and packages across Peru. Secure booking and personalized service in Spanish, English and Portuguese.',
     },
     pt: {
-      title: 'Peru Beyond — Agência de Turismo em Cusco | Machu Picchu, Vale Sagrado e todo o Peru',
+      title: 'Peru Beyond: Agência de Turismo em Cusco e Machu Picchu',
       description: 'Agência de viagens em Cusco com guias locais certificados. Passeios a Machu Picchu, Vale Sagrado, Trilha Inca e pacotes por todo o Peru. Reserva segura e atendimento personalizado em espanhol, inglês e português.',
     },
   },
